@@ -1,0 +1,62 @@
+# swiro
+
+> swiro is software for running a swim club: practices, roll call, meet entries, registration and dues in one place, for $179 a month per club.
+
+- [Home](https://swiro.app/): swiro is software for running a swim club: practices, roll call, meet entries, registration and dues in one place, for $179 a month per club.
+- [Pricing](https://swiro.app/pricing/): One plan at $179 a month for the whole club, with every feature and unlimited logins. Work out your monthly cost with card fees included.
+- [Switching to swiro](https://swiro.app/switching/): Move families, swimmers, best times and open invoices into swiro from spreadsheets, and check every count before anything is saved or emailed.
+- [Safety and privacy](https://swiro.app/safety/): Who can see what in swiro, how accounts for swimmers under 13 work, and what happens when a family asks for its data or wants it deleted.
+- [Book a walkthrough](https://swiro.app/walkthrough/): Tell us about your swim club and we’ll show you swiro with your own practice, meet file or fee sheet. Bring your treasurer and your meet entry person.
+- [Workouts](https://swiro.app/features/workouts/): Type a swim practice in your own shorthand and get yardage, time and effort zones as you write. Try the workout builder here, with your own sets.
+- [Training reports](https://swiro.app/features/training-reports/): Weekly yardage by group, attendance rates and effort zones for each swimmer, worked out from the practices you wrote and the roll you took.
+- [Season plans](https://swiro.app/features/season-plans/): Split a swim season into base, build and taper phases, set weekly yardage for each group, and see planned yards against the target every week.
+- [Lane booking](https://swiro.app/features/lanes/): Book lanes by dragging groups on a timetable, see clashes and crowded lanes before practice, and fill a whole week from each group’s usual times.
+- [Roll call](https://swiro.app/features/roll-call/): Take swim practice attendance on a phone with one tap per swimmer. Marks are kept when the pool has no signal and sent when it comes back.
+- [Coach shifts and cover](https://swiro.app/features/coaching-staff/): Put coaches on practices, see which ones nobody is covering, find cover when someone’s away, and keep a record of the hours each coach worked.
+- [Daily check-ins](https://swiro.app/features/check-ins/): Swimmers report sleep, soreness, energy, stress and mood in under a minute. Coaches see the last two weeks and who’s worth a word before practice.
+- [Meet entries](https://swiro.app/features/meet-entries/): Read the host’s .ev3 or .hyv file, collect answers from parents, approve entries and download .sd3 and .hy3 files with two printed reports.
+- [Relay builder](https://swiro.app/features/relays/): Build medley and free relays from best times, try different orders, pin a swimmer to a leg, and send relay lineups with your meet entries.
+- [Times and standards](https://swiro.app/features/times/): Track swimmers’ best times, import time standards, see how far each swimmer is from a cut, and find out who improved most between two seasons.
+- [Team records](https://swiro.app/features/records/): Keep swim team records by age group, course and gender. New records are found when you import results, and locked ones wait for approval.
+- [Dues and invoices](https://swiro.app/features/billing/): Set monthly dues by group and discounts for siblings, check every family’s charges before sending, and collect by card, check or autopay.
+- [Autopay](https://swiro.app/features/autopay/): Let families save a card and pay swim dues automatically on the day they choose. See how declined cards, refunds and account credit are handled.
+- [Finance reports](https://swiro.app/features/finance-reports/): See who owes what and how late it is, monthly revenue by fee, deposits matched to your bank, and QuickBooks files for your accountant.
+- [Registration and forms](https://swiro.app/features/registration/): Families register on a phone, sign agreements and upload forms. Staff approve swimmers into a group and see what’s still missing for each one.
+- [Members and households](https://swiro.app/features/members/): Keep families, swimmers, contacts and groups together. See a household’s swimmers, balance, forms and messages on one page, and import from CSV.
+- [Email, news and messages](https://swiro.app/features/communication/): Email one group, one meet or the whole club, post announcements families see on their phones, and keep coach messages visible to parents.
+- [Calendar](https://swiro.app/features/calendar/): Practices, meets, deadlines and club events in one calendar, with a private link that keeps each family’s Google, Apple or Outlook up to date.
+- [Volunteer hours](https://swiro.app/features/volunteers/): Post timer and official shifts for a meet, let families sign up on a phone, track service hours by family and bill the buyout for missed ones.
+- [Club events](https://swiro.app/features/events/): Run banquets, clinics, photo day and parent meetings with RSVPs, a limit on places, a waiting list, and fees that go on the family’s bill.
+- [Public club page](https://swiro.app/features/club-page/): Every swiro club gets a public page with its story, meets, news, events and a way to join. It updates from the app and never lists swimmers.
+- [Using swiro on a phone](https://swiro.app/features/phones/): swiro runs in the browser on iPhone, Android, tablets and laptops. Add it to your home screen and it opens like an app. Store apps are on the way.
+- [All features](https://swiro.app/features/): Everything swiro does for a swim club: workouts, lanes, roll call, meet entries, relays, records, dues, autopay, forms, volunteers and a club page.
+- [Coaches](https://swiro.app/for/coaches/): Write practices in shorthand, book lanes, take roll on a phone, track yardage by group and see who’s close to a cut. Built for swim club coaches.
+- [Meet entry people](https://swiro.app/for/meet-entry/): For the volunteer who does meet entries: read the host’s file, chase the last few answers, check seed times and send .hy3 and .sd3 files on time.
+- [Treasurers](https://swiro.app/for/treasurers/): For swim club treasurers: bill every family in one run, see who’s late, take cards and checks, and hand the next treasurer a clean set of books.
+- [Board members](https://swiro.app/for/boards/): What a swim club board should ask before changing software: cost, privacy for minors, who controls the money, and how you’d get your data back out.
+- [Parents](https://swiro.app/for/parents/): What swim parents get: one login for every kid, meet sign-up in a minute, bills and autopay, a calendar that updates, and volunteer shifts.
+- [Swimmers](https://swiro.app/for/swimmers/): What swimmers see in swiro: best times, how far they are from the next cut, goals, team records, practice schedule and a daily check-in.
+- [Who it’s for](https://swiro.app/for/): What swiro does for coaches, treasurers, meet entry volunteers, board members, parents and swimmers, with a page written for each of them.
+- [swiro and Commit Swimming](https://swiro.app/compare/commit-swimming/): swiro and Commit Swimming compared for swim clubs: what each one costs, what Commit does that swiro doesn’t, and where swiro fits better.
+- [swiro and TeamUnify](https://swiro.app/compare/teamunify/): TeamUnify is now SportsEngine Motion. What that means for a swim club deciding whether to stay, which questions to ask, and how moving to swiro works.
+- [swiro and SportsEngine Motion](https://swiro.app/compare/sportsengine-motion/): SportsEngine Motion has no monthly fee and takes 1% of payments. swiro is $179 a month. See which costs a swim club less at different sizes.
+- [swiro and SwimTopia](https://swiro.app/compare/swimtopia/): SwimTopia is popular with summer swim teams and charges by the athlete. See when it’s the better buy and when a year-round club would want swiro.
+- [swiro and spreadsheets](https://swiro.app/compare/spreadsheets/): Plenty of swim clubs run on spreadsheets, group texts and email. When that’s fine, when it starts costing you money, and how to fix it cheaply.
+- [Compare swim club software](https://swiro.app/compare/): How swiro compares with Commit Swimming, TeamUnify, SportsEngine Motion, SwimTopia and spreadsheets, with prices and when to choose each one.
+- [Swim time converter](https://swiro.app/tools/swim-time-converter/): Convert swim times between short course yards, short course meters and long course. Shows the sum it used and explains why conversions are estimates.
+- [Pace and send-off calculator](https://swiro.app/tools/pace-calculator/): Turn a goal time into pace per 50 and 100, even splits for the race, and a send-off for training repeats with the rest you want. Free, for any distance.
+- [Workout calculator](https://swiro.app/tools/workout-calculator/): Paste or type a swim practice and get total yards or meters, how long it takes and how hard it is. Reads rounds, send-offs and coach shorthand.
+- [Meet file viewer](https://swiro.app/tools/meet-file-viewer/): Open a swim meet event file (.ev3, .hyv or the .zip it came in) in your browser. See events, sessions, age groups and fees. Nothing is uploaded.
+- [Relay calculator](https://swiro.app/tools/relay-calculator/): Enter best times for up to eight swimmers and get the fastest medley relay and freestyle relay, with the order, the total and who narrowly misses out.
+- [Dues calculator](https://swiro.app/tools/dues-calculator/): Work out the monthly dues your swim club needs to cover coaches, pool rent and fees, after sibling discounts, card fees and families who don’t pay.
+- [Free tools](https://swiro.app/tools/): Free tools for swim coaches, parents and club volunteers: convert times, work out pace, add up a workout, open meet files, pick relays and set dues.
+- [Meet file types](https://swiro.app/guides/meet-file-types/): What .ev3, .hyv, .hy3 and .sd3 swim meet files are for, which one to send the host, which to import, and what to do when one won’t open.
+- [Meet entry checklist](https://swiro.app/guides/meet-entry-checklist/): A swim meet entry checklist for club volunteers: what to do when the meet letter arrives, before the deadline, on meet day, and after results come in.
+- [Age-up dates](https://swiro.app/guides/age-up-date/): The age-up date decides which age group a swimmer enters at a swim meet. How it works, why it’s often the first day, and what a birthday changes.
+- [Workout shorthand](https://swiro.app/guides/workout-shorthand/): Swim workout shorthand explained: sets, send-offs, rest, rounds, zones and equipment, with examples you can paste into our free calculator.
+- [Training zones](https://swiro.app/guides/training-zones/): What swim training zones REC, EN1 to EN3 and SP1 to SP3 mean, how hard each is, the rest it needs, and a sample set for every one.
+- [Planning lanes](https://swiro.app/guides/lane-planning/): How many swimmers fit in a lane, how to share a pool between practice groups, and what to do when you lose lanes, with a worked example.
+- [Setting dues](https://swiro.app/guides/setting-dues/): How to work out swim club dues from your budget, split them between groups, choose sibling discounts, and explain an increase to parents.
+- [Volunteer hours policy](https://swiro.app/guides/volunteer-hours/): How many volunteer hours to ask of swim families, what to charge for missed ones, which meet jobs to count, and a sample policy you can copy.
+- [Switching software](https://swiro.app/guides/switching-software/): A four-week plan for changing swim club software without losing times, double billing families or upsetting parents, whichever product you choose.
+- [Guides](https://swiro.app/guides/): Plain guides to running a swim club: meet files and entries, age-up dates, writing workouts, training zones, lanes, dues and volunteer hours.

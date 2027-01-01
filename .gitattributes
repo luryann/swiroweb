@@ -1,0 +1,3 @@
+*.ev3 -text
+*.hyv -text
+*.wasm binary

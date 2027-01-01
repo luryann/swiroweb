@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /src/content/
+
+Sitemap: https://swiro.app/sitemap.xml
