@@ -109,7 +109,7 @@ def document(p, body):
     url, t, d = SITE + p["path"], html.escape(p["title"]), html.escape(p["desc"])
     lost = p["path"] == "/404.html"
     extra = f'<script src="{asset("tools.js")}" defer></script>' if p["app"] else ""
-    foot = "".join(f'<div><p>{h}</p><ul>' + "".join(f'<li><a href="{l}">{name(l)}</a></li>' for l in ls) + "</ul></div>" for h, ls in FOOT)
+    foot = "".join(f'<details open><summary>{h}</summary><ul>' + "".join(f'<li><a href="{l}">{name(l)}</a></li>' for l in ls) + "</ul></details>" for h, ls in FOOT)
     index = '<meta name="robots" content="noindex">' if lost or p["hidden"] else f'<link rel="canonical" href="{url}">\n<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">'
     return f'''<!doctype html>
 <html lang="en-US">

@@ -29,12 +29,28 @@ def webp_size(name):
     n = int.from_bytes(b[21:25], "little"); return (n & 0x3FFF) + 1, ((n >> 14) & 0x3FFF) + 1
 
 
+# The app's own colour at the top and bottom edge of a phone screen, carried on into the frame around it.
+EDGES = {"deck": ("#eff4f0", "#e6eee9"), "ondeck": ("#eff4f0", "#eff4f0"), "checkin": ("#eef3ef", "#fdffff"), "goal": ("#eef3ef", "#fdffff"),
+         "phone-schedule": ("#ecf4ef", "#fdffff"), "phone-swimmer": ("#ecf4ef", "#fdffff"), "phone-times": ("#ecf4ef", "#fdffff")}
+
+
+def handset(name, screen, below=""):
+    """A phone around a picture or recording. Everything in it scales with its width."""
+    top, end = EDGES.get(name, ("#fbfdfd", "#fdffff"))
+    kind = "clip" if below else "still"
+    return f'<div class="{kind} phone"><div class="frame" style="--top:{top};--end:{end}">{screen}</div>{below}</div>'
+
+
 def shot(name, alt):
     w, h = webp_size(name)
     if h > w:
-        return f'<img class="shot phone" src="/assets/img/{name}.webp" width="{w}" height="{h}" alt="{alt}" loading="lazy" decoding="async">'
+        return handset(name, f'<img class="shot-phone" src="/assets/img/{name}.webp" width="{w}" height="{h}" alt="{alt}" loading="lazy" decoding="async">')
     small = f' srcset="/assets/img/{name}-1200.webp 1200w, /assets/img/{name}.webp {w}w" sizes="(max-width:1360px) 92vw, 1232px"'
-    return f'<img class="shot" src="/assets/img/{name}.webp"{small} width="{w}" height="{h}" alt="{alt}" loading="lazy" decoding="async">'
+    wide = f'<img class="shot" src="/assets/img/{name}.webp"{small} width="{w}" height="{h}" alt="{alt}" loading="lazy" decoding="async">'
+    if not (OUT / f"assets/img/{name}-s.webp").exists():
+        return wide
+    sw, sh = webp_size(f"{name}-s")  # the part of it a phone shows, cut by crops.py
+    return f'<picture><source media="(max-width:700px)" srcset="/assets/img/{name}-s.webp" width="{sw}" height="{sh}">{wide}</picture>'
 
 
 CLIPS = {  # size, seconds, what happens
@@ -42,7 +58,7 @@ CLIPS = {  # size, seconds, what happens
     "meet": (2400, 1400, 13, "Approving meet entries and downloading the files", "An admin approves the last four entries, finalizes the meet and downloads the entry files."),
     "bill": (2400, 1400, 13, "Checking and sending a month of club dues", "An admin previews a billing run, opens one family’s charges and issues 13 invoices."),
     "parent": (780, 1600, 11, "Answering a meet from a phone", "A parent says which kids are going to a meet and ticks their events."),
-    "deck": (780, 1600, 8, "Taking roll on deck", "A coach marks four swimmers present or absent on a phone."),
+    "deck": (780, 1600, 7, "Taking roll on deck", "A coach marks four swimmers present or absent on a phone."),
     "write": (2400, 1400, 14, "Writing a practice in shorthand", "A coach types six lines of a practice, sees the yardage and effort, and saves it to the library."),
     "ondeck": (780, 1600, 7, "Following a practice on deck", "A coach taps five sets on a phone as they finish, up to 2,600 yards."),
     "fill": (2400, 1400, 13, "Filling a schedule from usual practice times", "An admin adds practices for five groups at once and looks at the lanes booked for the weeks ahead."),
@@ -67,8 +83,9 @@ def clip(name):
     phone = h > w
     small = "" if phone else f'<source src="/assets/video/{name}-s.mp4" type="video/mp4" media="(max-width:700px)">'
     data = "" if phone else f' data-small="/assets/video/{name}-s.webp"'
-    return f'''<div class="clip {"phone" if phone else "wide"}"><div class="frame"><video muted loop playsinline preload="none" width="{w}" height="{h}" data-poster="/assets/video/{name}.webp"{data} aria-label="Recording: {says}">{small}<source src="/assets/video/{name}.mp4" type="video/mp4"></video></div>
-<div class="ctl"><button type="button" aria-label="Play recording"></button><span class="bar" aria-hidden="true"><i></i></span></div></div>'''
+    video = f'''<video muted loop playsinline preload="none" width="{w}" height="{h}" data-poster="/assets/video/{name}.webp"{data} aria-label="Recording: {says}">{small}<source src="/assets/video/{name}.mp4" type="video/mp4"></video>'''
+    ctl = '<div class="ctl"><button type="button" aria-label="Play recording"></button><span class="bar" aria-hidden="true"><i></i></span></div>'
+    return handset(name, video, ctl) if phone else f'<div class="clip wide"><div class="frame">{video}</div>{ctl}</div>'
 
 
 def paras(text):
@@ -99,8 +116,13 @@ def facts(*rows):
 
 def table(head, *rows, cls=""):
     h = "".join(f'<th scope="col">{c}</th>' for c in head)
+    if len(head) > 3:  # a phone shows each row as a card, so its cells carry their column's name
+        h = h.replace("<th ", '<th role="columnheader" ')
+        b = "".join(f'<tr role="row"><th scope="row" role="rowheader">{r[0]}</th>' + "".join(
+            f'<td role="cell" data-label="{html.escape(plain(k), quote=True)}"><span>{c}</span></td>' for k, c in zip(head[1:], r[1:])) + "</tr>" for r in rows)
+        return f'<div class="scroll"><table class="grid cards {cls}" role="table" aria-label="{plain(head[0]) or "Comparison"}"><thead role="rowgroup"><tr role="row">{h}</tr></thead><tbody role="rowgroup">{b}</tbody></table></div>'
     b = "".join(f'<tr><th scope="row">{r[0]}</th>' + "".join(f"<td>{c}</td>" for c in r[1:]) + "</tr>" for r in rows)
-    return f'<div class="scroll" tabindex="0" role="region" aria-label="Table: {plain(head[0]) or "comparison"}"><table class="grid{" fits" if len(head) < 4 else ""} {cls}"><thead><tr>{h}</tr></thead><tbody>{b}</tbody></table></div>'
+    return f'<div class="scroll" tabindex="0" role="region" aria-label="Table: {plain(head[0]) or "comparison"}"><table class="grid fits {cls}"><thead><tr>{h}</tr></thead><tbody>{b}</tbody></table></div>'
 
 
 def steps(*rows):

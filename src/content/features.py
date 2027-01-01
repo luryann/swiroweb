@@ -8,9 +8,9 @@ page("/features/workouts/", "Swim workout builder that reads coach shorthand | s
   "swiro reads rounds, send-offs, equipment, and lines like “odds fast evens easy.” If it can’t read something, it tells you which line.",
   sec("What you can type", f"""Most coaches have a shorthand that fits on a whiteboard, and swiro was built around it. Strokes can be long or short, so “breast,” “br” and “brst” all work. Send-offs can be written @1:30, on 1:30 or @90. Rest can be r:15, rest :20 or :20 rest.
 
-Rounds go in curly brackets or under a line like “4 rounds:”. A set can name its own reps, so “1-4 kick” on the next line changes the first four without adding yardage. Words swiro doesn’t know stay with the set as a note, which is where “breathe every 5” belongs.
+Rounds go in curly brackets or under a line like “4 rounds:”. A set can name its own reps, so “1-4 kick” on the next line changes the first four without adding yardage. “5 min vertical kick” adds five minutes and no yards. Mark a set #Gold or #Silver and each group gets its own total. Words swiro doesn’t know stay with the set as a note, which is where “breathe every 5” belongs.
 
-When a line can’t be read at all, swiro shows the line number and leaves the rest of the practice alone. It won’t quietly drop a set and give you the wrong total. {link("/guides/workout-shorthand/", "The full list of what you can type")}""", tone="white"),
+When a line can’t be read, or runs several sets together, swiro shows the line number and leaves the rest of the practice alone. “400 swim 200 kick 200 pull” could be 400 yards or 800, so it asks you to split it up. {link("/guides/workout-shorthand/", "The full list of what you can type")}""", tone="white"),
   sec("Keep a library and reuse it", """In the recording, six lines typed by a coach come out as 2,900 yards and about 45 minutes, and saving them puts the practice at the top of the library.
 
 Save a practice as a template, tag it, and search for it by name, tag or something in the sets. Each row shows the distance, how long it takes and how the effort is spread, so you can find a 2,500-yard threshold day that fits in an hour without opening six of them.

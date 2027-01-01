@@ -76,7 +76,7 @@ page("/tools/workout-calculator/", "Swim workout calculator: total yardage and t
 
 It reads the way coaches write. If a line doesn’t make sense, it says which one and counts everything else.""", tone="white"),
   sec("Things to try", more=table(("Type this", "And it counts"),
-   ("8x50 free @:45", "400 yards, 6 minutes"), ("3 x {4x100 free @1:20 EN2, 100 easy}", "1,500, in three rounds"), ("400 IM", "400"), ("6x75 kick/drill/swim on 1:20", "450, 8 minutes"), ("10x100 pull w/ paddles and buoy @1:30", "1,000, with the equipment listed"), ("8x50 fly @:50, odds fast evens easy", "400, split into two efforts"), ("4x25 back rest :15", "100, with rest counted and swimming estimated")), tone="sky"),
+   ("8x50 free @:45", "400 yards, 6 minutes"), ("3 x {4x100 free @1:20 EN2, 100 easy}", "1,500, in three rounds"), ("400 IM", "400"), ("6x75 kick/drill/swim on 1:20", "450, 8 minutes"), ("10x100 pull w/ paddles and buoy @1:30", "1,000, with the equipment listed"), ("8x50 fly @:50, odds fast evens easy", "400, split into two efforts"), ("5 min vertical kick", "5 minutes, no yards"), ("10x100 free @1:15 #Gold", "1,000 for Gold only"), ("4x25 back rest :15", "100, with rest counted and swimming estimated")), tone="sky"),
   sec("How the time is estimated", f"""A set with a send-off is easy. Eight 50s on :45 take six minutes. A set with only a rest time, or nothing at all, needs a guess at how fast people swim, so those are estimates. Add a few minutes for explaining things, and more if you coach 8 and unders.
 
 Everything happens in your browser. What you type isn’t sent to us. For the full list of words it knows, see the {link("/guides/workout-shorthand/", "shorthand guide")}.""", tone=""),

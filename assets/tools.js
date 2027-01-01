@@ -16,7 +16,7 @@
     LONG: { 500: [400, .8925, 6.4], 1000: [800, .8925, 12.8], 1650: [1500, 1.02, 24] },
     /* seconds added for the extra walls when going to long course */
     walls: (d, stroke) => swim.LONG[d] ? swim.LONG[d][2] : d === 400 ? 6.4 : d / 50 * { free: .8, im: .8, fly: .7, back: .6, breast: 1 }[stroke],
-    /* one time in all three courses, with the working */
+    /* one time in all three courses, with the working, or null when the time is shorter than the wall allowance */
     convert: (t, d, stroke, from) => {
       const w = swim.walls(d, stroke), far = swim.LONG[d], f = far ? far[1] : 1.11, s = swim.show
       const ws = w.toFixed(1)
@@ -26,7 +26,7 @@
       } else { sc = from === 'SCY' ? t * 1.11 : from === 'LCM' ? t - w : t; y = from === 'SCY' ? t : sc / 1.11; l = from === 'LCM' ? t : sc + w
         how = from === 'SCY' ? `${s(t)} × 1.11 = ${s(sc)} short course meters, then ${ws} seconds on for long course.` : from === 'LCM' ? `${s(t)} − ${ws} = ${s(sc)} short course meters, then ÷ 1.11 for yards.` : `${s(t)} ÷ 1.11 = ${s(y)} in yards, and ${ws} seconds on for long course.`
       }
-      return { SCY: y, SCM: sc, LCM: l, how }
+      return y > 0 && sc > 0 && l > 0 ? { SCY: y, SCM: sc, LCM: l, how } : null
     },
     /* the next send-off on a five */
     sendoff: (pace, rest) => Math.ceil((pace + rest) / 5 - 1e-9) * 5,
@@ -64,8 +64,8 @@
   const run = {
     convert: (v, out, sum) => {
       const t = swim.parse(v.time), [d, stroke] = v.event.split(' ')
-      if (!(t > 0)) return 'Write the time like 1:02.28 or 28.4.'
-      const r = swim.convert(t, +d, stroke, v.from), far = swim.LONG[d]
+      const r = t > 0 && swim.convert(t, +d, stroke, v.from), far = swim.LONG[d]
+      if (!r) { out.replaceChildren(); sum.textContent = ''; return 'Write the time like 1:02.28 or 28.4.' }
       out.replaceChildren(...['SCY', 'SCM', 'LCM'].filter(c => c !== v.from).map(c => big(`${NAMES[c]}${far ? `, ${c === 'SCY' ? d : far[0]} free` : ''}`, swim.show(r[c]))))
       sum.textContent = r.how
     },

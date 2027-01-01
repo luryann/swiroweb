@@ -5,6 +5,8 @@ eq(c('1:00.00', 100, 'free', 'SCY'), '1:00.00 1:06.60 1:08.20'); eq(c('55.00', 1
 eq(c('2:10.00', 200, 'free', 'SCY'), '2:10.00 2:24.30 2:27.50'); eq(c('5:30.00', 500, 'free', 'SCY'), '5:30.00 4:48.13 4:54.53')
 eq(c('30.00', 50, 'breast', 'SCY'), '30.00 33.30 34.30'); eq(c('1:00.00', 100, 'back', 'SCY'), '1:00.00 1:06.60 1:07.80'); eq(c('4:30.00', 400, 'im', 'SCY'), '4:30.00 4:59.70 5:06.10')
 eq(c('17:00.00', 1650, 'free', 'SCY').split(' ')[2], '17:20.40')
+/* a dot typed for the colon ("2.30") is under the wall allowance: no times, never negative ones */
+for (const [x, d, k, f] of [['2.30', 200, 'breast', 'LCM'], ['1', 200, 'breast', 'LCM'], ['2.30', 500, 'free', 'LCM'], ['2.30', 500, 'free', 'SCY']]) eq(s.convert(s.parse(x), d, k, f), null, `${x} ${d} ${f}`)
 for (const [d, k] of [[50, 'fly'], [200, 'breast'], [400, 'im'], [500, 'free'], [1000, 'free'], [1650, 'free']]) for (const f of ['SCY', 'SCM', 'LCM']) { /* there and back again */
   const a = s.convert(333, d, k, f); for (const g of ['SCY', 'SCM', 'LCM']) eq(Math.abs(s.convert(a[g], d, k, g)[f] - 333) < 1e-9, true) }
 for (const x of ['', 'abc', '1:75.00', '1:2', '-3', '1:02:03', '1.2.3', '::']) eq(s.parse(x), NaN, x)

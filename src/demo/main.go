@@ -28,7 +28,7 @@ func workout(_ js.Value, args []js.Value) any {
 	if err != nil {
 		course = training.CourseSCY
 	}
-	res := training.ParseQuickEntry(args[0].String())
+	res := training.ParseQuickEntry(args[0].String(), "Gold", "Silver", "Bronze", "Senior", "Junior")
 	return reply(map[string]any{
 		"sections": res.Sections, "errors": res.Errors,
 		"totals": training.ComputeTotals(res.Sections, course),

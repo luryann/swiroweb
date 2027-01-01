@@ -171,6 +171,17 @@ Neither adds distance. They describe reps that are already there."""),
 For equipment, write “with” or “w/” and the name: fins, paddles, snorkel, buoy, board, band, parachute, drag suit, tempo trainer.
 
 <pre tabindex="0">10x100 pull w/ paddles and buoy @1:20 EN1</pre>"""),
+   ("Sets by time", """Give minutes or seconds where the distance would go. The time counts toward the practice and no yards are added.
+
+<pre tabindex="0">5 min vertical kick
+4x:30 kick rest :30</pre>"""),
+   ("Different sets for different groups", """Put # and the group’s name on the sets only that group swims. Everyone swims the sets with no name on them.
+
+<pre tabindex="0">400 choice
+10x100 free @1:15 #Gold
+8x100 free @1:30 #Silver</pre>
+
+Gold swims 1,400 and Silver swims 1,200. “Gold: 10x100 free @1:15” means the same thing."""),
    ("Sections", f"""Start a line with Warmup, Pre-set, Main, Kick, Pull, Drill or Cooldown. Totals are added up by section, and a coach picking up the sheet can see where they are.
 
 <pre tabindex="0">Warmup:
@@ -184,7 +195,7 @@ Cooldown: 200 easy</pre>
 That’s 2,900 yards. Paste it into the calculator and check.
 
 {inapp("What swiro does with it", "Type that into swiro and it’s saved to your library, ready to put on any group’s schedule. On deck it shows in large type with the send-offs beside each set, and it prints for the lane ends. " + link("/features/workouts/", "How workouts work"), shot("workout-sets", "The same kind of practice in swiro’s deck view, with sets and send-offs in large type"))}"""),
-   ("Mistakes that cause trouble on deck", """<ul><li>A send-off with no colon. “@130” could be 1:30 or 130 seconds, which is 2:10.</li><li>“4x4x50.” Write the rounds out.</li><li>A rest and a send-off on the same set. Pick one.</li><li>Abbreviations only you know. “DPS” is fine if the assistant coach knows it’s distance per stroke.</li><li>No cooldown. People will take one anyway, and you’ll run over.</li></ul>""")),
+   ("Mistakes that cause trouble on deck", """<ul><li>A send-off with no colon. “@130” could be 1:30 or 130 seconds, which is 2:10.</li><li>“400 swim 200 kick 200 pull” on one line. It could be 400 yards or 800. Put each set on its own line.</li><li>“4x4x50.” swiro reads it as four rounds of 4x50, but a swimmer squinting at a whiteboard may not. Write the rounds out.</li><li>A rest and a send-off on the same set. Pick one.</li><li>Abbreviations only you know. “DPS” is fine if the assistant coach knows it’s distance per stroke.</li><li>No cooldown. People will take one anyway, and you’ll run over.</li></ul>""")),
   faq=[("What does @ mean in a swim workout?", "It’s the send-off. “@1:30” means the next swimmer repeat starts every minute and a half."),
    ("What does 3x{4x100} mean?", "Three rounds of four 100s, which is 1,200."),
    ("What’s the difference between interval and rest?", "An interval, or send-off, includes the swim. Rest starts when you touch the wall."),
