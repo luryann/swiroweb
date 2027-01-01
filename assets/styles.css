@@ -164,7 +164,7 @@ input[type=range]{flex:1;min-width:0;height:28px;width:100%}
 .phone .frame::after{content:"";position:absolute;bottom:1.5cqw;left:50%;width:32cqw;height:1.1cqw;margin-left:-16cqw;border-radius:9cqw;background:var(--ink)}
 .clip.phone .frame{padding-block:14.5cqw 11.15cqw}
 .phone .frame>*{display:block;width:100%;height:auto}
-.clip .ctl{display:flex;align-items:center;gap:12px;margin-top:12px}
+.clip .ctl{display:flex;align-items:center;gap:12px;margin-top:24px}
 .clip.phone .ctl{padding-inline:8px}
 .clip button{transition:background .18s;flex:none;width:44px;height:44px;border:0;border-radius:50%;background:var(--ink);cursor:pointer;display:grid;place-items:center}
 .clip button:hover{background:var(--green)}

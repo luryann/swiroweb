@@ -149,7 +149,7 @@ page("/tools/dues-calculator/", "Swim team dues calculator: set monthly fees | s
   "Put in what the club spends and who’s in it. The answer allows for sibling discounts, card fees and the bills that never get paid.",
   sec("Where the number comes from", """Start with what the club spends in a year and take away what comes in from elsewhere, like meets you host or fundraising. What’s left has to come from dues.
 
-Dividing that by swimmers and months gives a number that’s too low, and it’s the mistake most clubs make. Some families pay a discounted rate. Cards cost 2.9% + 30¢ a payment. A few bills are never paid. The calculator raises the monthly fee until the money that actually arrives covers the budget.""", tone="white"),
+Dividing that by swimmers and months gives a number that’s too low, and it’s the mistake most clubs make. Some families pay a discounted rate. Cards cost 3.5% + 30¢ a payment. A few bills are never paid. The calculator raises the monthly fee until the money that actually arrives covers the budget.""", tone="white"),
   sec("One number isn’t a fee sheet", f"""The result is an average. A senior who swims nine times a week in four lanes should pay more than an 8-year-old who swims twice. A common way is to count hours of water for each group and charge in proportion, then check that the total still comes to the same amount.
 
 If Senior uses 40% of your lane hours, Senior’s dues should bring in somewhere near 40% of the money. Lots of clubs deliberately charge the youngest groups a little more than their share, or a little less to get families started. Either is fine if the board decided it. Our {link("/guides/setting-dues/", "guide to setting dues")} works through an example.""", tone="sky"),

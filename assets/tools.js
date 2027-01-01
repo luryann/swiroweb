@@ -47,9 +47,9 @@
       if (!need) return { need, each: 0, fee: 0, off: 0, unpaid: 0, cards: 0, left: 0 }
       const avg = 1 - v.sib / 100 * v.disc / 100
       const each = need / v.months / v.swimmers
-      const fee = Math.ceil((each + paid * v.card / 100 * .3) / (paid * avg * (1 - v.card / 100 * .029)) - 1e-9)
+      const fee = Math.ceil((each + paid * v.card / 100 * .3) / (paid * avg * (1 - v.card / 100 * .035)) - 1e-9)
       const billed = fee * avg * v.swimmers * v.months, unpaid = billed * v.late / 100
-      const cards = (billed - unpaid) * v.card / 100 * .029 + v.swimmers * v.months * paid * v.card / 100 * .3
+      const cards = (billed - unpaid) * v.card / 100 * .035 + v.swimmers * v.months * paid * v.card / 100 * .3
       return { need, each, fee, off: fee * v.swimmers * v.months - billed, unpaid, cards, left: billed - unpaid - cards - need }
     }
   }

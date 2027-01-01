@@ -251,7 +251,7 @@
     const usd = n => n.toLocaleString('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 })
     const go = () => {
       const fam = +$('[name=families]', box).value, bill = +$('[name=bill]', box).value, card = +$('[name=card]', box).value / 100
-      const plan = $('[name=plan]:checked', box).value * 1, paying = Math.round(fam * card), fee = paying * (bill * .029 + .3)
+      const plan = $('[name=plan]:checked', box).value * 1, paying = Math.round(fam * card), fee = paying * (bill * .035 + .3)
       $('[data-o=families]', box).textContent = fam; $('[data-o=bill]', box).textContent = usd(bill); $('[data-o=card]', box).textContent = Math.round(card * 100) + '%'
       $('[data-o=plan]', box).textContent = usd(plan); $('[data-o=fee]', box).textContent = usd(fee); $('[data-o=sum]', box).textContent = usd(plan + fee)
       $('[data-o=each]', box).textContent = ((plan + fee) / fam).toLocaleString('en-US', { style: 'currency', currency: 'USD' })

@@ -75,9 +75,9 @@ page("/for/treasurers/", "Swim club treasurer software: dues and reports | swiro
    ("Record the checks", "Put in the amount and check number. swiro asks before it takes the same one twice.")), tone="white"),
   raw(f'<div class="wrap"><div class="head"><h2>Thirteen invoices in thirteen seconds</h2><div class="txt"><p>The recording is one whole run for the sample club, with a stop to open one family and look at how their sibling discounts worked out.</p></div></div>{clip("bill")}</div>', "sky"),
   sec("Who owes what, without the awkwardness", f"""The aging report groups balances by how late they are. You can answer the board’s question from it in one sentence. Each late family has a Remind button that opens an email to them with the overdue invoices already listed, which beats bringing it up in the parking lot. {link("/features/finance-reports/", "All the reports")}""", shot("aging", "Aging report listing each family’s open balance by how many days late it is"), tone=""),
-  sec("What it costs to take cards", f"""Each card payment costs the club 2.9% + 30¢. On a $180 bill that’s $5.52. If 60 families pay by card every month, it comes to $331, which is more than the $179 for swiro itself. We’d rather you put both in the budget.
+  sec("What it costs to take cards", f"""Each card payment costs the club 3.5% + 30¢. On a $180 bill that’s $6.60. If 60 families pay by card every month, it comes to $396, which is more than the $179 for swiro itself. We’d rather you put both in the budget.
 
-You can lower it. Encourage checks for big one-time bills like registration, or build the fee into dues. The {link("/tools/dues-calculator/", "dues calculator")} does that sum, and the {link("/pricing/", "pricing page")} lets you try your own numbers.""", tone="white"),
+You can lower it. A payment from a bank account is 1.7%, so the same bill costs $3.06. Encourage checks for big one-time bills like registration, or build the fee into dues. The {link("/tools/dues-calculator/", "dues calculator")} does that sum, and the {link("/pricing/", "pricing page")} lets you try your own numbers.""", tone="white"),
   sec("Handing over to the next treasurer", """Club treasurers are volunteers and they change often. What goes wrong is usually the handover, because the fee rules lived in one person’s spreadsheet. In swiro the rules are in the settings, the history is on each family’s page, and there’s a log of who changed what. The new treasurer gets a login and yours is switched off.""", tone="sky"),
   sec("Controls a careful board will like", more=facts(
    ("A second code", "Refunds and account credit need a code from the admin’s authenticator app."),
@@ -98,7 +98,7 @@ page("/for/boards/", "Swim club management software for boards | swiro",
   "You’re choosing something the club will live with for years. These are the questions we’d ask in your place, with our answers.",
   sec("What will it cost in a year?", f"""$179 a month is $2,148 a year. The first 10 clubs pay $149 a month for two years, which is $1,788 a year. Every feature and login is included.
 
-Card fees come on top, at 2.9% + 30¢ a payment. For 80 families paying $180 a month with three in four using a card, that’s about $3,974 a year. Any system that takes cards has a fee like this, so ask the others for theirs and add it in. {link("/pricing/", "Try your own numbers")}""", tone="white"),
+Card fees come on top, at 3.5% + 30¢ a payment. For 80 families paying $180 a month with three in four using a card, that’s about $4,752 a year. Any system that takes cards has a fee like this, so ask the others for theirs and add it in. {link("/pricing/", "Try your own numbers")}""", tone="white"),
   sec("Who can see the children’s information?", f"""Parents see their own family. Coaches see swimmers and not money. The public page never shows a swimmer. A conversation with a swimmer can always be read by their parents, and a login for anyone under 13 needs a parent’s consent first.
 
 Give {link("/safety/", "the safety page")} to your safe sport coordinator. It’s written by role so they can check it against your policies.""", tone=""),

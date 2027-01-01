@@ -18,6 +18,9 @@ Commit splits its features across four plans. It has phone apps with alerts, a w
    ("Commit Coach", "$39", "2"), ("Commit Workouts", "$69", "6"), ("Commit Team Basic", "$129", "12"), ("Commit Team Premium", "$249", "20"), ("swiro", "$179 ($149 for the first 10 clubs)", "No limit"))}
    <div class="txt after"><p>Extra staff logins on Commit are $12 a month each, and paying for a year costs ten months. Neither company charges per swimmer.</p>
    <p>Commit’s three smaller plans cost less than swiro and leave some features out. The website builder, records and top times come with Team Premium. Compared with that plan, swiro is $70 a month less, or $840 over a year of monthly payments.</p></div></div>''', "sky"),
+  raw(f'''<div class="wrap"><div class="head"><h2>Fees on payments</h2><p>Commit’s rates are the ones its help center gives for US clubs from January 4, 2027. Both companies’ rates include what Stripe charges.</p></div>{table(
+   ("", "swiro", "Commit Swimming"),
+   ("Card payment", "3.5% + 30¢", "3.9% + 30¢"), ("A $180 bill by card", "$6.60", "$7.32"), ("Bank payment", "1.7%", "1.9%"), ("A $180 bill from a bank account", "$3.06", "$3.42"), ("Passing the fee on to families", "No", "Yes, all or part of it"))}</div>''', "white"),
   raw(f'''<div class="wrap"><h2>What each one does</h2>{table(
    ("", "swiro", "Commit Swimming"),
    ("Workouts in coach shorthand", "Yes", "Yes, and different send-offs for subgroups in one workout"),
@@ -45,7 +48,7 @@ Getting a meet in. You can {link("/tools/meet-file-viewer/", "try our meet file 
 
 Logins. Give one to every assistant, board member and volunteer coordinator without counting.""", tone="sky"),
   sec("How to choose", """Check the same three jobs in each one, because they’re the ones a club does all year. Load the host’s file for a meet. Bill a family with three swimmers in three groups, one of whom joined on the 12th. Move a practice and look at what a parent sees.""", tone="white"),
-  src(("Commit Swimming pricing", "https://www.commitswimming.com/pricing"), ("Commit Swimming billing features", "https://www.commitswimming.com/features/club-billing"), ("Commit Swimming meet features", "https://www.commitswimming.com/features/meet-entries-results")),
+  src(("Commit Swimming pricing", "https://www.commitswimming.com/pricing"), ("Commit Swimming billing features", "https://www.commitswimming.com/features/club-billing"), ("Commit Swimming service fees", "https://support.commitswimming.com/coaches/payments/processing-fees"), ("Commit Swimming meet features", "https://www.commitswimming.com/features/meet-entries-results")),
   faq=[("Can we move from Commit to swiro?", f"Yes. Export your members and times as spreadsheets and import them. {link('/switching/', 'How switching works')}"),
    ("Is swiro cheaper than Commit?", "It’s $70 a month less than Team Premium, the Commit plan that includes records, top times and the website builder. Commit’s smaller plans cost less than swiro and include fewer features."),
    ("Is swiro connected with Commit Swimming?", "No. They’re separate companies, and this page is our own reading of what they publish.")],
@@ -86,13 +89,13 @@ page("/compare/sportsengine-motion/", "swiro vs SportsEngine Motion: what you’
   "SportsEngine Motion has no monthly fee and takes 1% of payments. swiro is $179 a month. See what each one comes to for clubs of different sizes.",
   "swiro and SportsEngine Motion: what you’d pay",
   "Motion takes a share of each payment and swiro charges by the month, so the answer depends on how much your club bills.",
-  sec("How each one charges", """Motion’s pricing page lists a $295 fee to start and no monthly subscription. After that it takes a 1% technology fee on each transaction, on top of card processing at 2.9% + 30¢.
+  sec("How each one charges", """Motion’s pricing page lists a $295 fee to start and no monthly subscription. After that it takes a 1% technology fee on each transaction, on top of processing at 2.9% + 30¢ for cards and bank payments.
 
-swiro is $179 a month, or $149 for the first 10 clubs, with the same card fee of 2.9% + 30¢ and nothing else on top. The card fee is equal, so the comparison comes down to 1% of what you bill against $179.""", tone="white"),
-  raw(f'''<div class="wrap"><div class="head"><h2>The sums</h2><p>Card processing is left out because it’s the same for both. Motion’s $295 to start is left out too, since you only pay it once.</p></div>{table(
+swiro is $179 a month, or $149 for the first 10 clubs, and card payments cost 3.5% + 30¢. That’s 0.4% less than Motion’s two fees together. Bank payments are 1.7%, where Motion’s page gives the same fees as for cards.""", tone="white"),
+  raw(f'''<div class="wrap"><div class="head"><h2>The sums</h2><p>These are for a club where every family pays by card. The first 2.9% + 30¢ is left out because both charge it, which leaves 1% for Motion, and $179 plus 0.6% for swiro. Motion’s $295 to start is left out too, since you only pay it once.</p></div>{table(
    ("Club bills a month", "Motion, 1%", "swiro"),
-   ("$5,000", "$50", "$179"), ("$10,000", "$100", "$179"), ("$17,900", "$179", "$179"), ("$30,000", "$300", "$179"), ("$60,000", "$600", "$179"))}
-   <p class="after">The two cost about the same for a club with 100 families paying $180 a month. Motion’s share keeps growing as the club bills more, and swiro’s price doesn’t. At our $149 price they meet at $14,900 a month.</p></div>''', "sky"),
+   ("$5,000", "$50", "$209"), ("$10,000", "$100", "$239"), ("$30,000", "$300", "$359"), ("$44,750", "$448", "$448"), ("$60,000", "$600", "$539"))}
+   <p class="after">On cards, Motion costs less until the club bills about $44,750 a month, or $37,250 at our $149 price. Bank payments change that. If every family paid $180 a month from a bank account, the two would cost the same at about 42 families, and swiro would cost less above that.</p></div>''', "sky"),
   sec("What the price doesn’t tell you", """Motion is made for several kinds of business. Its pages talk about class enrollment, makeup credits and private lessons, and it lists dance studios and gyms before swim clubs.
 
 swiro is made for a competitive club. It knows what a send-off is, which events an 11-year-old can swim, and that a family with three swimmers expects to pay less for the third. It doesn’t sell lessons by the class.""", tone="white"),
@@ -106,11 +109,11 @@ swiro is made for a competitive club. It knows what a send-off is, which events 
    ("Workouts in shorthand with yardage", "Yes", "Ask them to show you"),
    ("Lanes on a timetable", "Yes", "Ask them to show you"),
    ("Reading .hyv and .ev3 meet files", "Yes", "Ask them to show you"),
-   ("Cost as the club grows", "Stays the same", "Rises with what you bill"))}</div>''', ""),
+   ("Cost as the club grows", "The monthly price stays the same, payment fees rise", "Payment fees rise"))}</div>''', ""),
   sec("Two things to read in the terms", """Motion’s pricing page asks for 30 days’ notice to cancel, and says it may switch off a club that hasn’t used its electronic payments after 90 days. If most of your families pay by check, ask what that means for you.""", tone="sky"),
   src(("SportsEngine Motion pricing", "https://www.sportsengine.com/motion/pricing"), ("SportsEngine Motion overview", "https://www.sportsengine.com/motion/")),
   faq=[("Is Motion really free?", "There’s no monthly fee on its pricing page. You pay $295 to start and 1% of each transaction, as well as card processing."),
-   ("At what size do they cost the same?", "When the club bills $17,900 a month. Under that, 1% comes to less than $179, and over it, 1% comes to more."),
+   ("At what size do they cost the same?", "When the club bills about $44,750 a month, if every family pays by card. Motion costs less under that and swiro costs less over it. The more families pay from a bank account, the sooner swiro costs less."),
    ("Does swiro handle swim lessons?", "No. It’s built around the competitive team and doesn’t sell lessons by the class."),
    ("Is swiro connected with SportsEngine?", "No.")],
   related=["/compare/teamunify/", "/pricing/", "/tools/dues-calculator/", "/compare/commit-swimming/"], name="swiro and SportsEngine Motion",

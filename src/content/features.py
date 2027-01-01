@@ -337,10 +337,10 @@ Sibling discounts go by position. The swimmer with the highest dues pays in full
    ("A family doesn’t volunteer", f"Charge the {link('/features/volunteers/', 'buyout you set for missed hours')}, and it goes out as an invoice."),
    ("You want to forgive a bill", "Write it off or add a one-time credit, with a note for your own records."),
    ("Meet fees", "Entry fees and surcharges come from the approved entries, so you don’t type them in again.")), tone="sky"),
-  faq=[("What do card payments cost?", "2.9% + 30¢ for each payment, taken out before the money reaches the club. Checks and cash you record yourself have no fee."),
+  faq=[("What do card payments cost?", "3.5% + 30¢ for each card payment and 1.7% for each bank payment, taken out before the money reaches the club. Checks and cash you record yourself have no fee."),
    ("How does the money reach us?", "You connect the club’s bank account once, and card payments are passed on to it through Stripe."),
    ("Can it bill by itself every month?", "Yes, if you turn that on. Plenty of treasurers keep pressing the button because they like to look first."),
-   ("Can we take bank transfers?", "Families pay online by card. You can record a bank transfer, check or cash payment by hand."),
+   ("Can we take bank transfers?", "Yes. Once Stripe approves your club for them, families can pay an invoice from a US bank account. It costs the club less than a card and takes a few business days to clear. You can also record a transfer, check or cash payment by hand."),
    ("Does it store card numbers?", "No. Parents type them on Stripe’s page.")],
   related=["/features/autopay/", "/features/finance-reports/", "/tools/dues-calculator/", "/guides/setting-dues/"], name="Dues and invoices",
   close=("Check the month, then send it", "swiro works out what every family owes and waits for you to press the button."))
@@ -365,7 +365,7 @@ If a parent pays by hand on the day autopay was going to run, autopay sees the i
 If a parent disputes a charge with their bank, it shows on the invoice. You decide whether to bill it again or write it off.""", tone="white"),
   sec("For the treasurer", more=facts(
    ("Who’s signed up", "A list of families with autopay on, and when each one is charged."),
-   ("The fee", "The same 2.9% + 30¢ as any card payment. Autopay doesn’t cost extra."),
+   ("The fee", "The same 3.5% + 30¢ as any card payment. Autopay doesn’t cost extra."),
    ("Very small balances", "Nothing under 50 cents is charged, because card companies won’t take it."),
    ("Expired cards", "Parents can replace a card at any time. You’ll never be asked for the number."))),
   faq=[("Can we require autopay?", "swiro doesn’t force it. Some clubs put it in their registration agreement and then check the list."),
