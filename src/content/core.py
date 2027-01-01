@@ -1,4 +1,4 @@
-"""Home, pricing, switching, safety, the walkthrough form and the not-found page."""
+"""Home, pricing, switching, safety, the waitlist form, the website’s privacy policy and the not-found page."""
 from kit import *
 
 page("/", "Swim club management software for the whole club | swiro",
@@ -25,14 +25,14 @@ page("/", "Swim club management software for the whole club | swiro",
    (link("/tools/pace-calculator/"), "Work out 50 and 100 pace from a goal time, and a send-off to train it on."),
    (link("/tools/dues-calculator/"), "Find the monthly dues that cover your pool rent, coaches and fees."))}</div>''', ""),
   faq_title="Before you ask",
-  faq=[("What kind of clubs is it for?", f"Year-round clubs with practice groups, coaches, meets and monthly dues. If you run a summer league team, {link('/compare/swimtopia/', 'SwimTopia may suit you better')}."),
+  faq=[("What kind of clubs is it for?", f"Year-round clubs with practice groups, coaches, meets and monthly dues. It works best for a club that trains most of the year."),
    ("What does it cost?", f"$179 a month for the club, however many swimmers, coaches or parents you have. The first 10 clubs pay $149 a month for two years. Card payments also carry a 2.9% + 30¢ fee. The {link('/pricing/', 'pricing page')} has a calculator."),
    ("We’re on TeamUnify or Commit. How hard is it to move?", f"You export your families, swimmers, times and open invoices as spreadsheets and import them during setup. You see what will change before anything is saved, and no emails go to families until you send invitations. {link('/switching/', 'More on switching')}"),
    ("Do swimmers need their own login?", "No. A parent account is enough for everything. You or a parent can add a login for a swimmer, and swimmers under 13 need a parent’s consent on file first."),
    ("Is it in the app store?", f"Not yet. iPhone and Android apps are coming. For now it opens in the phone’s browser, and you can add it to the home screen so it opens like an app. {link('/features/phones/', 'Using swiro on a phone')}"),
    ("Who can see our kids’ information?", f"Parents see their own family, coaches see the team but not its finances, and the public page never lists swimmers. {link('/safety/', 'Safety and privacy')} goes through it role by role.")],
-  after='<div class="wrap under">' + shot("today", "swiro’s Today page for an admin: families who haven’t answered a meet, entries to approve, overdue invoices, registrations to approve and today’s three practices").replace('loading="lazy"', 'fetchpriority="high"') + '</div>', video=["parent", "deck", "meet", "lanes", "bill"], name="Home",
-  close=("See it with your own club’s numbers", "Bring a practice, a meet file or your fee sheet to a walkthrough and we’ll put it into swiro while you watch."))
+  after='<div class="wrap under">' + shot("today", "swiro’s Today page for an admin: families who haven’t answered a meet, entries to approve, overdue invoices, registrations to approve and today’s three practices").replace('loading="lazy"', 'fetchpriority="high"') + '</div>', name="Home",
+  close=("Get your club on the list", "Tell us about your club, and we’ll write to you when we’re ready to set it up."))
 
 cost = '''<form class="cost" data-cost>
     <div class="ctl-row"><label for="f">Families in the club<b data-o="families"></b></label><input id="f" type="range" name="families" min="10" max="400" step="5" value="80"></div>
@@ -65,10 +65,10 @@ page("/pricing/", "Swim team software pricing: $179 a month | swiro",
    ("Who pays the card fee?", "The club. It’s taken from each card payment before the money reaches your bank account."),
    ("Is there a cheaper plan with fewer features?", "No. There’s one plan and it has everything in it."),
    ("Do you charge per coach or per login?", "No. Add every coach, board member, parent and swimmer you want."),
-   ("How do we get the $149 price?", "It goes to the first 10 clubs that sign up. Ask on the walkthrough and we’ll tell you whether any are left."),
-   ("How does that compare with other swim team software?", f"We went through the published prices of the main ones and wrote down what we found on the {link('/compare/', 'comparison pages')}, including where another product is cheaper.")],
+   ("How do we get the $149 price?", "It goes to the first 10 clubs that sign up. Ask when you join the waitlist and we’ll tell you whether any are left."),
+   ("How does that compare with other swim team software?", f"We went through the published prices of the main ones and wrote down what we found on the {link('/compare/', 'comparison pages')}.")],
   related=["/compare/", "/switching/", "/tools/dues-calculator/"], name="Pricing",
-  close=("See it before the board votes", "We’ll show you swiro and answer questions from your treasurer."))
+  close=("Want the $149 price?", "It goes to the first 10 clubs that sign up, and you can ask about it when you join the waitlist."))
 
 page("/switching/", "Switch swim team software without losing data | swiro",
   "Move families, swimmers, best times and open invoices into swiro from spreadsheets, and check every count before anything is saved or emailed.",
@@ -80,6 +80,7 @@ page("/switching/", "Switch swim team software without losing data | swiro",
    ("Answer its questions", "When two rows might be the same family, swiro asks you. It doesn’t guess."),
    ("Check the counts and the money", "Compare the number of swimmers and the total owed with your old system, then import."),
    ("Invite your families", "Importing doesn’t email or charge anyone. Parents hear from you when you send the invitations."))),
+  raw(f'''<div class="wrap"><div class="head"><h2>Three spreadsheets, start to finish</h2><div class="txt"><p>Eighteen swimmers, 90 best times and $1,195 in unpaid invoices go into a sample club. One parent is in there under two family names and two addresses, so swiro asks whether it’s the same family before it lets you import.</p></div></div>{clip("import")}</div>''', "white"),
   raw(f'''<div class="wrap"><div class="head"><h2>What each file needs</h2><p>Extra columns are fine. You leave them unmatched and swiro skips them.</p></div>{table(
    ("What you’re bringing", "What has to be on each row", "What happens to it"),
    ("Families and parents", "A family ID, a parent’s email or the family name", "Makes a household with its contacts"),
@@ -106,7 +107,7 @@ Parents will need to save a card again. Card numbers can’t be exported from on
    ("What happens to the files we upload?", "They’re deleted when the import finishes, and after seven days at the latest if it never does. Columns with things like card or ID numbers are blanked before the file is stored."),
    ("Can we get our data out again later?", "Yes. Rosters, invoices and payments export as spreadsheets, and a club that leaves gets a full copy.")],
   related=["/guides/switching-software/", "/compare/", "/pricing/"], name="Switching to swiro",
-  close=("Find out what your move would take", "Tell us which system you’re on and roughly how many families you have."))
+  close=("Tell us what you’d be moving from", "Join the waitlist and say which system you’re on and roughly how many families you have."))
 
 page("/safety/", "Swimmer privacy and data safety for clubs | swiro",
   "Who can see what in swiro, how accounts for swimmers under 13 work, and what happens when a family asks for its data or wants it deleted.",
@@ -140,31 +141,47 @@ Documents that families upload, like medical forms, open only for the people all
    ("Who takes the card payments?", "Stripe does. Parents type card details on Stripe’s own page."),
    ("What happens to our data if we leave?", "You get a full copy, and then the club’s records are deleted from swiro.")],
   related=["/features/communication/", "/for/boards/", "/features/registration/"], cta=False, name="Safety and privacy",
-  close=("Ask us anything about privacy", "If your board or LSC has a list of questions, send it over before the walkthrough."))
+  close=("Ask us anything about privacy", f"If your board or LSC has a list of questions, send it to <a href='mailto:{MAIL}'>{MAIL}</a>."))
 
-page("/walkthrough/", "Book a walkthrough of swiro for your swim club",
-  "Tell us about your swim club and we’ll show you swiro with your own practice, meet file or fee sheet. Bring your treasurer and your meet entry person.",
-  "Book a walkthrough",
-  "Tell us about your club and we’ll find a time to show you around swiro. Bring your treasurer, or whoever does the meet entries, since they’ll have the hard questions.",
-  raw(f'''<div class="wrap ask-grid"><div class="txt"><h2>What to bring</h2><p>We’d rather show you your own club than a sample one, so any of these will help.</p>
-   <ul class="plain"><li>A practice you ran last week, typed or on paper</li><li>The .hyv or .ev3 file for a meet that’s coming up</li><li>Your fee sheet, with what siblings get off</li><li>A list of what annoys you about the system you have</li></ul><p>You can also write to <a href="mailto:{MAIL}">{MAIL}</a>.</p></div>
+page("/waitlist/", "Join the swiro waitlist for your swim club",
+  "Put your swim club on the swiro waitlist. Tell us what you use now and what you’d like to fix, and we’ll write to you when we’re ready to set you up.",
+  "Join the waitlist",
+  "Tell us about your club and we’ll write to you when we’re ready to set it up.",
+  raw(f'''<div class="wrap ask-grid"><div class="txt"><h2>What helps us to know</h2>
+   <ul class="plain"><li>Roughly how many swimmers and families you have</li><li>What annoys you about the system you have</li><li>When your next season starts</li></ul><p>You can also write to <a href="mailto:{MAIL}">{MAIL}</a>.</p></div>
   <form class="ask" data-to="{MAIL}" action="mailto:{MAIL}" method="post" enctype="text/plain">
     <label>Your name<input name="name" autocomplete="name" required></label>
     <label>Club<input name="club" autocomplete="organization" required></label>
     <label>What do you use now?<select name="system"><option value="">Choose one</option><option>TeamUnify or SportsEngine Motion</option><option>Commit Swimming</option><option>SwimTopia</option><option>Spreadsheets and email</option><option>Something else</option></select></label>
-    <label>Anything you want to see?<textarea name="note" rows="3"></textarea></label>
+    <label>Anything we should know?<textarea name="note" rows="3"></textarea></label>
     <button class="btn" type="submit">Write the email</button>
-    <p class="form-msg" role="status">This opens your email app with the message filled in.</p>
+    <p class="form-msg" role="status">This opens your email app with the message filled in. You’re on the list once you send it.</p>
   </form></div>''', "dark on-dark"),
   raw(f'''<div class="wrap"><h2>While you wait</h2>{facts(
    (link("/tools/workout-calculator/", "Type in a practice"), "The workout box on this site runs the same code as the app."),
    (link("/tools/meet-file-viewer/", "Open a meet file"), "See every event and age group in a host’s file without installing anything."),
    (link("/pricing/", "Work out your cost"), "The calculator counts card fees as well as the subscription."),
-   (link("/compare/", "Compare it"), "We list what the other products do better too."))}</div>''', "white"),
-  faq=[("Do we have to sign up during the walkthrough?", "No. Take what you saw back to your board."),
-   ("Can more than one person join?", "Yes, and it goes better when they do. The head coach, treasurer and meet entry person all care about different things."),
-   ("Do you need access to our current system?", "No. If you want to talk about moving, a list of which reports you can export is enough.")],
-  cta=False, name="Book a walkthrough")
+   (link("/switching/", "Plan your move"), "See which spreadsheets to export from the system you have."))}</div>''', "white"),
+  faq=[("Does joining commit us to anything?", "No. It costs nothing, and you can ask to come off the list whenever you like."),
+   ("What do you do with our details?", f"We use them to write to you about swiro. {link('/privacy/', 'Privacy and cookies')} has the rest.")],
+  cta=False, name="Join the waitlist")
+
+page("/privacy/", "Privacy and cookie policy for swiro.app | swiro",
+  "The swiro.app website sets no cookies, has no analytics or ads, and doesn’t collect or sell anything about you. This page covers the website only.",
+  "Privacy and cookies on this website",
+  "swiro.app doesn’t set cookies, track you, or collect or sell anything about you. Last updated December 31, 2026.",
+  article(
+   ("What this covers", f"""This policy is for the website at swiro.app, which is the one you’re reading. The swiro app that clubs sign in to is separate and has its own privacy policy. {link("/safety/", "Safety and privacy")} describes how the app treats swimmers’ information."""),
+   ("What we collect", """We don’t collect anything from you when you read this website. It has no accounts, analytics, ads or tracking pixels. We have nothing to sell or share, and we don’t sell or share personal information."""),
+   ("Cookies", """This website doesn’t set any cookies, and it doesn’t save anything in your browser’s storage. That’s why there’s no cookie banner. Your browser may keep its own copy of our pages and pictures so they load faster, and you can clear that in its settings."""),
+   ("GitHub, which hosts the site", """The website is served by GitHub Pages. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" rel="noopener">GitHub says</a> it logs and stores the IP address of each visitor for security. We don’t see those logs. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub’s privacy statement</a> explains what it does with them."""),
+   ("Calculators and demos", """The calculators, the workout box and the meet file reader run in your browser. What you type and the files you open stay on your computer and aren’t sent to us."""),
+   ("If you email us", f"""The waitlist form doesn’t send anything by itself. It opens a message in your own email app, and we get it only if you send it. Then we have your email address and whatever you wrote, the same as with any email.
+
+We use that to reply and to write to you about swiro. We don’t sell it or use it for anyone else’s advertising. To come off the waitlist or have your emails deleted, write to <a href="mailto:{MAIL}">{MAIL}</a>."""),
+   ("Links to other websites", """Some pages link to other companies’ websites. Those have their own policies, and may use cookies."""),
+   ("Changes and questions", f"""If this policy changes, we’ll update this page and the date at the top. Questions can go to <a href="mailto:{MAIL}">{MAIL}</a>.""")),
+  cta=False, name="Privacy and cookies")
 
 page("/404.html", "Page not found | swiro", "", "There’s no page in this lane", f'The address may be mistyped, or the page has moved. If a link on our site sent you here, <a href="mailto:{MAIL}">tell us</a> and we’ll fix it.',
   raw(f'''<div class="wrap"><h2>You may have been looking for</h2>{facts((link("/features/"), "What swiro does for practices, meets, billing and families"), (link("/pricing/"), "$179 a month for the whole club"), (link("/tools/"), "Time converter, workout calculator, meet file viewer and more"), (link("/guides/"), "Meet files, dues, training zones and lanes"))}</div>''', "white"),

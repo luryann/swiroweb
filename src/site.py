@@ -5,7 +5,7 @@ import datetime, hashlib, html, importlib, json, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from kit import CLIPS, MAIL, OUT, PAGES, SITE, plain
 
-for part in ("core", "features", "people", "compare", "calculators", "guides"):
+for part in ("core", "features", "people", "compare", "calculators", "guides", "blog"):
     importlib.import_module(f"content.{part}")
 from content.menu import FOOT, MENU, MOVED
 
@@ -18,7 +18,7 @@ def named(x):
 for p in PAGES.values():
     p.update({k: named(p[k]) for k in ("lede", "body", "faq", "close", "after")})
 
-HUBS = {"features": "/features/", "for": "/for/", "compare": "/compare/", "tools": "/tools/", "guides": "/guides/"}
+HUBS = {"features": "/features/", "for": "/for/", "compare": "/compare/", "tools": "/tools/", "guides": "/guides/", "blog": "/blog/"}
 asset = lambda f: f"/assets/{f}?v=" + hashlib.sha256((OUT / "assets" / f).read_bytes()).hexdigest()[:10]
 name = lambda p: html.escape(PAGES[p]["name"], quote=False)
 
@@ -80,8 +80,9 @@ def main_html(p):
     trail = crumbs(p)
     nav = "" if not trail else '<nav class="crumbs wrap" aria-label="Breadcrumb"><ol>' + "".join(
         f'<li><a href="{t}">{"Home" if t == "/" else name(t)}</a></li>' for t in trail[:-1]) + f'<li aria-current="page">{name(p["path"])}</li></ol></nav>'
-    ask = f'<a class="btn" href="{p["see"][0]}">{p["see"][1]}</a>' if p["see"] else "" if not p["cta"] else '<a class="btn" href="/walkthrough/">Book a walkthrough</a>'
-    out = [f'<section class="{p["hero_class"]}">{nav}<div class="wrap open"><h1>{p["h1"]}</h1><div class="side"><p class="lede">{p["lede"]}</p>{ask}</div></div>{p["after"]}</section>']
+    ask = f'<a class="btn" href="{p["see"][0]}">{p["see"][1]}</a>' if p["see"] else "" if not p["cta"] else '<a class="btn" href="/waitlist/">Join the waitlist</a>'
+    lede = f'<p class="lede">{p["lede"]}</p>' if p["lede"] else ""
+    out = [f'<section class="{p["hero_class"]}">{nav}<div class="wrap open"><h1>{p["h1"]}</h1><div class="side">{lede}{ask}</div></div>{p["after"]}</section>']
     tones, i = ["white", "", "sky", "white", "", "white"], 0
     last = None
     for tone, inner in p["body"]:
@@ -100,7 +101,7 @@ def main_html(p):
         out.append(f'<section class="band slim {t}"><div class="wrap"><h2 class="small">Read next</h2><ul class="next">{r}</ul></div></section>')
     if p["close"]:
         h, t = p["close"]
-        out.append(f'<section class="band dark on-dark"><div class="wrap head last"><h2>{h}</h2><div class="txt"><p class="lede">{t}</p><a class="btn" href="/walkthrough/">Book a walkthrough</a></div></div></section>')
+        out.append(f'<section class="band dark on-dark"><div class="wrap head last"><h2>{h}</h2><div class="txt"><p class="lede">{t}</p><a class="btn" href="/waitlist/">Join the waitlist</a></div></div></section>')
     return "\n".join(out)
 
 
@@ -109,7 +110,7 @@ def document(p, body):
     lost = p["path"] == "/404.html"
     extra = f'<script src="{asset("tools.js")}" defer></script>' if p["app"] else ""
     foot = "".join(f'<div><p>{h}</p><ul>' + "".join(f'<li><a href="{l}">{name(l)}</a></li>' for l in ls) + "</ul></div>" for h, ls in FOOT)
-    index = '<meta name="robots" content="noindex">' if lost else f'<link rel="canonical" href="{url}">\n<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">'
+    index = '<meta name="robots" content="noindex">' if lost or p["hidden"] else f'<link rel="canonical" href="{url}">\n<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">'
     return f'''<!doctype html>
 <html lang="en-US">
 <head>
@@ -141,7 +142,7 @@ def document(p, body):
 <header class="{p["hero_class"]}"><div class="wrap top">
   <a class="brand" href="/" aria-label="swiro home"><img src="/assets/logo-black.svg" alt="swiro" width="148" height="32"></a>
   <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
-  <nav id="nav" aria-label="Main">{menu(p["path"])}<a class="btn" href="/walkthrough/">Book a walkthrough</a></nav>
+  <nav id="nav" aria-label="Main">{menu(p["path"])}<a class="btn" href="/waitlist/">Join the waitlist</a></nav>
 </div></header>
 <main id="main">
 {body}
@@ -190,7 +191,7 @@ def check(written):
             if not re.search(r'alt="[^"]{3,}"', m): say(f"picture without words: {m[:80]}")
         json.loads(re.search(r'ld\+json">(.*?)</script>', doc).group(1))
     for k, v in into.items():
-        if len(v) < 2 and k not in ("/", "/404.html"): bad.append(f"{k}: only {len(v)} pages link to it from their text")
+        if len(v) < 2 and k not in ("/", "/404.html", "/privacy/") and not k.startswith("/blog/"): bad.append(f"{k}: only {len(v)} pages link to it from their text")
     return bad
 
 
@@ -209,6 +210,7 @@ def main():
         old = dates.get(path)
         if old: p["first"] = old["first"]
         if old and old["mark"] == mark: p["date"] = old["date"]
+        if p["published"]: p["first"] = p["published"]
         dates[path] = {"mark": mark, "date": p["date"], "first": p["first"]}
         written[path] = document(p, body)
     bad = check(written)
@@ -217,9 +219,12 @@ def main():
     for path, doc in written.items():
         f = OUT / (path.strip("/") if path.endswith(".html") else path.strip("/") + "/index.html").lstrip("/")
         f.parent.mkdir(parents=True, exist_ok=True); f.write_text(relative(path, doc), encoding="utf-8")
+    for a in ("/walkthrough/",):  # GitHub Pages ignores _redirects, and this address has been public
+        f = OUT / a.strip("/") / "index.html"; f.parent.mkdir(exist_ok=True)
+        f.write_text(f'<!doctype html><html lang="en-US"><meta charset="utf-8"><title>Moved | swiro</title><link rel="canonical" href="{SITE}{MOVED[a]}"><meta http-equiv="refresh" content="0; url=..{MOVED[a]}"><p>This page is now at <a href="..{MOVED[a]}">{SITE}{MOVED[a]}</a>.</p></html>\n', encoding="utf-8")
     (OUT / "CNAME").write_text(SITE.split("//")[1] + "\n")  # tells GitHub Pages the domain
     log.write_text(json.dumps({k: dates[k] for k in PAGES}, indent=1) + "\n")
-    real = [p for k, p in PAGES.items() if k != "/404.html"]
+    real = [p for k, p in PAGES.items() if k != "/404.html" and not p["hidden"]]
     shots = lambda p: "".join(f"<image:image><image:loc>{SITE}{s}</image:loc></image:image>" for s in dict.fromkeys(re.findall(r'<img class="shot[^>]*src="([^"]+)"', written[p["path"]])))
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' +
         "".join(f'<url><loc>{SITE}{p["path"]}</loc><lastmod>{p["date"]}</lastmod>{shots(p)}</url>\n' for p in real) + "</urlset>\n")

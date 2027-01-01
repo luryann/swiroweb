@@ -13,7 +13,8 @@
 /season.html /features/season-plans/ 301
 /people.html /for/ 301
 /faq.html /pricing/ 301
-/waitlist.html /walkthrough/ 301
+/waitlist.html /waitlist/ 301
+/walkthrough/ /waitlist/ 301
 /index.html / 301
 /src/* / 301
 /README.md / 301

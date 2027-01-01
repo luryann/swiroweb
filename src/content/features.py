@@ -11,15 +11,17 @@ page("/features/workouts/", "Swim workout builder that reads coach shorthand | s
 Rounds go in curly brackets or under a line like “4 rounds:”. A set can name its own reps, so “1-4 kick” on the next line changes the first four without adding yardage. Words swiro doesn’t know stay with the set as a note, which is where “breathe every 5” belongs.
 
 When a line can’t be read at all, swiro shows the line number and leaves the rest of the practice alone. It won’t quietly drop a set and give you the wrong total. {link("/guides/workout-shorthand/", "The full list of what you can type")}""", tone="white"),
-  sec("Keep a library and reuse it", """Save a practice as a template, tag it, and search for it by name, tag or something in the sets. Each row shows the distance, how long it takes and how the effort is spread, so you can find a 2,500-yard threshold day that fits in an hour without opening six of them.
+  sec("Keep a library and reuse it", """In the recording, six lines typed by a coach come out as 2,900 yards and about 45 minutes, and saving them puts the practice at the top of the library.
 
-When you schedule a template, that practice gets its own copy. Changing Tuesday’s version for a group that’s short a lane doesn’t touch the original or the version you gave Senior.""", shot("workout-library", "Workout library listing four saved practices with distance, time, effort and tags, each with a Schedule button"), tone="sky"),
+Save a practice as a template, tag it, and search for it by name, tag or something in the sets. Each row shows the distance, how long it takes and how the effort is spread, so you can find a 2,500-yard threshold day that fits in an hour without opening six of them.
+
+When you schedule a template, that practice gets its own copy. Changing Tuesday’s version for a group that’s short a lane doesn’t touch the original or the version you gave Senior.""", clip("write"), tone="sky"),
   sec("See the whole week by group", """The schedule has a row for each group and a column for each day. Yardage adds up down the side, and a practice that has a time but no sets yet is outlined, with a warning at the top for anything in the next seven days.
 
 Pool, time and group are on every card. If you move a practice, families see the new time and their calendars update.""", shot("training-week", "Weekly training schedule with rows for Bronze, Gold, Ripple and Senior and one practice marked as having no sets yet")),
   sec("Read it from across the deck", """Deck view puts the practice on a phone or tablet in large type with the send-off beside each set. Tap a set when it’s done and it dims, so you don’t lose your place when someone’s goggles break.
 
-If you’d rather have paper at the lane ends, print the page. Swimmers and parents can see the practice too once it’s on the schedule.""", shot("phone-deck", "Threshold Tuesday in deck view on a phone, with sets and send-offs in large type"), flip=True),
+If you’d rather have paper at the lane ends, print the page. Swimmers and parents can see the practice too once it’s on the schedule.""", clip("ondeck"), flip=True),
   sec("Details worth knowing", more=facts(
    ("Courses", "Write for short course yards, short course meters or long course. Time estimates use the send-offs you give."),
    ("Seven effort zones", "REC, EN1 to EN3 and SP1 to SP3. You can type the code or a word like threshold, lactate or sprint."),
@@ -33,7 +35,7 @@ If you’d rather have paper at the lane ends, print the page. Swimmers and pare
    ("Can assistants use the library?", "Yes. Every coach on the staff shares it."),
    ("Is there a limit on how many workouts I save?", "No. Archive the ones you’ve stopped using so they don’t crowd the list.")],
   after=workout(SPRINT), related=["/tools/workout-calculator/", "/features/season-plans/", "/features/training-reports/", "/guides/training-zones/"],
-  name="Workouts", close=("See it with your own practice", "Bring last week’s workouts to the walkthrough and we’ll type them in together."))
+  name="Workouts", close=("Type it once", "A practice you write in swiro goes on the schedule, out to the deck and into your yardage reports."))
 
 page("/features/training-reports/", "Swim training reports: yardage and attendance | swiro",
   "Weekly yardage by group, attendance rates and effort zones for each swimmer, worked out from the practices you wrote and the roll you took.",
@@ -62,7 +64,7 @@ These are estimates. swiro knows the practice you wrote and who was there. It ca
    ("Can I change an old roll call?", "Yes. Open the practice, fix the mark and the numbers update."),
    ("Can I compare this season with last season?", "You can look back up to 26 weeks on this page. Progress reports compare times between two seasons.")],
   related=["/features/roll-call/", "/features/season-plans/", "/features/check-ins/", "/for/coaches/"], name="Training reports",
-  close=("Bring your toughest group question", "We’ll show you which report answers it, or tell you that none of them does."))
+  close=("Stop adding up yardage by hand", "The reports come from the practices you write and the roll you take, so there’s nothing extra to fill in."))
 
 page("/features/season-plans/", "Swim season planning by phase and weekly yards | swiro",
   "Split a swim season into base, build and taper phases, set weekly yardage for each group, and see planned yards against the target every week.",
@@ -91,7 +93,7 @@ What it does speed up is the writing. {link("/features/workouts/", "Workouts")} 
    ("Does it handle long course?", "Yes. Meters are converted so that bars from different courses can sit side by side."),
    ("Can parents see the plan?", "No. Families see the practice schedule. The plan is for coaches and admins.")],
   related=["/features/workouts/", "/features/training-reports/", "/guides/training-zones/", "/guides/lane-planning/"], name="Season plans",
-  close=("Plan a phase with us", "Tell us when your big meet is and we’ll lay out a season in swiro during the walkthrough."))
+  close=("Plan back from your big meet", "Set the phases and a weekly target, and swiro shows what you’ve really written against them."))
 
 page("/features/lanes/", "Swim lane scheduling for clubs sharing a pool | swiro",
   "Book lanes by dragging groups on a timetable, see clashes and crowded lanes before practice, and fill a whole week from each group’s usual times.",
@@ -106,11 +108,11 @@ Practices that don’t have lanes yet show up as dashed outlines where they’d 
   sec("The week at a glance", """Switch to the week and each day is a column. This is the view to have open when the pool tells you a water polo tournament needs lanes 1 to 4 on Thursday.
 
 A group that swims the same lanes every week only needs booking once. If you change one day, swiro asks whether you mean just that day or that day and every one after it. Weeks that have already happened stay as they were.""", shot("lanes-week", "Week view of lane bookings at Ridgeview Community Pool with groups in different colours from Monday to Sunday")),
-  sec("Fill a schedule from usual times", f"""Tell swiro that Bronze swims Monday, Wednesday and Friday from four to five. Do that for each group, press Fill schedule, and it adds the practices for the dates you choose and books lanes for the ones that need them. You see the list before it does anything.
+  sec("Fill a schedule from usual times", f"""Tell swiro that Bronze swims Monday, Wednesday and Friday from four to five. Do that for each group, press Fill schedule, and it adds the practices for the dates you choose and books lanes for the ones that need them. You see the list before it does anything, and the recording shows three weeks it filled.
 
 It only ever adds. A practice you’ve already moved or cancelled won’t come back in its old slot.
 
-If you’re starting from nothing, our {link("/guides/lane-planning/", "guide to planning lanes")} goes through how many swimmers fit and how to split a pool between groups.""", tone="sky"),
+If you’re starting from nothing, our {link("/guides/lane-planning/", "guide to planning lanes")} goes through how many swimmers fit and how to split a pool between groups.""", clip("fill"), tone="sky"),
   sec("Pools have their own rules", more=facts(
    ("Lane numbers", "If your rented lanes are 3 to 8, number them that way and the chart matches the pool."),
    ("Opening hours", "Put in the pool’s hours and swiro warns you about a practice outside them."),
@@ -122,8 +124,8 @@ If you’re starting from nothing, our {link("/guides/lane-planning/", "guide to
    ("Who can change lanes?", "Coaches and admins. Parents and swimmers see their practice time and pool."),
    ("Does this talk to the pool’s own booking system?", "No. You enter the lanes the pool has given you."),
    ("Does moving a block move the practice?", "Yes, when you change its time. Families see the new time, and their linked calendars update.")],
-  related=["/guides/lane-planning/", "/features/coaching-staff/", "/features/workouts/", "/features/calendar/"], video=["lanes"], name="Lane booking",
-  close=("Bring your pool contract", "Tell us your lanes and hours and we’ll set up a real week during the walkthrough."))
+  related=["/guides/lane-planning/", "/features/coaching-staff/", "/features/workouts/", "/features/calendar/"], name="Lane booking",
+  close=("See the whole pool at once", "Every group, lane and hour is on one chart, and you move a group by dragging it."))
 
 page("/features/roll-call/", "Swim practice attendance app that works offline | swiro",
   "Take swim practice attendance on a phone with one tap per swimmer. Marks are kept when the pool has no signal and sent when it comes back.",
@@ -148,8 +150,8 @@ If you’re signed out before everything has gone, the waiting marks are kept on
    ("What about a swimmer who’s visiting another group?", "Mark them on the practice they came to."),
    ("What does excused do?", "It records that they were away with a reason, and leaves that day out of their attendance rate."),
    ("Does it notify parents when a swimmer is absent?", "No. Parents can see attendance, but swiro doesn’t send a message for each absence.")],
-  related=["/features/training-reports/", "/features/phones/", "/features/coaching-staff/", "/for/coaches/"], video=["deck"], name="Roll call",
-  close=("Try it standing up", "We’ll give you a sample group during the walkthrough so you can take roll on your own phone."))
+  related=["/features/training-reports/", "/features/phones/", "/features/coaching-staff/", "/for/coaches/"], name="Roll call",
+  close=("Take roll while they’re getting in", "Tap a name as each swimmer walks in. If the pool wifi drops, the marks wait on the phone and send later."))
 
 page("/features/coaching-staff/", "Coach scheduling, cover and hours for swim clubs | swiro",
   "Put coaches on practices, see which ones nobody is covering, find cover when someone’s away, and keep a record of the hours each coach worked.",
@@ -160,7 +162,7 @@ page("/features/coaching-staff/", "Coach scheduling, cover and hours for swim cl
 Give a coach a group for the season and they’re on all its practices. Change one day without touching the rest.""", shot("coach-shifts", "Coaching page listing practices for the week, with several marked as having no coach"), tone="white"),
   sec("Asking for cover", """A coach who can’t make Thursday opens the shift and asks for cover, with a note if they want to add one. An admin sees the request and picks someone, and swiro shows what stands against each choice, like being at another pool until 4:30.
 
-Once someone is chosen the schedule changes for everyone. Nobody has to remember a conversation from the parking lot.""", tone="sky"),
+Once someone is chosen the schedule changes for everyone. Nobody has to remember a conversation from the parking lot.""", clip("cover"), tone="sky"),
   sec("Hours and time off", more=facts(
    ("Hours worked", "Coaches log the time they worked each day with a note, and an admin approves it."),
    ("Weekly hours", "Say when each coach is normally available, and swiro points out shifts that fall outside it."),
@@ -174,7 +176,7 @@ Coaches can’t see the club’s finances. If a coach is also a parent in the cl
    ("Can coaches see each other’s hours?", "No. Each coach sees their own, and admins see everyone’s."),
    ("Does it work for lifeguards and volunteers?", f"It’s built for coaches. Meet volunteers have {link('/features/volunteers/', 'their own page')}.")],
   related=["/features/lanes/", "/features/roll-call/", "/for/coaches/", "/features/volunteers/"], name="Coach shifts and cover",
-  close=("Show us a messy week", "Tell us who coaches what and we’ll set up the week you’re dreading."))
+  close=("Know who’s covering Thursday", "Coaches, cover and hours sit on the same schedule as the practices."))
 
 page("/features/check-ins/", "Swimmer wellness check-ins: sleep and soreness | swiro",
   "Swimmers report sleep, soreness, energy, stress and mood in under a minute. Coaches see the last two weeks and who’s worth a word before practice.",
@@ -182,7 +184,7 @@ page("/features/check-ins/", "Swimmer wellness check-ins: sleep and soreness | s
   "Swimmers answer six quick questions on their phone. You see the last two weeks for the group and who might need a word.",
   sec("Less than a minute to fill in", """Hours of sleep, how well they slept, energy, soreness, stress and mood. Each one is a tap on a scale from one to five, with room for a note like “left shoulder.”
 
-A swimmer can do it from their own login, or a parent can do it for a younger one. If they’ve already checked in today they can change it.""", shot("phone-checkin", "Daily check-in on a phone asking about sleep, energy, soreness and stress on scales from one to five"), flip=True, tone="white"),
+A swimmer can do it from their own login, or a parent can do it for a younger one. If they’ve already checked in today they can change it.""", clip("checkin"), flip=True, tone="white"),
   sec("Two weeks on one screen", """Each swimmer is a row, each day is a square, and the color runs from red to blue. One red day is a bad night. A row that goes from blue to pale to red over a week is a conversation.
 
 At the top, swiro lists anyone whose latest check-in was low or who wrote something you should read before they get in.""", shot("check-ins", "Coach view of check-ins with a grid of colored scores for three swimmers over two weeks"), tone="sky"),
@@ -199,7 +201,7 @@ Start with your oldest group and ask them to do it on the way to the pool. Keep 
    ("Can we make it required?", "swiro doesn’t enforce it. The coach’s page does show how many swimmers haven’t checked in for a while."),
    ("Can we change the questions?", "No, the six questions are fixed, so that one month can be compared with another.")],
   related=["/features/training-reports/", "/for/swimmers/", "/safety/", "/features/season-plans/"], name="Daily check-ins",
-  close=("Ask your senior group what they’d say", "We’ll show you both sides, the phone and the coach’s page."))
+  close=("Hear about the sore shoulder early", "A swimmer answers a few questions on a phone, and the coach sees the answers on their own page."))
 
 page("/features/meet-entries/", "Swim meet entry software for .hy3, .sd3 and .ev3 | swiro",
   "Read the host’s .ev3 or .hyv file, collect answers from parents, approve entries and download .sd3 and .hy3 files with two printed reports.",
@@ -210,7 +212,7 @@ page("/features/meet-entries/", "Swim meet entry software for .hy3, .sd3 and .ev
 
 If the host sent both a .hyv and an .ev3, swiro compares them and tells you where they disagree. That happens more often than you’d hope, usually after an age group was added late.
 
-You can limit a meet to certain groups. Families outside those groups won’t see it at all, so a travel meet doesn’t lead to fifty questions from Bronze parents.""", tone="white"),
+You can limit a meet to certain groups. Families outside those groups won’t see it at all, so a travel meet doesn’t lead to fifty questions from Bronze parents.""", clip("hostfile"), tone="white"),
   sec("Families answer on their phones", """A parent says who’s going and picks from the events that swimmer is allowed to enter, by age on the host’s date and by gender. They can come for one session of a three-day meet and say so.
 
 You can let swimmers pick their own events too. Either way a coach can change anything before the lock. The meet page shows who hasn’t answered, with a button that copies those families’ emails.""", clip("parent")),
@@ -220,7 +222,7 @@ Once you finalize, the download has the .sd3 and .hy3 files, entries by event, e
   raw('''<div class="wrap beside"><div class="txt"><h2>This is the report that came out of it</h2><p>Every seed time says which meet it came from, so a parent asking about a 29.59 gets an answer. An asterisk means someone typed the time in.</p><a class="btn" href="/assets/demo/sample-entries.zip" download>Download all five files</a></div>
   <a href="/assets/demo/entries-by-event.pdf"><img class="paper" src="/assets/demo/entries-by-event.webp" width="1100" height="1424" alt="First page of the entries by event report for New Year Time Trial. Opens the PDF" loading="lazy" decoding="async"></a></div>''', "white"),
   sec("Who has answered, in one list", """The commitments page is the one to open the night before the deadline. It counts who’s going, who isn’t, who hasn’t said, and who said yes but never picked an event. That last group is the one that gets forgotten.""", shot("meet-answers", "Commitments page for January Invitational showing 8 swimmers who haven’t answered, 14 going and 7 not going")),
-  sec("Import the results on Sunday night", f"""Give swiro the host’s .sd3 file. It matches swims by USA Swimming ID, then by name and birthday, and lists any it couldn’t match. Prelims and finals are kept as separate swims. Best times update, and it tells you which {link("/features/records/", "team records")} fell.""", shot("team-records", "Team records page with women’s and men’s records for each event, the swimmer, and the meet where it was set"), tone="sky"),
+  sec("Import the results on Sunday night", f"""Give swiro the host’s .sd3 file. It matches swims by USA Swimming ID, then by name and birthday, and lists any it couldn’t match. Prelims and finals are kept as separate swims. Best times update, and so does the {link("/features/records/", "record board")}. In the recording that includes Yusuf Haddad’s 100 breast.""", clip("results"), tone="sky"),
   sec("Details meet entry people ask about", more=facts(
    ("Age-up date", f"Ages use the date in the host’s file, which isn’t always the first day of the meet. You can change it. {link('/guides/age-up-date/', 'What the age-up date does')}"),
    ("Seed times", "They come from the swimmer’s best in the same course. A time you type in stays put."),
@@ -233,16 +235,16 @@ Once you finalize, the download has the .sd3 and .hy3 files, entries by event, e
    ("Can we add a meet without a file?", "Yes. Add the events by hand on the meet’s Events tab."),
    ("What if an entry changes after we’ve sent the file?", "Make the change, download again and send the new files. The log in the ZIP is dated, so the host can tell them apart."),
    ("Can you import .hy3 results?", "No. Results come from .sd3 files. Hosts can nearly always send one if you ask.")],
-  related=["/guides/meet-entry-checklist/", "/tools/meet-file-viewer/", "/features/relays/", "/for/meet-entry/"], video=["parent", "meet"], name="Meet entries",
-  close=("Bring a meet you’re working on", "We’ll load the host’s file during the walkthrough and take it through to the entry files."))
+  related=["/guides/meet-entry-checklist/", "/tools/meet-file-viewer/", "/features/relays/", "/for/meet-entry/"], name="Meet entries",
+  close=("Start from the host’s file", "swiro takes it from there to the .hy3 and .sd3 files you send back."))
 
 page("/features/relays/", "Swim relay builder that finds the fastest four | swiro",
   "Build medley and free relays from best times, try different orders, pin a swimmer to a leg, and send relay lineups with your meet entries.",
   "Relays worked out from everyone’s best times",
   "Pick a meet and an event. swiro lines up the fastest A relay it can find, then B and C from whoever’s left, and you take it from there.",
-  sec("Change one leg and watch the total", """In the picture, Relay A adds up to 4:48.49 and Relay B to 5:30.11. Each leg shows the swimmer and the time it’s using. Swap someone and the total changes straight away.
+  sec("Change one leg and watch the total", """In the recording, Relay A starts at 4:48.49. Leaving Niamh out moves Nneka to freestyle, and the total goes to 4:51.15. Putting Ava on backstroke by hand takes it to 5:03.08, and swiro says how far that is from the fastest four.
 
-Pin a swimmer to a leg when you’ve promised them the anchor, or leave someone out when they’re saving themselves for the 500. swiro rebuilds around what you’ve fixed. Swimmers who aren’t on a relay are listed underneath, so nobody is forgotten by accident.""", shot("relay-builder", "Relay builder for New Year Time Trial with an A relay at 4:48.49 and a B relay at 5:30.11, and a swimmer for each stroke"), tone="white"),
+Pin a swimmer to a leg when you’ve promised them the anchor, or leave someone out when they’re saving themselves for the 500. swiro rebuilds around what you’ve fixed. Swimmers who aren’t on a relay are listed underneath, so nobody is forgotten by accident.""", clip("relays"), tone="white"),
   sec("Ages and eligibility", """Relays use age on the meet’s age-up date, the same as individual events. An 11-12 relay only offers swimmers who are 11 or 12 that day, and it will say when there are only enough for two of the three you asked for.
 
 You can build medley or free, for girls, boys or mixed, at 100, 200 or 400. There’s an allowance for flying starts that you can turn up or down, since legs two to four are usually a few tenths quicker than a flat start.""", tone="sky"),
@@ -259,7 +261,7 @@ Mixed relays and alternates aren’t written to the files yet. swiro tells you w
    ("Do relay legs count as best times?", "No. Relay legs you build are estimates and don’t touch anyone’s times."),
    ("Can I change the relay at the meet?", "Yes. Save a new lineup for your records and give the host their relay card as usual.")],
   related=["/tools/relay-calculator/", "/features/meet-entries/", "/features/times/", "/features/records/"], name="Relay builder",
-  close=("Settle an argument about the A relay", "Bring four best times for each stroke and we’ll build it while you watch."))
+  close=("Settle an argument about the A relay", "swiro fills in relays from the times it already has, and the total changes as you swap swimmers."))
 
 page("/features/times/", "Best times, time standards and progress reports | swiro",
   "Track swimmers’ best times, import time standards, see how far each swimmer is from a cut, and find out who improved most between two seasons.",
@@ -267,7 +269,7 @@ page("/features/times/", "Best times, time standards and progress reports | swir
   "Times come in from meet results and stay up to date. Swimmers see what they need to drop, and you see who’s nearly there.",
   sec("The whole team on one sheet", """Best times are a grid with swimmers down the side and events across the top. Filter it by group, course, or girls and boys. At the top it says which meet the latest bests came from, and the biggest drops are marked.
 
-Click any time to see the swims behind it, with the date and meet.""", shot("best-times", "Best times table with swimmers in rows and events in columns, with 127 best times from one meet"), tone="white"),
+Click any time to see the swims behind it, with the date and meet.""", clip("besttimes"), tone="white"),
   sec("Cut sheets that tell you who has them", """Import a set of standards from a spreadsheet or the .st2 file your LSC publishes, or type them in. swiro lays them out the way you’d see them printed, with girls on one side and boys on the other, and adds how many of your swimmers have each one.
 
 Under every cut there’s a small bar. Three of four 11-12 girls with a BB time in the 100 free is easy to see, and so is an event where nobody is close.""", shot("time-standards", "Cut sheet for ages 11 to 12 with girls’ and boys’ standards and how many swimmers have met each one"), tone="sky"),
@@ -285,13 +287,13 @@ Coaches use it for awards, and for noticing the swimmer who got better in five e
    ("Who sees the top times list?", "Everyone signed in to the club. It isn’t shown on the public page."),
    ("Can I bring in times from our old system?", f"Yes, from a spreadsheet. {link('/switching/', 'How importing works')}")],
   related=["/features/records/", "/tools/swim-time-converter/", "/for/swimmers/", "/features/meet-entries/"], name="Times and standards",
-  close=("Load your own results", "Send us an .sd3 from a recent meet and we’ll have your times in swiro for the walkthrough."))
+  close=("Keep every time in one place", "Import the .sd3 after a meet and each swimmer’s best times are up to date."))
 
 page("/features/records/", "Team record board that updates from meet results | swiro",
   "Keep swim team records by age group, course and gender. New records are found when you import results, and locked ones wait for approval.",
   "A record board that notices when a record falls",
   "Import a meet’s results and swiro checks every swim against your records. You find out on Sunday night, before the parent does.",
-  raw(f'<div class="wrap">{shot("team-records", "Team records page with women’s and men’s records for each event, the swimmer, and the meet where it was set")}</div>', "sky"),
+  raw(f'<div class="wrap">{clip("results")}</div>', "sky"),
   sec("How records are kept", """There’s a board for each course, for girls and boys, and for each age group from 8 and under up to 17-18 and open. Age is the swimmer’s age on the first day of the meet where they swam it.
 
 Each record shows the swimmer, the time, the date and the meet. Open one and you get the history, so you can see that the 13-14 100 fly has been broken four times since 2019 and by whom.""", tone="white"),
@@ -307,12 +309,12 @@ After that, import past .sd3 files if you have them. It checks each one and fill
    ("Conversions", "A yards swim never counts for a meters record."),
    ("Who can edit", "Only admins can add, lock, approve or remove a record. Everyone can look."),
    ("Outside the club", "Records are for people signed in to your club. They aren’t on the public page."))),
-  faq=[("Do I have to check every meet by hand?", "No. The results import lists the new records it found."),
+  faq=[("Do I have to check every meet by hand?", "No. Importing the results updates the board, and the bottom of the page says how many records came from the last meet."),
    ("What happens if two swimmers tie?", "The first swimmer to set it stays on the board. An admin can add a note or an entry by hand."),
    ("Can we have a record for 10 and unders?", "The age groups are 8 and under, 9-10, 11-12, 13-14, 15-16, 17-18 and open."),
    ("Can we print the board?", "Yes, from the browser’s print command.")],
   related=["/features/times/", "/features/meet-entries/", "/for/swimmers/", "/features/relays/"], name="Team records",
-  close=("Take a photo of your record board", "Bring it to the walkthrough and we’ll type in a few to show you how it works."))
+  close=("Keep the record board up to date", "When an imported result beats a team record, swiro tells you."))
 
 page("/features/billing/", "Swim club billing: dues, sibling discounts, fees | swiro",
   "Set monthly dues by group and discounts for siblings, check every family’s charges before sending, and collect by card, check or autopay.",
@@ -340,8 +342,8 @@ Sibling discounts go by position. The swimmer with the highest dues pays in full
    ("Can it bill by itself every month?", "Yes, if you turn that on. Plenty of treasurers keep pressing the button because they like to look first."),
    ("Can we take bank transfers?", "Families pay online by card. You can record a bank transfer, check or cash payment by hand."),
    ("Does it store card numbers?", "No. Parents type them on Stripe’s page.")],
-  related=["/features/autopay/", "/features/finance-reports/", "/tools/dues-calculator/", "/guides/setting-dues/"], video=["bill"], name="Dues and invoices",
-  close=("Ask the billing questions now", "Bring your fee sheet to the walkthrough and we’ll set up your groups and discounts with you."))
+  related=["/features/autopay/", "/features/finance-reports/", "/tools/dues-calculator/", "/guides/setting-dues/"], name="Dues and invoices",
+  close=("Check the month, then send it", "swiro works out what every family owes and waits for you to press the button."))
 
 page("/features/autopay/", "Autopay for swim team dues | swiro",
   "Let families save a card and pay swim dues automatically on the day they choose. See how declined cards, refunds and account credit are handled.",
@@ -371,7 +373,7 @@ If a parent disputes a charge with their bank, it shows on the invoice. You deci
    ("Can two parents each pay half?", "Both parents can see and pay the family’s invoices, and an invoice can take more than one payment. Autopay uses one card per family."),
    ("Do saved cards move over from our old system?", "No. Each parent saves their card again.")],
   related=["/features/billing/", "/features/finance-reports/", "/for/treasurers/", "/for/parents/"], name="Autopay",
-  close=("Work out how much chasing you’d save", "Tell us how many families pay late now and we’ll show you what the page would look like."))
+  close=("Spend fewer evenings chasing payments", "A parent saves a card once and swiro pays each invoice from it."))
 
 page("/features/finance-reports/", "Swim club financial reports for treasurers | swiro",
   "See who owes what and how late it is, monthly revenue by fee, deposits matched to your bank, and QuickBooks files for your accountant.",
@@ -386,7 +388,7 @@ Refunds and write-offs are shown as what they are. A $200 payment with $50 refun
   sec("Deposits that match the bank", """Card payments reach your bank in batches, which is why treasurers spend evenings with a calculator. The deposits report lists the payments by day and how they were paid, so you can tick them off against the statement.
 
 Each night swiro also checks its own books, comparing invoices, payments and credits, and flags anything that doesn’t add up."""),
-  sec("QuickBooks", """swiro exports invoices and payments as CSV files that you or your bookkeeper can import into QuickBooks. It’s a file you download. There isn’t a live connection that posts each deposit by itself, and if you need one, Commit has it and we don’t.""", tone="white"),
+  sec("QuickBooks", """swiro exports invoices and payments as CSV files that you or your bookkeeper can import into QuickBooks. It’s a file you download. There isn’t a live connection that posts each deposit by itself.""", tone="white"),
   sec("Also in reports", more=facts(
    ("Outstanding invoices", "Every open invoice with its due date, ready to sort."),
    ("Meet fees billed", "What was charged for each meet, leaving out drafts and voided invoices."),
@@ -399,7 +401,7 @@ Each night swiro also checks its own books, comparing invoices, payments and cre
    ("Can we see last year?", "Yes. Choose the dates you want."),
    ("How are old payments from our previous system shown?", "They’re kept on the family’s page for reference and left out of reports, so your totals start clean.")],
   related=["/features/billing/", "/for/treasurers/", "/for/boards/", "/guides/setting-dues/"], name="Finance reports",
-  close=("Bring last month’s treasurer’s report", "We’ll show you which parts swiro would fill in for you."))
+  close=("Have the treasurer’s report ready", "Who owes what and what came in are already counted, and they download as CSV files."))
 
 page("/features/registration/", "Swim team registration, waivers and forms online | swiro",
   "Families register on a phone, sign agreements and upload forms. Staff approve swimmers into a group and see what’s still missing for each one.",
@@ -407,12 +409,12 @@ page("/features/registration/", "Swim team registration, waivers and forms onlin
   "Families register and sign on their phones. You approve each swimmer into a group, and the list shows who still owes you a form.",
   sec("Approve swimmers into the right group", """Parents don’t choose the group, because they’ll choose the one their friend is in. They send the registration and it lands in your queue with the swimmer’s age, the family and whether the waiver is signed. Pick a group and approve.
 
-The swimmer joins the group once the family has finished the steps you ask for, or right away if you say so. Dues start from the group they’re in, so nobody has to tell the treasurer.""", shot("registration-queue", "Registration queue with five swimmers waiting, each with a group to choose and an Approve button"), tone="white"),
+The swimmer joins the group once the family has finished the steps you ask for, or right away if you say so. Dues start from the group they’re in, so nobody has to tell the treasurer.""", clip("place"), tone="white"),
   sec("Decide what families have to do", """Make a list for your club. It can include confirming contact details, medical information, a code of conduct and any agreement you write yourself. Parents go through it a step at a time and sign by typing their name.
 
 Change the words of an agreement and everyone is asked to sign the new version. The old signed copies are kept.
 
-You can also hold the rest of the portal until the steps are done. It sounds strict, and it’s the only thing that reliably gets the last ten forms in."""),
+You can also hold the rest of the portal until the steps are done. It sounds strict, and it’s the only thing that reliably gets the last ten forms in.""", clip("sign"), flip=True),
   sec("Documents with an expiry date", """Ask for a medical release, a concussion form or a membership card, for each swimmer or each family. Parents take a photo and upload it. An admin approves it or sends it back with a reason, and “the second page is missing” shows up on their phone next to the upload button.
 
 Set how long each one lasts. When a form runs out, the family is asked for a new one.""", shot("document-review", "Document review page with files waiting for approval and how many swimmers have handed in each form"), tone="sky"),
@@ -429,7 +431,7 @@ Set how long each one lasts. When a form runs out, the family is asked for a new
    ("Can we ask for different forms from different groups?", "Document types are set per swimmer or per family, and each can be required or optional."),
    ("Can I register a family who won’t use a computer?", "Yes. An admin can add the household and swimmers and confirm the registration.")],
   related=["/features/members/", "/safety/", "/for/parents/", "/features/billing/"], name="Registration and forms",
-  close=("Send us your paper packet", "We’ll show you how each page of it would work in swiro."))
+  close=("Put the paper packet away", "Families fill in their details, sign the agreements and send their forms from a phone."))
 
 page("/features/members/", "Swim club member management by household | swiro",
   "Keep families, swimmers, contacts and groups together. See a household’s swimmers, balance, forms and messages on one page, and import from CSV.",
@@ -442,7 +444,7 @@ Both parents can have their own login to the same family. Parents who live apart
   sec("Groups that do some of the work", """Moving a swimmer from Bronze to Silver changes their practices, their calendar, which coach sees them and what dues they pay. You do it in one place.
 
 A swimmer can be in more than one group, like a main group and a dryland one. swiro keeps one of them as the main group so reports don’t count anyone twice.""", ),
-  sec("Find anyone fast", """Press Command-K or Control-K and type part of a name. You can go to a swimmer, a family, a meet or a page without using the menu. The member list searches by family, child, email or phone number, and can save the views you use often, such as Silver swimmers with no membership ID.""", tone="sky"),
+  sec("Find anyone fast", """Press Command-K or Control-K and type part of a name. You can go to a swimmer, a family, a meet or a page without using the menu. The member list searches by family, child, email or phone number, and can save the views you use often, such as Silver swimmers with no membership ID.""", clip("find"), tone="sky"),
   sec("What’s on a swimmer’s page", more=facts(
    ("Times and goals", "Bests by course, with the meet each came from."),
    ("Attendance", "This season’s practices, present and missed."),
@@ -458,7 +460,7 @@ swiro won’t let you delete a family with an unpaid invoice until you’ve deal
    ("Is there a limit on members?", "No, and the price doesn’t change with the number of swimmers."),
    ("Who can edit a family’s details?", "Admins can edit anything. Parents can update their own contact details and their swimmers’ medical notes.")],
   related=["/features/registration/", "/switching/", "/features/communication/", "/safety/"], name="Members and households",
-  close=("Bring a page of your roster", "We’ll import it during the walkthrough, with the odd rows and all."))
+  close=("Keep one roster", "Coaches, the treasurer and the registrar all look at the same list, so nobody has to ask which version is the latest."))
 
 page("/features/communication/", "Swim team email, announcements and messages | swiro",
   "Email one group, one meet or the whole club, post announcements families see on their phones, and keep coach messages visible to parents.",
@@ -466,7 +468,7 @@ page("/features/communication/", "Swim team email, announcements and messages | 
   "Email the parents of one group or one meet, post news to everyone, and answer questions in a conversation a parent can read.",
   sec("Email the people it’s about", """Write to the whole club, a practice group, everyone going to a meet, people who’ve said yes to an event, or families you pick. The list is worked out when you press send, so a swimmer who joined Gold this morning is included and one who left isn’t.
 
-You can see how many addresses each email reached. If an address bounces, swiro stops using it and tells you, which is how you find out that a parent changed jobs.""", shot("email-list", "Email campaigns list showing drafts and sent emails with who each went to and how many addresses it reached"), tone="white"),
+You can see how many addresses each email reached. If an address bounces, swiro stops using it and tells you, which is how you find out that a parent changed jobs.""", clip("email"), tone="white"),
   sec("Announcements stay put", """An email gets buried. An announcement sits in the app where a parent can find it again on Thursday when they’ve forgotten what time the holiday practice starts.
 
 Post one to everyone or to a group. Mark it public and it’s also on your club page. If you need to correct it, swiro makes a new version and keeps the old one, so there’s no argument about what it said.""", shot("announcements", "Announcements page with a draft and several published posts, one also shown on the public website"), tone="sky"),
@@ -486,7 +488,7 @@ Staff share one inbox with a filter for conversations that need a reply, so a qu
    ("Are there push notifications?", "Not today. Families get email and the list inside swiro. Push notifications are coming with the mobile apps, and we don’t have a date yet."),
    ("Is there a limit on emails?", "There’s a daily limit to protect delivery, which is well above what a club normally sends. New clubs start with a lower one.")],
   related=["/features/calendar/", "/safety/", "/features/events/", "/for/parents/"], name="Email, news and messages",
-  close=("Show us your last newsletter", "We’ll send it to a sample group so you can see it arrive."))
+  close=("Write to the right families", "Pick a group and swiro works out who’s in it, so there’s no address list to keep."))
 
 page("/features/calendar/", "Swim team calendar that syncs to Google and Apple | swiro",
   "Practices, meets, deadlines and club events in one calendar, with a private link that keeps each family’s Google, Apple or Outlook up to date.",
@@ -511,7 +513,7 @@ You can also hide the changes and look at the regular week, which is handy in Ja
    ("Is the calendar public?", "No. You can choose to show practice times on the public club page, and meets that you’ve published appear there."),
    ("Will it work with a shared family calendar?", "Yes. Add the link to whichever calendar the family shares.")],
   related=["/features/communication/", "/features/lanes/", "/features/events/", "/for/parents/"], name="Calendar",
-  close=("Put a sample team in your own calendar", "We’ll give you a link during the walkthrough and move a practice while you watch."))
+  close=("Put practice in every parent’s calendar", "Families add one link, and when you move a practice it moves for them too."))
 
 page("/features/volunteers/", "Swim meet volunteer sign-up and hours tracking | swiro",
   "Post timer and official shifts for a meet, let families sign up on a phone, track service hours by family and bill the buyout for missed ones.",
@@ -523,7 +525,7 @@ Two parents tapping the last spot at the same moment won’t both get it. Some j
   sec("Hours that count themselves", """Set how many hours each family owes for the season. When someone works a shift, mark it and the hours are credited. You can also credit work done elsewhere, like the parent who rebuilt the lane line reel over a weekend.
 
 Families see their own number, and admins see everyone’s with the ones furthest behind first.""", shot("volunteer-hours", "Family hours page showing hours worked and still to do for each family, with total buyouts if the season ended today"), tone="sky"),
-  sec("What a parent sees", """Hours earned, hours signed up for, and what’s left. The shifts that still need someone are right below. They get a reminder the day before, and can cancel up to the cutoff you set. After that they have to ask.""", shot("phone-volunteer", "Volunteer page on a parent’s phone showing 10 hours earned, 4 signed up and 2 more needed"), flip=True, tone="white"),
+  sec("What a parent sees", """Hours earned, hours signed up for, and what’s left. The shifts that still need someone are right below. They get a reminder the day before, and can cancel up to the cutoff you set. After that they have to ask.""", clip("shift"), flip=True, tone="white"),
   sec("Billing the families who didn’t", f"""Set a price for each missing hour. At the end of the season, or earlier if a family leaves, bill the difference and it goes out as a normal invoice. swiro keeps track of which ones have been billed so nobody gets two.
 
 Whether to have a buyout at all is a question for your board. Our {link("/guides/volunteer-hours/", "guide to volunteer hours")} covers how to pick a number and what to do about families who can’t make it work."""),
@@ -538,7 +540,7 @@ Whether to have a buyout at all is a question for your board. Our {link("/guides
    ("Can people sign up without an account?", "No. Sign-ups come from a family’s account, which is how the hours reach the right place."),
    ("Can we copy last year’s jobs?", "Save a set of jobs as a template and use it for the next meet.")],
   related=["/guides/volunteer-hours/", "/features/events/", "/features/billing/", "/for/parents/"], name="Volunteer hours",
-  close=("Bring your worst meet to staff", "We’ll set up its jobs and show you what a parent sees."))
+  close=("Fill the timing chairs", "Families pick their own shifts and swiro counts the hours."))
 
 page("/features/events/", "Swim club event RSVPs, fees and waiting lists | swiro",
   "Run banquets, clinics, photo day and parent meetings with RSVPs, a limit on places, a waiting list, and fees that go on the family’s bill.",
@@ -548,7 +550,7 @@ page("/features/events/", "Swim club event RSVPs, fees and waiting lists | swiro
   sec("Replies you can count on", """Invite the club or certain groups. Families say going, maybe or not going and how many people they’re bringing. You see the list with their notes, like “bringing a vegetarian lasagna,” and can download it for the door.
 
 Set a limit and the list stops there. Later replies join a waiting list, and you choose who gets a place when one opens up.""", tone="white"),
-  sec("From a parent’s phone", """The event says what it costs before they answer. In the picture, going to the social adds $15 to the account for each person. They can change their reply, and if they drop out before paying, the charge goes away.""", shot("phone-events", "Winter social on a parent’s phone with Going, Maybe and Not going buttons and a $15 charge per person"), flip=True),
+  sec("From a parent’s phone", """The event says what it costs before they answer. In the recording, going to the social adds $15 to the account for each person. They can change their reply, and if they drop out before paying, the charge goes away.""", clip("rsvp"), flip=True),
   sec("Events that cost money", f"""Charge for each person who comes, or one amount for the family. The fee goes out as an invoice the family pays like any other, so a clinic doesn’t need its own payment form and somebody’s personal account.
 
 If a family that has paid adds a cousin, only the cousin is billed. If you cancel the event, unpaid invoices are cancelled and you’re shown who has already paid so you can refund them.""", tone="sky"),
@@ -564,7 +566,7 @@ If a family that has paid adds a cousin, only the cousin is billed. If you cance
    ("Does it go on the family’s calendar?", "Yes, along with practices and meets."),
    ("Can it repeat every week?", "Events are added one at a time. Regular practices have their own schedule.")],
   related=["/features/calendar/", "/features/billing/", "/features/volunteers/", "/features/club-page/"], name="Club events",
-  close=("Bring your banquet spreadsheet", "We’ll show you which columns you’d never fill in again."))
+  close=("Retire the banquet spreadsheet", "Replies, guests and fees are all on the event’s page."))
 
 page("/features/club-page/", "A public page for your swim club | swiro",
   "Every swiro club gets a public page with its story, meets, news, events and a way to join. It updates from the app and never lists swimmers.",
@@ -587,10 +589,10 @@ You write the part about your club and the contact details once. Everything else
 If building a full site inside your team software matters most to you, look at Commit’s Premium plan, which includes one. We say more about that in {link("/compare/commit-swimming/", "our comparison")}."""),
   faq=[("Can we turn the page off?", "Yes. It’s off until you turn it on."),
    ("Will Google find it?", "Yes, once it’s on and other sites link to it. Put the address on your social pages and ask your LSC to list it."),
-   ("Can we use our own domain?", "Ask us on the walkthrough. We can set one up for a club that owns it."),
+   ("Can we use our own domain?", "Ask us. We can set one up for a club that owns it."),
    ("Does it cost extra?", "No. It’s part of the $179.")],
   related=["/features/registration/", "/features/events/", "/compare/commit-swimming/", "/safety/"], name="Public club page",
-  close=("See it with your club’s name on it", "Send us two paragraphs about your club and we’ll have a page ready to show you."))
+  close=("Give new families somewhere to look", "Your meets, your news and how to join are on one page that updates from the app."))
 
 page("/features/phones/", "Swim team software on your phone | swiro",
   "swiro runs in the browser on iPhone, Android, tablets and laptops. Add it to your home screen and it opens like an app. Store apps are on the way.",
@@ -598,14 +600,14 @@ page("/features/phones/", "Swim team software on your phone | swiro",
   "Open swiro in the browser, add it to your home screen, and it opens full screen from its own icon. iPhone and Android apps are on the way.",
   raw(f'''<div class="wrap trio"><div><div class="txt"><h2 class="h3">Parents start with what’s waiting</h2><p>An overdue bill, a meet to answer, a form to fix. When the list is empty, they’re done.</p></div>{shot("phone-home", "Parent home page on a phone, listing an overdue bill, a meet to answer and a form to fix")}</div>
   <div><div class="txt"><h2 class="h3">Swimmers start with the next meet</h2><p>How many days away it is, their events and the times to beat.</p></div>{shot("phone-swimmer", "Swimmer home page on a phone with a meet in 9 days and the times to beat in three events")}</div>
-  <div><div class="txt"><h2 class="h3">Coaches start with practice</h2><p>The set in large type, and roll call a tap away.</p></div>{shot("phone-deck", "Threshold Tuesday in deck view on a phone, with sets and send-offs in large type")}</div></div>''', "sky"),
+  <div><div class="txt"><h2 class="h3">Coaches start with practice</h2><p>The set in large type, and roll call a tap away.</p></div>{clip("ondeck")}</div></div>''', "sky"),
   sec("Put it on the home screen", more=steps(
    ("On an iPhone or iPad", "Open swiro in Safari, tap the Share button, then Add to Home Screen."),
    ("On Android", "Open it in Chrome. It usually offers to install itself. If it doesn’t, open the menu and choose Add to Home screen or Install app."),
    ("On a laptop", "Chrome and Edge show an install icon in the address bar. You can also just use it in a tab.")), tone="white"),
   sec("Mobile apps with push notifications are coming", """We’re working on apps for iPhone and Android, and they’ll have push notifications. We don’t have a date yet, and one may be out before the other. The browser version is staying, so a parent can still answer for a meet from a library computer.
 
-Today swiro doesn’t send push notifications, so alerts come by email and in the list inside swiro. Commit has apps in both stores that do. If your families can’t wait for phone alerts, that’s a good reason to choose Commit."""),
+Today swiro doesn’t send push notifications, so alerts come by email and in the list inside swiro."""),
   sec("On a bad connection", f"""{link("/features/roll-call/", "Roll call")} keeps working when the signal goes and sends the marks later. Everything else needs a connection, and tells you when it hasn’t got one. swiro doesn’t keep copies of family details or bills on the phone for offline use, because phones get lost.""", tone="sky"),
   sec("Made for the pool", more=facts(
    ("Large buttons", "You can hit them with wet hands."),
@@ -615,9 +617,9 @@ Today swiro doesn’t send push notifications, so alerts come by email and in th
   faq=[("Is it as fast as an app?", "For the things you do on deck, you won’t notice a difference. Most of the page is kept on the phone after the first visit."),
    ("Does it use a lot of data?", "No. Once it has loaded, pages are mostly text."),
    ("What phones does it work on?", "Any iPhone or Android phone with an up-to-date browser."),
-   ("Will there be an app in the stores?", "We haven’t promised one, so please don’t choose swiro on the strength of it.")],
+   ("Will there be an app in the stores?", "Yes, iPhone and Android apps are coming. We don’t have a date yet, so choose swiro for what it does in the browser today.")],
   related=["/for/parents/", "/for/swimmers/", "/features/roll-call/", "/compare/commit-swimming/"], name="Using swiro on a phone",
-  close=("Open it on your own phone", "We’ll send you a sample login during the walkthrough so you can hold it."))
+  close=("Let parents do it from the bleachers", "Parents, swimmers and coaches can all use swiro in a phone’s browser, and iPhone and Android apps are coming."))
 
 
 def group(title, text, pages, tone):
@@ -636,5 +638,5 @@ page("/features/", "Swim club software features, explained in full | swiro",
   faq=[("Is any of this an add-on?", "No. Every part is in the one plan, at $179 a month for the club."),
    ("Do we have to use all of it?", "No. Plenty of it can sit there unused. Clubs usually start with the roster and roll call, then meets, then billing."),
    ("What doesn’t swiro do?", f"It doesn’t send texts, build a full website or connect live to QuickBooks. It isn’t in the app stores yet and doesn’t send push notifications, though mobile apps with both are on the way. The {link('/compare/', 'comparison pages')} say who does.")],
-  related=["/pricing/", "/for/", "/compare/"], name="All features",
-  close=("Pick the three pages you care about", "Tell us which they are and the walkthrough will start there."))
+  after=f'<div class="wrap under">{clip("find")}</div>', related=["/pricing/", "/for/", "/compare/"], name="All features",
+  close=("All of it comes in one plan", "$179 a month covers every feature here and a login for everyone in the club."))

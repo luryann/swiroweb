@@ -1,6 +1,6 @@
 # swiro marketing site
 
-Plain HTML, CSS and JS, 58 pages.
+Plain HTML, CSS and JS, 59 pages.
 
 - **Words:** `src/content/`, one file per part of the site; the menu, footer and old addresses are in `menu.py`. Then run `python3 src/site.py` (needs Node). Don't edit the HTML, it is overwritten.
 - **The build stops** on a dead link, a missing picture or alt text, a title or description that is too long, short or repeated, or a page fewer than two others link to.
@@ -11,4 +11,6 @@ Plain HTML, CSS and JS, 58 pages.
 - **Demos:** `src/build-demo.sh` compiles the app's parsers to `assets/demo/swiro.wasm`. Run it, then `site.py`, after those parsers change.
 - **Pictures and recordings:** the real app with a made-up club. Wide pictures need a `-1200.webp` copy. Recordings are 60 frames a second; the `-s` files are closer cuts for phones.
 - **Hosting:** GitHub Pages, from the `main` branch of `luryann/swiroweb`. `CNAME` holds the domain. `.nojekyll` must stay. `SITE` in `src/kit.py` is the address search engines are given (swiro.app). `_headers` and `_redirects` only work on Cloudflare Pages.
-- The walkthrough form opens an email to waitlist@swiro.app, which the visitor has to send.
+- **Blog:** posts go in `src/content/blog.py`, which has an example at the top. While it has none, the page is kept out of search.
+- **Privacy:** `/privacy/` says the site sets no cookies, saves nothing and has no analytics. Change it before adding anything that does.
+- The waitlist form opens an email to waitlist@swiro.app, which the visitor has to send.

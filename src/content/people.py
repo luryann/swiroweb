@@ -13,11 +13,13 @@ page("/for/coaches/", "Swim coaching software for club coaches | swiro",
    ("3:30", "Prop the phone against the kickboards in deck view, and tap each set as it finishes."),
    ("5:40", f"Water polo needs lanes 1 to 3 on Thursday. Drag Gold over on the {link('/features/lanes/', 'lane chart')} before you leave."),
    ("6:00", "Go home. The yardage and attendance have already been added up.")), tone="white"),
+  raw(f'''<div class="wrap pair"><div><div class="txt"><h2 class="h3">Take roll as they walk in</h2><p>Tap a name for present. The marks are kept on the phone if the wifi drops, and sent when it’s back. {link("/features/roll-call/", "How roll call works")}</p></div>{clip("deck")}</div>
+  <div><div class="txt"><h2 class="h3">Tap each set as it finishes</h2><p>The practice you wrote is in large type with the send-offs beside it. Finished sets dim, and the yards swum so far are at the top.</p></div>{clip("ondeck")}</div></div>''', ""),
   sec("Move a group by dragging it", f"""The whole afternoon is on one chart. You can see a clash before it’s a conversation on deck, and a block that has more swimmers than you’d want in a lane is marked. {link("/features/lanes/", "How lane booking works")}""", clip("lanes"), tone="sky"),
   sec("See who needs a word", f"""Swimmers can say how they slept and what hurts before they arrive. Two weeks of it on one page shows you whose week is going the wrong way. {link("/features/check-ins/", "More on check-ins")}""", shot("check-ins", "Coach view of check-ins with a grid of colored scores for three swimmers over two weeks"), tone=""),
   sec("At meets", f"""You approve entries by swimmer or event, change a seed time, or scratch someone with a reason. {link("/features/relays/", "Relays")} come from best times, and you can overrule every leg.
 
-When results are imported, each swimmer’s times update and you can see who dropped the most and {link("/features/times/", "who’s closest to a cut")}. New team records are listed, so you can tell the swimmer on Monday.""", tone="white"),
+When results are imported, each swimmer’s times update and you can see who dropped the most and {link("/features/times/", "who’s closest to a cut")}. New team records go on the board with the date and the meet, so you can tell the swimmer on Monday.""", clip("results"), tone="white"),
   sec("What coaches can and can’t see", more=facts(
    ("Can see", "The roster, swimmers’ medical notes, practices, times, attendance, messages and meets."),
    ("Can’t see", "Invoices, payments and the club’s reports. Parents won’t be asking you about a bill you can look up."),
@@ -26,9 +28,9 @@ When results are imported, each swimmer’s times update and you can see who dro
   faq=[("How long does it take to learn?", "Typing a practice and taking roll need no training. Lanes and meets are worth a half hour the first time."),
    ("Can I keep my workouts if I leave the club?", "Workouts belong to the club, but you can copy the text or print them."),
    ("Will it tell me what to coach?", "No. It adds up what you wrote and shows who was there. It won’t write sets for you."),
-   ("Can I run a pace clock from it?", "No. Deck view shows each send-off, but the timing is still done by the clock on the wall. Commit has a pool display with a running clock.")],
-  related=["/features/workouts/", "/features/lanes/", "/features/roll-call/", "/tools/pace-calculator/"], video=["lanes"], name="Coaches",
-  close=("Bring a practice you ran last week", "We’ll type it in together and you can see what swiro makes of it."))
+   ("Can I run a pace clock from it?", "No. Deck view shows each send-off, but the timing is still done by the clock on the wall.")],
+  related=["/features/workouts/", "/features/lanes/", "/features/roll-call/", "/tools/pace-calculator/"], name="Coaches",
+  close=("Type in a practice you ran last week", f"The {link('/tools/workout-calculator/', 'workout calculator')} on this site reads it the same way swiro does."))
 
 page("/for/meet-entry/", "Swim meet entry software for the person doing it | swiro",
   "For the volunteer who does meet entries: read the host’s file, chase the last few answers, check seed times and send .hy3 and .sd3 files on time.",
@@ -41,6 +43,7 @@ page("/for/meet-entry/", "Swim meet entry software for the person doing it | swi
    ("Three days before the deadline", "Open the list of people who haven’t answered and copy their emails in one click."),
    ("Lock it", "Answers stop changing and the picks become entries for a coach to approve."),
    ("Download", "You get the .hy3, the .sd3, two reports to read through and a log of what was sent.")), tone="white"),
+  raw(f'''<div class="wrap"><div class="head"><h2>The first three steps, start to finish</h2><div class="txt"><p>The host’s file goes in, swiro suggests the deadlines, and the invitations go out to 28 swimmers.</p></div></div>{clip("hostfile")}</div>''', ""),
   sec("Try it on a real file", "Use the sample or one from your inbox. It’s read on your computer and isn’t uploaded.", more=MEET, tone="sky"),
   sec("Seed times you can explain", """Every seed on the report names the meet it came from. When a parent says their kid went a 29.1 in October, you can see whether that swim is in the system, and add it if the meet was never imported.
 
@@ -59,7 +62,7 @@ Times come from the same course as the meet. If the meet is long course and the 
    ("Can I hand the job to someone else?", "Yes. It’s all in the club’s account, so the next person sees past meets and how they were set up."),
    ("Can a parent volunteer do this without seeing bills?", "Yes, with a coach login. Coaches can run meets and can’t open the finance pages.")],
   related=["/guides/meet-entry-checklist/", "/tools/meet-file-viewer/", "/features/meet-entries/", "/guides/meet-file-types/"], app="Meet file viewer in swiro", name="Meet entry people",
-  close=("Bring the meet that’s due next", "We’ll take it from the host’s file to the download while you ask questions."))
+  close=("Make entries a smaller job", "What parents answer becomes the entry list, and the host’s files come from that same list."))
 
 page("/for/treasurers/", "Swim club treasurer software: dues and reports | swiro",
   "For swim club treasurers: bill every family in one run, see who’s late, take cards and checks, and hand the next treasurer a clean set of books.",
@@ -86,8 +89,8 @@ You can lower it. Encourage checks for big one-time bills like registration, or 
    ("Can we waive fees for a family?", "Yes. Add a credit or write the invoice off, with a note only staff can see."),
    ("Can two people have access?", "Yes, and they should. Add as many admins as you need."),
    ("Can we start mid-season?", f"Yes. Import the open invoices, so nobody’s balance is lost. {link('/switching/', 'How switching works')}")],
-  related=["/features/billing/", "/features/finance-reports/", "/guides/setting-dues/", "/tools/dues-calculator/"], video=["bill"], name="Treasurers",
-  close=("Bring the spreadsheet", "Show us how you work out dues today and we’ll set the same rules up in swiro."))
+  related=["/features/billing/", "/features/finance-reports/", "/guides/setting-dues/", "/tools/dues-calculator/"], name="Treasurers",
+  close=("Take the fee rules out of the spreadsheet", "Put in dues and sibling discounts once, then check every family’s charges before they go out."))
 
 page("/for/boards/", "Swim club management software for boards | swiro",
   "What a swim club board should ask before changing software: cost, privacy for minors, who controls the money, and how you’d get your data back out.",
@@ -104,20 +107,19 @@ Give {link("/safety/", "the safety page")} to your safe sport coordinator. It’
   sec("What if we don’t like it?", """You can take your data with you. Members, invoices and payments export as spreadsheets at any time, and a club that leaves gets a full copy.
 
 We’d suggest asking every company on your list to show you the export button."""),
-  sec("What should worry us about swiro?", f"""It’s new. There isn’t a page of reviews to read, and we’re not going to pretend there is. There’s no app in the stores, no text messaging and no live link to QuickBooks. Older products have some or all of those.
+  sec("What should worry us about swiro?", f"""It’s new. There isn’t a page of reviews to read, and we’re not going to pretend there is. There’s no app in the stores, no text messaging and no live link to QuickBooks.
 
 What you get for that is a low price fixed for two years, everything in one plan, and the people who build it answering your questions. Whether that’s a good trade depends on your club, and {link("/compare/", "our comparisons")} try to help you work it out.""", tone="sky"),
   sec("A vote in three meetings", more=steps(
    ("First meeting", "Agree what’s wrong with what you have. Write down the three things a new system has to fix."),
-   ("Between meetings", "Have the head coach, treasurer and meet entry person each see a walkthrough of two products."),
+   ("Between meetings", "Have the head coach, treasurer and meet entry person each look at the same two products."),
    ("Second meeting", "Compare yearly cost with card fees, and pick one. Set a date between seasons."),
    ("Third meeting", "Look at the import’s numbers next to the old system’s before you switch families over.")), tone="white"),
   faq=[("Is there anything else to pay?", "Card fees are the only other cost. Everything in swiro is part of the monthly price."),
-   ("Will you present to our board?", "Yes. Book a walkthrough at the time of your meeting."),
    ("How long does a switch take?", f"Plan on three to four weeks with both systems running, mostly so families have time to sign in. {link('/guides/switching-software/', 'A week-by-week plan')}"),
    ("Does swiro sell our data?", "No, and there are no ads in it.")],
   related=["/safety/", "/pricing/", "/compare/", "/compare/spreadsheets/", "/guides/switching-software/"], name="Board members",
-  close=("Put us on the agenda", "We’ll do a walkthrough during your meeting and answer whatever comes up."))
+  close=("Put it on the agenda", "Joining the waitlist doesn’t commit the club to anything."))
 
 page("/for/parents/", "Swim team app for parents: meets, dues, calendar | swiro",
   "What swim parents get: one login for every kid, meet sign-up in a minute, bills and autopay, a calendar that updates, and volunteer shifts.",
@@ -127,13 +129,15 @@ page("/for/parents/", "Swim team app for parents: meets, dues, calendar | swiro"
   <div><div class="txt"><h2 class="h3">Meets take a minute</h2><p>Say who’s going and tick the events. Parents can change their mind until the deadline you set.</p></div>{clip("parent")}</div></div>''', "white"),
   sec("Practices and meets in the calendar they already use", f"""Each family gets a private link for Apple, Google or Outlook. When you move or cancel a practice, their calendar updates itself. {link("/features/calendar/", "How the calendar works")}""", shot("family-calendar", "Family calendar month view with practices, meets and deadlines"), tone="sky"),
   sec("Bills that explain themselves", f"""Each invoice lists which swimmer and what for. A parent can pay one with a card, save a card for {link("/features/autopay/", "autopay")}, or keep writing checks. They can see and print everything they’ve paid.""", shot("phone-bills", "Parent billing page on a phone showing $420.00 owed, with Pay buttons for each invoice"), tone="", flip=True),
+  raw(f'''<div class="wrap pair"><div><div class="txt"><h2 class="h3">Forms are signed on the phone</h2><p>Parents check their details, read the code of conduct and type their name. The club can see who’s finished. {link("/features/registration/", "How registration works")}</p></div>{clip("sign")}</div>
+  <div><div class="txt"><h2 class="h3">So are volunteer shifts</h2><p>This family owes 16 hours and has 2 to go. Chidi takes a morning of lane timing, and the page says that covers it. {link("/features/volunteers/", "How volunteer hours work")}</p></div>{clip("shift")}</div></div>''', "white"),
   sec("What else families can do", more=facts(
    ("Sign up for volunteer shifts", f"They pick a shift, get a reminder the day before, and see their hours against what the club asks for. {link('/features/volunteers/')}"),
    ("Register and sign forms", f"Registration, waivers and medical forms are done on the phone. {link('/features/registration/')}"),
    ("Message a coach", "Messages stay in swiro, so nobody has to hand out a phone number."),
    ("Choose their emails", "Each parent decides which updates arrive by email. Everything is still in the app."),
    ("Follow times", "Best times, time standards and team records are there for parents and swimmers."),
-   ("Share the account", "Both parents can have their own login to the same family.")), tone="white"),
+   ("Share the account", "Both parents can have their own login to the same family.")), tone=""),
   sec("New to swimming?", f"""Half of a new parent’s questions are about words. What’s an LSC, why is the 11-year-old in the 9-10 event, and what’s a BB time? These help, and you can send them to families whether or not your club uses swiro.""", more=facts(
    (link("/guides/age-up-date/"), "Why a birthday during the season can change which events a swimmer enters."),
    (link("/tools/swim-time-converter/"), "What a yards time might be in a long course pool."),
@@ -144,8 +148,8 @@ page("/for/parents/", "Swim team app for parents: meets, dues, calendar | swiro"
    ("Do I need to install an app?", f"No. It opens in your browser, and iPhone and Android apps are coming. Until then you can {link('/features/phones/', 'add it to your home screen')}."),
    ("Can other families see my details?", "No. They see club news and team records, and nothing about your family."),
    ("My club uses something else. Can I use swiro?", "swiro is set up by the club. If you’d like yours to look at it, send this page to a board member.")],
-  related=["/features/phones/", "/safety/", "/for/swimmers/", "/features/calendar/"], video=["parent"], name="Parents",
-  close=("Show it to a parent first", "If you have a team parent who’ll tell you the truth, bring them to the walkthrough."))
+  related=["/features/phones/", "/safety/", "/for/swimmers/", "/features/calendar/"], name="Parents",
+  close=("Want this for your team?", "Your club has to set swiro up. Send this page to a coach or a board member."))
 
 page("/for/swimmers/", "Swimmer app for times, cuts and goals | swiro",
   "What swimmers see in swiro: best times, how far they are from the next cut, goals, team records, practice schedule and a daily check-in.",
@@ -156,9 +160,9 @@ page("/for/swimmers/", "Swimmer app for times, cuts and goals | swiro",
   <div><div class="txt"><h2 class="h3">The week</h2><p>Practices with the yardage, meets and club events. Tap a practice to see the sets.</p></div>{shot("phone-schedule", "Swimmer’s schedule on a phone with two practices, a team meeting and their yardage")}</div></div>''', "sky"),
   sec("Goals you can measure", """Pick an event and a time. After every meet swiro shows how much of the gap is gone. You can set goals yourself or with a coach, and a parent can see them too.
 
-A good goal is usually a cut that’s two or three percent away. In a 1:10 hundred that’s about a second and a half to two seconds, which is a lot of work and can be done in a season.""", tone="white"),
+A good goal is usually a cut that’s two or three percent away. In a 1:10 hundred that’s about a second and a half to two seconds, which is a lot of work and can be done in a season.""", clip("goal"), tone="white"),
   sec("Team records, and how close you are", f"""The {link("/features/records/", "record board")} marks the ones you hold and tells you the distance to the nearest one you don’t. It’s by age group, so a birthday can hand you a whole new set to go after.""", shot("phone-records", "Record board on a phone saying Emeka holds 7 team records and is 1.02 seconds from the next"), flip=True, tone=""),
-  sec("Tell your coach how you feel", f"""Six quick questions before practice about sleep, energy and soreness. Your coach and your parents can read the answers. If your shoulder’s been sore for a week, this is an easier way to bring it up than in front of the whole lane. {link("/features/check-ins/", "How check-ins work")}""", tone="sky"),
+  sec("Tell your coach how you feel", f"""Six quick questions before practice about sleep, energy and soreness. Your coach and your parents can read the answers. If your shoulder’s been sore for a week, this is an easier way to bring it up than in front of the whole lane. {link("/features/check-ins/", "How check-ins work")}""", clip("checkin"), tone="sky"),
   sec("What swimmers can change", more=facts(
    ("Their bio", "Up to 400 characters about themselves, for the club to see."),
    ("Goals and check-ins", "Their own."),
@@ -170,16 +174,19 @@ A good goal is usually a cut that’s two or three percent away. In a 1:10 hundr
    ("Can other swimmers see my times?", "People in your club can see top times and records, like they would on a results sheet. They can’t see your goals or check-ins."),
    ("Why is a time missing?", "It probably came from a meet that hasn’t been imported yet. Tell your coach which one.")],
   related=["/tools/swim-time-converter/", "/tools/pace-calculator/", "/features/times/", "/features/check-ins/"], name="Swimmers",
-  close=("Swimmer reading this?", "Your club has to set swiro up. Show this page to your coach and ask them to book a walkthrough."))
+  close=("Swimmer reading this?", "Your club has to set swiro up. Show this page to your coach and ask them to join the waitlist."))
 
 rows = lambda ps: "".join(f'<li><a href="{p}"><b>{PAGES[p]["name"]}</b><span>{PAGES[p]["lede"]}</span></a></li>' for p in ps)
 page("/for/", "Swim club software for each person in your club | swiro",
   "What swiro does for coaches, treasurers, meet entry volunteers, board members, parents and swimmers, with a page written for each of them.",
   "Who in your club will be using it",
   "A swim club runs on six or seven people who each know one part of it. Send each of them the page about their job.",
-  raw(f'<div class="wrap index"><div class="txt"><h2>People who run the club</h2><p>They’ll use it most days, and they’re the ones who should come to a walkthrough.</p></div><ul class="next">{rows(FOR[:4])}</ul></div>', "white"),
+  raw(f'<div class="wrap index"><div class="txt"><h2>People who run the club</h2><p>They’ll use it most days, so ask them what needs fixing first.</p></div><ul class="next">{rows(FOR[:4])}</ul></div>', "white"),
   raw(f'<div class="wrap index"><div class="txt"><h2>Families</h2><p>They’ll use it on a phone, for a minute at a time, and they’ll tell you if it’s annoying.</p></div><ul class="next">{rows(FOR[4:])}</ul></div>', "sky"),
+  raw(f'''<div class="wrap trio"><div><div class="txt"><h2 class="h3">A coach on deck</h2><p>Each set is tapped as it finishes, and the yards add up at the top.</p></div>{clip("ondeck")}</div>
+  <div><div class="txt"><h2 class="h3">A parent at home</h2><p>Chidi answers a meet for four kids on one form and picks their events.</p></div>{clip("parent")}</div>
+  <div><div class="txt"><h2 class="h3">A swimmer on the way in</h2><p>Six questions about sleep and soreness, with a note the coach will read.</p></div>{clip("checkin")}</div></div>''', "white"),
   faq=[("Can one person have more than one role?", "Yes. A coach who’s also a parent uses one login and switches between the two sides."),
    ("Who should be an admin?", "At least two people, often the head coach or club president and the treasurer. Admins can see and change everything.")],
   related=["/features/", "/pricing/", "/safety/"], name="Who it’s for",
-  close=("Bring two or three of them", "Walkthroughs are better when the people who’ll use it are the ones asking."))
+  close=("Ask two or three of them", "The people who’ll use it every week know what’s wrong with what you have now."))

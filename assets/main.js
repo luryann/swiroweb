@@ -185,13 +185,13 @@
     box.addEventListener('submit', e => e.preventDefault()); box.addEventListener('input', go); go()
   })
 
-  /* ── walkthrough form: writes the email for them ── */
+  /* ── waitlist form: writes the email for them ── */
   const form = $('form.ask')
   form?.addEventListener('submit', e => {
     e.preventDefault()
     const d = new FormData(form)
-    const body = ['Hi, I’d like a walkthrough of swiro.', '', 'Name: ' + d.get('name'), 'Club: ' + d.get('club'), 'We use now: ' + (d.get('system') || 'not sure'), d.get('note') && '\r\n' + d.get('note')].filter(x => x !== null && x !== '').join('\r\n')
-    location.href = `mailto:${form.dataset.to}?subject=${encodeURIComponent('Walkthrough for ' + d.get('club'))}&body=${encodeURIComponent(body)}`
+    const body = ['Hi, please add our club to the swiro waitlist.', '', 'Name: ' + d.get('name'), 'Club: ' + d.get('club'), 'We use now: ' + (d.get('system') || 'not sure'), d.get('note') && '\r\n' + d.get('note')].filter(x => x !== null && x !== '').join('\r\n')
+    location.href = `mailto:${form.dataset.to}?subject=${encodeURIComponent('Waitlist: ' + d.get('club'))}&body=${encodeURIComponent(body)}`
     $('.form-msg', form).textContent = `Your email app should have a message ready to send. If nothing opened, write to ${form.dataset.to}.`
   })
 })()

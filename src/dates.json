@@ -1,26 +1,31 @@
 {
  "/": {
-  "mark": "c26fbaba138a4a08",
+  "mark": "37818f9b633fc9f5",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/pricing/": {
-  "mark": "659e3cd120e137e1",
+  "mark": "70e2f6a8ee5872bd",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/switching/": {
-  "mark": "fffd8e3466884bb3",
+  "mark": "c1b91fbd65081caf",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/safety/": {
-  "mark": "c8ad13ba1f5e2c81",
+  "mark": "281e3eeaf198c6b1",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
- "/walkthrough/": {
-  "mark": "42d3a67168f80d39",
+ "/waitlist/": {
+  "mark": "cb700bf45cb29c42",
+  "date": "2026-12-31",
+  "first": "2026-12-31"
+ },
+ "/privacy/": {
+  "mark": "7a47a6e00ad81f58",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
@@ -30,212 +35,212 @@
   "first": "2026-12-31"
  },
  "/features/workouts/": {
-  "mark": "ea2c79045a907a0e",
+  "mark": "4b736f3f35d2b1a6",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/features/training-reports/": {
-  "mark": "a0f91222ed3f0396",
+  "mark": "8d7b51a734a991e2",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/features/season-plans/": {
-  "mark": "cb6861c948998c46",
+  "mark": "9d5381c4a3f31a42",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/features/lanes/": {
-  "mark": "c8cd2b943c34282e",
+  "mark": "41f569e191511998",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/features/roll-call/": {
-  "mark": "30279cee0a1bafae",
+  "mark": "d2b5d3243961dc12",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/features/coaching-staff/": {
-  "mark": "5032c24a5e2006d0",
+  "mark": "677f48f0e44d5a3a",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/features/check-ins/": {
-  "mark": "0e0bf0301a0799fc",
+  "mark": "ea7437f6f1d0b372",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/features/meet-entries/": {
-  "mark": "eaddd2e8539f4059",
+  "mark": "cf2e6878151acdc9",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/features/relays/": {
-  "mark": "69e41b7687382215",
+  "mark": "8f5fc9e8d7fb9878",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/features/times/": {
-  "mark": "8161d9d2fd363eb4",
+  "mark": "4613530633568bd4",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/features/records/": {
-  "mark": "30b69ba21575cddd",
+  "mark": "ecfa3f08d677c206",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/features/billing/": {
-  "mark": "bc9fab97287ccc2e",
+  "mark": "cd8bf20a77b64a99",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/features/autopay/": {
-  "mark": "d7be4d70a86d2acb",
+  "mark": "e0831c495e7c3d6f",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/features/finance-reports/": {
-  "mark": "64fcc0942b152c95",
+  "mark": "56dd9f1b82091080",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/features/registration/": {
-  "mark": "e87ccf53e472fcb3",
+  "mark": "ca4b222bb6e58b4f",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/features/members/": {
-  "mark": "f9a5c84856e20da8",
+  "mark": "d9b00c807f4f755f",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/features/communication/": {
-  "mark": "e70ba4f9af66af9d",
+  "mark": "125174e671e5cbfc",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/features/calendar/": {
-  "mark": "509fc88e7160b509",
+  "mark": "f7b2e3a8324ef0f0",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/features/volunteers/": {
-  "mark": "6548c82d2955e6d4",
+  "mark": "a50d810ebd98dd59",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/features/events/": {
-  "mark": "c6e357916580228f",
+  "mark": "f72b186935de406f",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/features/club-page/": {
-  "mark": "32514187dcc2e28c",
+  "mark": "a7fe7acf8b258092",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/features/phones/": {
-  "mark": "a66bfabcb8bd1f13",
+  "mark": "4496690fa5ea226a",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/features/": {
-  "mark": "6ddb99ec22f7e064",
+  "mark": "98b70205ed8b24ea",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/for/coaches/": {
-  "mark": "31f62ec38591b89c",
+  "mark": "602994c57b73221d",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/for/meet-entry/": {
-  "mark": "618436f799e282e3",
+  "mark": "2e61cd9847e7a033",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/for/treasurers/": {
-  "mark": "25befbdef40ad7a7",
+  "mark": "71fa17c8d72cf312",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/for/boards/": {
-  "mark": "c8885787dffe050f",
+  "mark": "52b6bd0a0e6b2cc1",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/for/parents/": {
-  "mark": "ce26f8dfe42f9ed4",
+  "mark": "8e00b8a47ff53d78",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/for/swimmers/": {
-  "mark": "597c285fdf25c089",
+  "mark": "c445a05215c4ba8d",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/for/": {
-  "mark": "7d094120773f5271",
+  "mark": "78df4e5a85c68f4c",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/compare/commit-swimming/": {
-  "mark": "d7ed1b81c4e35486",
+  "mark": "29a4e6f744c27f1d",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/compare/teamunify/": {
-  "mark": "4c03401d5139a90f",
+  "mark": "c008fc5137bb42bb",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/compare/sportsengine-motion/": {
-  "mark": "263ff28f27736914",
+  "mark": "95470a16d7aac27e",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/compare/swimtopia/": {
-  "mark": "5f910206411fb5e3",
+  "mark": "790cf903190fd907",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/compare/spreadsheets/": {
-  "mark": "a5a2a55a09056977",
+  "mark": "6706441c9f2fc84e",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/compare/": {
-  "mark": "0b1b264fe97aede1",
+  "mark": "1987e167c236ec16",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/tools/swim-time-converter/": {
-  "mark": "6a07275b3417a5b7",
+  "mark": "1af9890570adfb66",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/tools/pace-calculator/": {
-  "mark": "7dfd628e036f0d03",
+  "mark": "c3228c21aba6f659",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/tools/workout-calculator/": {
-  "mark": "9e42a276caa2e70d",
+  "mark": "398420f5f88a7abe",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/tools/meet-file-viewer/": {
-  "mark": "f5bbdee3599df416",
+  "mark": "4e346cc5485d3369",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/tools/relay-calculator/": {
-  "mark": "18c851ff720529af",
+  "mark": "4a7f434679fc6d6c",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/tools/dues-calculator/": {
-  "mark": "0feb6dfed17c59a9",
+  "mark": "6c52c1e05a0f5e71",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
@@ -245,52 +250,57 @@
   "first": "2026-12-31"
  },
  "/guides/meet-file-types/": {
-  "mark": "66cb98474a2bcf15",
+  "mark": "163d8d3568010537",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/guides/meet-entry-checklist/": {
-  "mark": "81738985fe1c0648",
+  "mark": "684f308b940aa61f",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/guides/age-up-date/": {
-  "mark": "8ab4bf00bcf70411",
+  "mark": "b7c812df90fa691e",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/guides/workout-shorthand/": {
-  "mark": "8f844302b24004ba",
+  "mark": "066270fc17e0f515",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/guides/training-zones/": {
-  "mark": "f0ceca28e4a54119",
+  "mark": "394c464dc8ca4d5f",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/guides/lane-planning/": {
-  "mark": "b67f55cec1d88186",
+  "mark": "d28c22c335011ef0",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/guides/setting-dues/": {
-  "mark": "5d3168dae4090f82",
+  "mark": "a0d57251e88165fc",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/guides/volunteer-hours/": {
-  "mark": "b475a962e78e7e34",
+  "mark": "064a464a83fd23a2",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/guides/switching-software/": {
-  "mark": "efa8da007c5a3c3e",
+  "mark": "c00c1b099c6ddc05",
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
  "/guides/": {
-  "mark": "5e20bc270502ff06",
+  "mark": "04cbfd143d0b708a",
+  "date": "2026-12-31",
+  "first": "2026-12-31"
+ },
+ "/blog/": {
+  "mark": "114980f463556791",
   "date": "2026-12-31",
   "first": "2026-12-31"
  }

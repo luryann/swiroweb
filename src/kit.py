@@ -1,5 +1,5 @@
 """Building blocks for pages. Content lives in src/content/, one file per part of the site."""
-import html, json, pathlib, re, struct, subprocess
+import datetime, html, json, pathlib, re, struct, subprocess
 
 OUT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://swiro.app"
@@ -8,11 +8,12 @@ PAGES = {}   # address -> page
 
 
 def page(path, title, desc, h1, lede, *body, faq=(), faq_title="Questions", related=(), kind="", cta=True, close=None,
-         after="", video=(), app=None, name=None, hero_class="mint", see=None):
-    """Adds a page. `name` is its short name in menus and breadcrumbs."""
+         after="", app=None, name=None, hero_class="mint", see=None, hidden=False, published=None):
+    """Adds a page. `name` is its short name in menus and breadcrumbs. `hidden` keeps it out of search."""
+    shown = after + "".join(inner for _, inner in body)
     PAGES[path] = dict(path=path, title=title, desc=desc, h1=h1, lede=lede, body=list(body), faq=list(faq), faq_title=faq_title,
-                       related=list(related), kind=kind, cta=cta, close=close, after=after, video=list(video), app=app,
-                       name=name or h1, hero_class=hero_class, see=see)
+                       related=list(related), kind=kind, cta=cta, close=close, after=after, video=list(dict.fromkeys(re.findall(r'data-poster="/assets/video/([a-z]+)\.webp"', shown))), app=app,
+                       name=name or h1, hero_class=hero_class, see=see, hidden=hidden, published=published)
 
 
 def plain(s):
@@ -41,7 +42,24 @@ CLIPS = {  # size, seconds, what happens
     "meet": (2400, 1400, 13, "Approving meet entries and downloading the files", "An admin approves the last four entries, finalizes the meet and downloads the entry files."),
     "bill": (2400, 1400, 13, "Checking and sending a month of club dues", "An admin previews a billing run, opens one family’s charges and issues 13 invoices."),
     "parent": (780, 1600, 11, "Answering a meet from a phone", "A parent says which kids are going to a meet and ticks their events."),
-    "deck": (780, 1600, 8, "Taking roll on deck", "A coach marks four swimmers present or absent on a phone.")}
+    "deck": (780, 1600, 8, "Taking roll on deck", "A coach marks four swimmers present or absent on a phone."),
+    "write": (2400, 1400, 14, "Writing a practice in shorthand", "A coach types six lines of a practice, sees the yardage and effort, and saves it to the library."),
+    "ondeck": (780, 1600, 7, "Following a practice on deck", "A coach taps five sets on a phone as they finish, up to 2,600 yards."),
+    "fill": (2400, 1400, 13, "Filling a schedule from usual practice times", "An admin adds practices for five groups at once and looks at the lanes booked for the weeks ahead."),
+    "cover": (2400, 1400, 9, "Finding cover for a coach", "An admin sees that one coach is at another practice and gives the shift to someone who is free."),
+    "checkin": (780, 1600, 10, "Filling in a daily check-in", "A swimmer answers questions about sleep, soreness and mood on a phone and writes a note about a sore shoulder."),
+    "hostfile": (2400, 1400, 9, "Publishing a meet from the host’s file", "An admin adds the host’s .ev3 file, looks over the deadlines and limits, and invites 28 swimmers."),
+    "results": (2400, 1400, 11, "Importing meet results", "An admin imports an .sd3 file, then opens a team record that fell at the meet."),
+    "relays": (2400, 1400, 6, "Changing a relay", "A coach leaves one swimmer out of a medley relay, moves another to backstroke and watches the total change."),
+    "besttimes": (2400, 1400, 4, "Opening a best time", "A coach opens one swimmer’s 50 free to see the swims behind it and the next time standard."),
+    "place": (2400, 1400, 7, "Approving registrations", "An admin approves two swimmers and puts one of them in Gold."),
+    "sign": (780, 1600, 7, "Signing a code of conduct", "A parent confirms their contact details and signs the club’s code of conduct on a phone."),
+    "find": (2400, 1400, 6, "Finding a swimmer", "An admin types part of a name in the search box and opens the swimmer’s page."),
+    "email": (2400, 1400, 14, "Writing to one group", "An admin writes an email to the Gold families and sees who will get it."),
+    "rsvp": (780, 1600, 5, "Answering an event", "A parent adds two guests and says the family is going to the winter social."),
+    "shift": (780, 1600, 7, "Taking a volunteer shift", "A parent signs up to time a lane and finishes the family’s hours."),
+    "goal": (780, 1600, 8, "Setting a goal time", "A swimmer sets a goal of 1:14.00 in the 100 backstroke on a phone."),
+    "import": (2400, 1400, 18, "Importing a club from spreadsheets", "An admin adds three spreadsheets, answers a question about a possible duplicate and imports 18 swimmers.")}
 
 
 def clip(name):
