@@ -157,12 +157,11 @@ input[type=range]{flex:1;min-width:0;height:28px;width:100%}
 .clip video{width:100%;display:block}
 @media(max-width:700px){.clip.wide video{aspect-ratio:1616/1520;object-fit:cover}}
 /* A phone. Every measure is a share of its width, so a small one is the same phone, smaller.
-   Stills are 780 by 1688 and recordings 780 by 1600; the space above and below makes up the difference. */
-.phone{container-type:inline-size;width:100%;max-width:336px;margin-inline:auto}
+   Stills and recordings are both 780 by 1600, so every phone is the same shape. */
+.phone{container-type:inline-size;width:100%;max-width:360px;margin-inline:auto}
 .phone .frame{position:relative;overflow:hidden;border:2.7cqw solid var(--ink);border-radius:14.5cqw;padding-block:12cqw 3cqw;background:linear-gradient(var(--top) 15cqw,var(--end) 0);box-shadow:0 34px 60px -30px rgba(3,72,61,.6)}
 .phone .frame::before{content:"";position:absolute;z-index:1;top:2.5cqw;left:50%;width:27cqw;height:7.8cqw;margin-left:-13.5cqw;border-radius:9cqw;background:var(--ink)}
 .phone .frame::after{content:"";position:absolute;bottom:1.5cqw;left:50%;width:32cqw;height:1.1cqw;margin-left:-16cqw;border-radius:9cqw;background:var(--ink)}
-.clip.phone .frame{padding-block:14.5cqw 11.15cqw}
 .phone .frame>*{display:block;width:100%;height:auto}
 .clip .ctl{display:flex;align-items:center;gap:12px;margin-top:24px}
 .clip.phone .ctl{padding-inline:8px}
@@ -172,8 +171,14 @@ input[type=range]{flex:1;min-width:0;height:28px;width:100%}
 .clip.playing button::before{width:13px;height:14px;clip-path:polygon(0 0,35% 0,35% 100%,0 100%,0 0,65% 0,100% 0,100% 100%,65% 100%,65% 0);margin-left:0}
 .bar{flex:1;height:3px;border-radius:3px;background:rgba(26,31,28,.16);overflow:hidden}.bar i{display:block;height:100%;background:var(--ink);transform:scaleX(0);transform-origin:0 0;transition:transform .25s linear}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:56px var(--gap)}
-.pair>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:28px clamp(20px,2.4vw,36px);align-items:center}
-@media(max-width:1300px){.pair{row-gap:28px}.pair>div{grid-row:span 2;grid-template:subgrid/minmax(0,1fr);align-items:start}.pair .phone{order:2}}
+/* Two phones stand together in the middle with their words on the outside. Both start on the same line, and so do the words. */
+@media(min-width:1301px){
+  .pair{grid-template-columns:minmax(0,1fr) 336px 336px minmax(0,1fr);column-gap:40px}
+  .pair>div{display:grid;grid-column:span 2;grid-template-columns:subgrid;align-items:start}
+  .pair .txt{margin-top:200px}
+  .pair>div:nth-child(even) .phone{order:-1}
+}
+@media(max-width:1300px){.pair{row-gap:28px}.pair>div{display:grid;grid-row:span 2;grid-template:subgrid/minmax(0,1fr);align-items:start}.pair .phone{order:2}}
 @media(min-width:701px) and (max-width:1300px){.pair .phone{margin-inline:0}}
 @media(max-width:700px){.pair{grid-template-columns:1fr}.pair>div:not(:first-child){margin-top:28px}}
 .shot{border-radius:12px;box-shadow:0 0 0 1px rgba(26,31,28,.14),0 30px 60px -34px rgba(3,72,61,.5)}

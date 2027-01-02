@@ -80,22 +80,22 @@
   "first": "2026-12-31"
  },
  "/features/times/": {
-  "mark": "800cb097cb923d4c",
+  "mark": "5d704d828f9110f5",
   "date": "2027-01-01",
   "first": "2026-12-31"
  },
  "/features/records/": {
-  "mark": "aa1e3b6bf0e79777",
+  "mark": "61229d04f55f3af0",
   "date": "2027-01-01",
   "first": "2026-12-31"
  },
  "/features/billing/": {
-  "mark": "f7f7b4b8851d3e5b",
+  "mark": "59a9fb986512ef6c",
   "date": "2027-01-01",
   "first": "2026-12-31"
  },
  "/features/autopay/": {
-  "mark": "e5fbd39c06f0c14b",
+  "mark": "10110fa8a306a341",
   "date": "2027-01-01",
   "first": "2026-12-31"
  },
@@ -105,7 +105,7 @@
   "first": "2026-12-31"
  },
  "/features/registration/": {
-  "mark": "7935b4907e8564ea",
+  "mark": "fdeaa9f56886ae2a",
   "date": "2027-01-01",
   "first": "2026-12-31"
  },
@@ -115,12 +115,12 @@
   "first": "2026-12-31"
  },
  "/features/communication/": {
-  "mark": "eee34ede143ff4bd",
+  "mark": "2947dc66f373c012",
   "date": "2027-01-01",
   "first": "2026-12-31"
  },
  "/features/calendar/": {
-  "mark": "c161eaf2e6711c70",
+  "mark": "c8126e47ab712013",
   "date": "2027-01-01",
   "first": "2026-12-31"
  },
@@ -140,7 +140,7 @@
   "first": "2026-12-31"
  },
  "/features/phones/": {
-  "mark": "4302576f3948980f",
+  "mark": "128ccb963aa985aa",
   "date": "2027-01-01",
   "first": "2026-12-31"
  },
@@ -170,12 +170,12 @@
   "first": "2026-12-31"
  },
  "/for/parents/": {
-  "mark": "de004d074c8826f5",
+  "mark": "4a319b654c18c451",
   "date": "2027-01-01",
   "first": "2026-12-31"
  },
  "/for/swimmers/": {
-  "mark": "ef4cc140e565c61b",
+  "mark": "f09483df3711e92b",
   "date": "2027-01-01",
   "first": "2026-12-31"
  },
@@ -220,7 +220,7 @@
   "first": "2026-12-31"
  },
  "/tools/pace-calculator/": {
-  "mark": "56678a4310a60e36",
+  "mark": "79c4cb72631ed05d",
   "date": "2027-01-01",
   "first": "2026-12-31"
  },
