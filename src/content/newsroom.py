@@ -25,9 +25,13 @@ I swam for nine years. For most team-related business, the emails went to my par
 
 I don’t swim anymore, but I do run the timing system at meets for my old team. I don’t have a dramatic story from that either. Mostly it’s thinking on the spot followed by sheer panic for 5 minutes, and some days it’s a two-person job with just me doing it. That’s true of a lot of jobs at a swim club. Entries, dues and volunteer shifts all land on somebody who also has a day of their own to get through.
 
+## Why “swiro”?
+
+swiro wasn’t always the name. In the beginning, it was actually called “aquify”. Then I checked the USPTO and realized the name was already in use for various pool &amp; swimming related businesses, and scrapped it. After exploring hundreds of potential names, I eventually landed on “swiro” (pronounced SWEE-roh). I ultimately settled on it due to its meaning and history. It’s derived from the Japanese word suiro, which translates to approximately “waterway” or “water channel”. It felt right to me that a swim club management application would be named after something water-related. So swiro it was.
+
 ## It got bigger than I planned for
 
-The first running build of swiro is from March 2026. At the time, it was actually called aquify. Then I realized the name was already in use for various pool &amp; swimming businesses, and scrapped it. I can tell you what a club needs in one sentence, which is a list of swimmers, a way into meets and a way to pay. Then you actually start building it and quickly realize every piece has a question under it.
+The first running build of swiro ran sometime in March 2026. It looked really ugly, and nothing really worked. When I first started, it looked relatively simple. I can tell you what a club needs in one sentence, which is a list of swimmers, contact information for families, a way into meets and a way to pay. Then you actually start building it and quickly realize every what-if scenario had its own separate what-if. There were layers to it.
 
 What happens to the bill when a swimmer changes groups on the 14th? Which age group is a kid in if their birthday is on the second day of the meet? If a phone loses signal on deck halfway through roll call, where do the marks go? I knew some of these from swimming. Others I only found by building the wrong thing first, scratching my head, then realizing my mistake.
 
@@ -123,7 +127,7 @@ It’s $179 a month, and then there are card fees, which people tend to forget. 
 
 ## What’s missing right now?
 
-There are no text messages and no proper website builder. QuickBooks stuff gets imported from a file you download. Phone apps are coming, and I won’t give a date because I don’t have one I believe yet.
+There are no text messages. QuickBooks stuff gets imported from a file you download. Phone apps are coming, and I won’t give a date because I don’t have one I believe yet.
 
 When I wrote the pages {link("/compare/", "comparing swiro with other software")}, some rows came out with a no or missing on our side. Yes, it hurts to see, but they’re still there because I genuinely believe in transparency and trust.
 

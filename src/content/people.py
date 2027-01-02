@@ -99,7 +99,7 @@ page("/for/boards/", "Swim club management software for boards | swiro",
   sec("What will it cost in a year?", f"""$179 a month is $2,148 a year. The first 10 clubs pay $149 a month for two years, which is $1,788 a year. Every feature and login is included.
 
 Card fees come on top, at 3.5% + 30¢ a payment. For 80 families paying $180 a month with three in four using a card, that’s about $4,752 a year. Any system that takes cards has a fee like this, so ask the others for theirs and add it in. {link("/pricing/", "Try your own numbers")}""", tone="white"),
-  sec("Who can see the children’s information?", f"""Parents see their own family. Coaches see swimmers and not money. The public page never shows a swimmer. A conversation with a swimmer can always be read by their parents, and a login for anyone under 13 needs a parent’s consent first.
+  sec("Who can see the children’s information?", f"""Parents see their own family. Coaches see swimmers and not money. swiro never puts a swimmer on your club’s website. A conversation with a swimmer can always be read by their parents, and a login for anyone under 13 needs a parent’s consent first.
 
 Give {link("/safety/", "the safety page")} to your safe sport coordinator. It’s written by role so they can check it against your policies.""", tone=""),
   sec("What if the person who runs it leaves?", """This is how clubs usually get into trouble. In swiro several people can be admins, the rules for dues and volunteering are in the settings where anyone can read them, and the log shows what was done before you joined. Make two people admins on the first day.""", tone="sky"),

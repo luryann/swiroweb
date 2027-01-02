@@ -31,7 +31,8 @@ def webp_size(name):
 
 # The app's own colour at the top and bottom edge of a phone screen, carried on into the frame around it.
 EDGES = {"deck": ("#eff4f0", "#e6eee9"), "ondeck": ("#eff4f0", "#eff4f0"), "checkin": ("#eef3ef", "#fdffff"), "goal": ("#eef3ef", "#fdffff"),
-         "phone-schedule": ("#ecf4ef", "#fdffff"), "phone-swimmer": ("#ecf4ef", "#fdffff"), "phone-times": ("#ecf4ef", "#fdffff")}
+         "phone-schedule": ("#ecf4ef", "#fdffff"), "phone-swimmer": ("#ecf4ef", "#fdffff"), "phone-times": ("#ecf4ef", "#fdffff"),
+         "visit": ("#f7f9f9", "#f7f9f9"), "phone-site-sponsors": ("#ef7b45", "#f7f9f9"), "phone-site-documents": ("#ef7b45", "#071518"), "phone-site-contact": ("#ef7b45", "#f7f9f9")}
 
 
 def handset(name, screen, below=""):
@@ -56,6 +57,8 @@ def shot(name, alt):
 CLIPS = {  # size, seconds, what happens
     "lanes": (2400, 1400, 7, "Dragging a group to another lane", "A coach drags Gold down a lane and half an hour later, then moves Bronze earlier."),
     "meet": (2400, 1400, 13, "Approving meet entries and downloading the files", "An admin approves the last four entries, finalizes the meet and downloads the entry files."),
+    "site": (2400, 1400, 18, "Editing and publishing a club website", "An admin types a new headline, changes the lettering, adds a News section that fills itself in, and publishes the site."),
+    "visit": (780, 1600, 10, "Scrolling a club website on a phone", "A visitor scrolls down a swim club’s home page on a phone as numbers, dates, a quote and the groups move into place."),
     "bill": (2400, 1400, 13, "Checking and sending a month of club dues", "An admin previews a billing run, opens one family’s charges and issues 13 invoices."),
     "parent": (780, 1600, 11, "Answering a meet from a phone", "A parent says which kids are going to a meet and ticks their events."),
     "deck": (780, 1600, 7, "Taking roll on deck", "A coach marks four swimmers present or absent on a phone."),

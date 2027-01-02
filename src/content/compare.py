@@ -12,7 +12,7 @@ page("/compare/commit-swimming/", "swiro vs Commit Swimming: price and features 
   "Both are made for swim clubs. Here’s what each one costs and what it does, going by what each company publishes.",
   sec("The main differences", """swiro puts every feature in one plan with no limit on staff logins. Lanes are booked on a timetable, sibling discounts work themselves out, and a host’s .hyv or .ev3 file turns into a meet.
 
-Commit splits its features across four plans. It has phone apps with alerts, a website builder and a live QuickBooks connection, which swiro doesn’t have today. Our own phone apps are coming.""", tone="white"),
+Commit splits its features across four plans. It has phone apps with alerts and a live QuickBooks connection, which swiro doesn’t have today. Our own phone apps are coming. Both have a website builder, and Commit’s can use your own domain while ours can’t yet.""", tone="white"),
   raw(f'''<div class="wrap"><div class="head"><h2>Price</h2><p>Commit has four plans and includes a number of staff logins with each. Ours is one plan. The figures below are monthly prices from each company’s own page.</p></div>{table(
    ("Plan", "Price a month", "Staff logins included"),
    ("Commit Coach", "$39", "2"), ("Commit Workouts", "$69", "6"), ("Commit Team Basic", "$129", "12"), ("Commit Team Premium", "$249", "20"), ("swiro", "$179 ($149 for the first 10 clubs)", "No limit"))}
@@ -37,7 +37,7 @@ Commit splits its features across four plans. It has phone apps with alerts, a w
    ("QuickBooks", "CSV files you import", "Live connection, and Xero too"),
    ("Volunteer hours and buyouts", "Yes", "Yes, counted in credits"),
    ("Fundraising pages", "No", "Yes"),
-   ("Club website", "One public page", "A full site builder on your own domain"),
+   ("Club website", f"{link('/features/club-page/', 'A site editor')} with up to 30 pages, on a swiro address", "A full site builder on your own domain"),
    ("Phone app", "In the browser now, apps with alerts coming", "Apps for iPhone and Android with alerts"),
    ("Free trial", "No", "10 days, with no card needed"))}</div>''', "white"),
   sec("Where we think swiro is better", f"""Pool space. Most clubs rent lanes and share them between groups, and the plan lives on a whiteboard. In swiro {link("/features/lanes/", "the lanes are a chart")} you can drag groups around on, with a warning when a lane gets crowded.
@@ -70,7 +70,7 @@ Motion’s site says it’s a fit for gymnastics, dance and cheer businesses as 
    ("Who knows how it works", "If it’s one person, that’s a problem whichever software you use.")), tone="sky"),
   sec("How swiro differs", f"""swiro is only for swim clubs. {link("/features/meet-entries/", "Meet entries")} start from the host’s .hyv or .ev3 file. {link("/features/lanes/", "Lanes")} are booked on a chart. {link("/features/workouts/", "Workouts")} are typed in shorthand and added up as you go. The price is $179 a month however large the club is.
 
-swiro gives your club one public page, and doesn’t include a website builder or text messages. It opens in a phone’s browser now, and iPhone and Android apps are coming.""", tone="white"),
+swiro includes {link("/features/club-page/", "a website editor")} for your club’s site. It doesn’t send text messages. It opens in a phone’s browser now, and iPhone and Android apps are coming.""", tone="white"),
   sec("Moving from TeamUnify", more=steps(
    ("Export your members", "You need families, parents, emails, swimmers, birthdays and groups. One wide spreadsheet is fine."),
    ("Export times and open invoices", "If you can get results as .sd3 files, those work too."),
@@ -80,7 +80,7 @@ swiro gives your club one public page, and doesn’t include a website builder o
   src(("SportsEngine Motion", "https://www.sportsengine.com/motion/"), ("SportsEngine Motion pricing", "https://www.sportsengine.com/motion/pricing")),
   faq=[("Is TeamUnify shutting down?", "We don’t know of any announcement that existing clubs will be cut off. Ask SportsEngine directly about your own account."),
    ("Will our TeamUnify export work?", "swiro reads spreadsheets by matching columns, so the layout doesn’t matter much. We’d like to see your file before promising anything, because we haven’t moved many clubs yet."),
-   ("Can we keep our website?", "Not inside swiro. You’d need another host for it. Some clubs find that one public page is enough."),
+   ("Can we keep our website?", f"You’d make it again in swiro. There’s no import, but you can paste in your words, and {link('/features/club-page/', 'the editor')} gives you pages for groups, coaches, sponsors and documents. The site lives at a swiro address, not your own domain."),
    ("Is swiro connected with TeamUnify or SportsEngine?", "No.")],
   related=["/compare/sportsengine-motion/", "/switching/", "/guides/switching-software/", "/compare/commit-swimming/"], name="swiro and TeamUnify",
   close=("On TeamUnify now?", "Join the waitlist and tell us what you’d most like to fix."))
@@ -102,7 +102,7 @@ swiro is made for a competitive club. It knows what a send-off is, which events 
   raw(f'''<div class="wrap"><h2>What you’d get</h2>{table(
    ("", "swiro", "SportsEngine Motion"),
    ("Made for", "Competitive swim clubs", "Class-based businesses, swim clubs and swim schools"),
-   ("Website", "One public page", "An integrated website"),
+   ("Website", f"{link('/features/club-page/', 'A site editor')} with up to 30 pages", "An integrated website"),
    ("Phone app", "In the browser now, iPhone and Android apps coming", "Store app"),
    ("Text messages", "No", "Yes, according to customers on its site"),
    ("Class enrollment and makeup credits", "No", "Yes"),

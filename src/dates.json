@@ -1,12 +1,12 @@
 {
  "/": {
-  "mark": "f6556892613871a1",
-  "date": "2027-01-01",
+  "mark": "4af2953cdae4166d",
+  "date": "2027-01-02",
   "first": "2026-12-31"
  },
  "/pricing/": {
-  "mark": "5f706b3afe33ec0a",
-  "date": "2027-01-01",
+  "mark": "c4b3ab37ce2753da",
+  "date": "2027-01-02",
   "first": "2026-12-31"
  },
  "/switching/": {
@@ -15,8 +15,8 @@
   "first": "2026-12-31"
  },
  "/safety/": {
-  "mark": "281e3eeaf198c6b1",
-  "date": "2026-12-31",
+  "mark": "a721474b61de6538",
+  "date": "2027-01-02",
   "first": "2026-12-31"
  },
  "/waitlist/": {
@@ -35,8 +35,8 @@
   "first": "2026-12-31"
  },
  "/features/workouts/": {
-  "mark": "85318f1fc325d2c4",
-  "date": "2027-01-01",
+  "mark": "2b1a1f006dd44a5a",
+  "date": "2027-01-02",
   "first": "2026-12-31"
  },
  "/features/training-reports/": {
@@ -80,13 +80,13 @@
   "first": "2026-12-31"
  },
  "/features/times/": {
-  "mark": "5d704d828f9110f5",
-  "date": "2027-01-01",
+  "mark": "d04ae418b33dad67",
+  "date": "2027-01-02",
   "first": "2026-12-31"
  },
  "/features/records/": {
-  "mark": "61229d04f55f3af0",
-  "date": "2027-01-01",
+  "mark": "6091a8e1617849ed",
+  "date": "2027-01-02",
   "first": "2026-12-31"
  },
  "/features/billing/": {
@@ -115,13 +115,13 @@
   "first": "2026-12-31"
  },
  "/features/communication/": {
-  "mark": "2947dc66f373c012",
-  "date": "2027-01-01",
+  "mark": "20b284e3a10694bb",
+  "date": "2027-01-02",
   "first": "2026-12-31"
  },
  "/features/calendar/": {
-  "mark": "c8126e47ab712013",
-  "date": "2027-01-01",
+  "mark": "91879663f344886f",
+  "date": "2027-01-02",
   "first": "2026-12-31"
  },
  "/features/volunteers/": {
@@ -130,13 +130,13 @@
   "first": "2026-12-31"
  },
  "/features/events/": {
-  "mark": "a64410f1606e39aa",
-  "date": "2027-01-01",
+  "mark": "172ce2e4db3ee0da",
+  "date": "2027-01-02",
   "first": "2026-12-31"
  },
  "/features/club-page/": {
-  "mark": "e9b7dabf9bdf587a",
-  "date": "2027-01-01",
+  "mark": "309f8450b9b2385c",
+  "date": "2027-01-02",
   "first": "2026-12-31"
  },
  "/features/phones/": {
@@ -145,8 +145,8 @@
   "first": "2026-12-31"
  },
  "/features/": {
-  "mark": "a6b258bee73d95f4",
-  "date": "2027-01-01",
+  "mark": "d8677e414d27dccf",
+  "date": "2027-01-02",
   "first": "2026-12-31"
  },
  "/for/coaches/": {
@@ -165,8 +165,8 @@
   "first": "2026-12-31"
  },
  "/for/boards/": {
-  "mark": "510dda183f4265dc",
-  "date": "2027-01-01",
+  "mark": "cfb779b52439f5e4",
+  "date": "2027-01-02",
   "first": "2026-12-31"
  },
  "/for/parents/": {
@@ -180,28 +180,28 @@
   "first": "2026-12-31"
  },
  "/for/": {
-  "mark": "a476f5ad637978ad",
-  "date": "2027-01-01",
+  "mark": "3b6b2f839ee75cd9",
+  "date": "2027-01-02",
   "first": "2026-12-31"
  },
  "/compare/commit-swimming/": {
-  "mark": "3d576aa2ca74b343",
-  "date": "2027-01-01",
+  "mark": "113f6e5c00ff7022",
+  "date": "2027-01-02",
   "first": "2026-12-31"
  },
  "/compare/teamunify/": {
-  "mark": "c008fc5137bb42bb",
-  "date": "2026-12-31",
+  "mark": "b4fdcf7416b2699c",
+  "date": "2027-01-02",
   "first": "2026-12-31"
  },
  "/compare/sportsengine-motion/": {
-  "mark": "454430ca87f11fb7",
-  "date": "2027-01-01",
+  "mark": "1342c83a399f446b",
+  "date": "2027-01-02",
   "first": "2026-12-31"
  },
  "/compare/swimtopia/": {
-  "mark": "790cf903190fd907",
-  "date": "2026-12-31",
+  "mark": "de66f272031e043b",
+  "date": "2027-01-02",
   "first": "2026-12-31"
  },
  "/compare/spreadsheets/": {
@@ -295,13 +295,13 @@
   "first": "2026-12-31"
  },
  "/guides/": {
-  "mark": "04cbfd143d0b708a",
-  "date": "2026-12-31",
+  "mark": "e52fc625d05b7ddb",
+  "date": "2027-01-02",
   "first": "2026-12-31"
  },
  "/newsroom/why-i-started-building-swiro/": {
-  "mark": "4b708a08ad2c4a93",
-  "date": "2027-01-01",
+  "mark": "0df6379ae3d7871c",
+  "date": "2027-01-02",
   "first": "2027-01-01"
  },
  "/newsroom/making-a-meet-in-under-a-minute/": {
@@ -315,8 +315,8 @@
   "first": "2027-01-01"
  },
  "/newsroom/things-id-want-to-know/": {
-  "mark": "2a2f5a09ee143bda",
-  "date": "2027-01-01",
+  "mark": "5229539a35e7d9c4",
+  "date": "2027-01-02",
   "first": "2027-01-01"
  },
  "/newsroom/": {

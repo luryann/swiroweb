@@ -27,7 +27,7 @@ If you’d rather have paper at the lane ends, print the page. Swimmers and pare
    ("Seven effort zones", "REC, EN1 to EN3 and SP1 to SP3. You can type the code or a word like threshold, lactate or sprint."),
    ("Equipment", "Fins, paddles, snorkel, buoy, board, band, parachute, drag suit and tempo trainer are picked out of the line."),
    ("Test sets", "Run a saved workout as a test, put in each swimmer’s times, and compare them with the last time you ran it."),
-   ("Private notes", "Practices on the public club page show only the group, time and pool. Sets and notes stay inside the club."),
+   ("Private notes", "Practices on your club’s website show only the group, time and pool. Sets and notes stay inside the club."),
    ("Copying", "Duplicate a workout to make a harder or shorter version of it."))),
   faq=[("Do I have to learn a special format?", "No. Type a practice the way you’d write it on a whiteboard, then look at what swiro made of it. Most people fix one or two lines the first time."),
    ("What if swiro reads a set wrong?", "You see the result beside your typing, so you’d notice right away. You can also edit a set directly."),
@@ -284,7 +284,7 @@ Coaches use it for awards, and for noticing the swimmer who got better in five e
   faq=[("Do times from other teams’ meets count?", "Yes. Import the meet’s .sd3 results, or add a swim by hand with its date and meet."),
    ("Does swiro convert between yards and meters?", f"Best times are kept separately for each course, and entries use the matching one. Our free {link('/tools/swim-time-converter/', 'time converter')} is there when you need an estimate."),
    ("Do you pull times from USA Swimming?", "No. Official times come from the results files you import."),
-   ("Who sees the top times list?", "Everyone signed in to the club. It isn’t shown on the public page."),
+   ("Who sees the top times list?", "Everyone signed in to the club. It isn’t shown on your club’s website."),
    ("Can I bring in times from our old system?", f"Yes, from a spreadsheet. {link('/switching/', 'How importing works')}")],
   related=["/features/records/", "/tools/swim-time-converter/", "/for/swimmers/", "/features/meet-entries/"], name="Times and standards",
   close=("Keep every time in one place", "Import the .sd3 after a meet and each swimmer’s best times are up to date."))
@@ -308,7 +308,7 @@ After that, import past .sd3 files if you have them. It checks each one and fill
    ("Relays", "The board covers individual events. Relay records aren’t tracked yet."),
    ("Conversions", "A yards swim never counts for a meters record."),
    ("Who can edit", "Only admins can add, lock, approve or remove a record. Everyone can look."),
-   ("Outside the club", "Records are for people signed in to your club. They aren’t on the public page."))),
+   ("Outside the club", "Records are for people signed in to your club. They aren’t on its website."))),
   faq=[("Do I have to check every meet by hand?", "No. Importing the results updates the board, and the bottom of the page says how many records came from the last meet."),
    ("What happens if two swimmers tie?", "The first swimmer to set it stays on the board. An admin can add a note or an entry by hand."),
    ("Can we have a record for 10 and unders?", "The age groups are 8 and under, 9-10, 11-12, 13-14, 15-16, 17-18 and open."),
@@ -471,7 +471,7 @@ page("/features/communication/", "Swim team email, announcements and messages | 
 You can see how many addresses each email reached. If an address bounces, swiro stops using it and tells you, which is how you find out that a parent changed jobs.""", clip("email"), tone="white"),
   sec("Announcements stay put", """An email gets buried. An announcement sits in the app where a parent can find it again on Thursday when they’ve forgotten what time the holiday practice starts.
 
-Post one to everyone or to a group. Mark it public and it’s also on your club page. If you need to correct it, swiro makes a new version and keeps the old one, so there’s no argument about what it said.""", shot("announcements", "Announcements page with a draft and several published posts, one also shown on the public website"), tone="sky"),
+Post one to everyone or to a group. Mark it public and it’s also on your club’s website. If you need to correct it, swiro makes a new version and keeps the old one, so there’s no argument about what it said.""", shot("announcements", "Announcements page with a draft and several published posts, one also shown on the public website"), tone="sky"),
   sec("Messages with the family in the room", """A conversation is always about a swimmer. The swimmer, their parents and your staff can read it, and the page says so at the top. Photos can be attached.
 
 Staff share one inbox with a filter for conversations that need a reply, so a question sent to a coach who’s away doesn’t sit there for a week.""", shot("phone-messages", "Conversation about a swimmer’s sore shoulder on a phone, with a note that staff and family can read it"), tone="white", flip=True),
@@ -510,7 +510,7 @@ You can also hide the changes and look at the regular week, which is handy in Ja
    ("Coaches", "Get a link with their own shifts on it.")), tone="white"),
   faq=[("Do we have to enter practices one at a time?", f"No. Set each group’s usual week and {link('/features/lanes/', 'fill the schedule')} for the dates you want."),
    ("Can families add their own things?", "Not in swiro. Because it feeds their own calendar, they see swimming next to everything else."),
-   ("Is the calendar public?", "No. You can choose to show practice times on the public club page, and meets that you’ve published appear there."),
+   ("Is the calendar public?", f"No. You can choose to show practice times and the meets you’ve published on your {link('/features/club-page/', 'club’s website')}."),
    ("Will it work with a shared family calendar?", "Yes. Add the link to whichever calendar the family shares.")],
   related=["/features/communication/", "/features/lanes/", "/features/events/", "/for/parents/"], name="Calendar",
   close=("Put practice in every parent’s calendar", "Families add one link, and when you move a practice it moves for them too."))
@@ -558,7 +558,7 @@ If a family that has paid adds a cousin, only the cousin is billed. If you cance
    ("Banquet and awards night", "Headcount, plus-ones and a fee per person."),
    ("Clinics and camps", "A limit on places, a waiting list and payment."),
    ("Photo day", "A time and place, with the order form attached."),
-   ("Parent meetings", "Free, for everyone, and on the public page if you want new families to come."),
+   ("Parent meetings", "Free, for everyone, and on your website if you want new families to come."),
    ("Team travel", "Ask who needs the bus and attach the itinerary."),
    ("Tryouts", "Make it public so families outside the club can see when it is.")), tone="white"),
   faq=[("Can people outside the club RSVP?", "No. They can see events you’ve made public, but replies come from families with an account."),
@@ -568,31 +568,48 @@ If a family that has paid adds a cousin, only the cousin is billed. If you cance
   related=["/features/calendar/", "/features/billing/", "/features/volunteers/", "/features/club-page/"], name="Club events",
   close=("Retire the banquet spreadsheet", "Replies, guests and fees are all on the event’s page."))
 
-page("/features/club-page/", "A public page for your swim club | swiro",
-  "Every swiro club gets a public page with its story, meets, news, events and a way to join. It updates from the app and never lists swimmers.",
-  "A public page that stays up to date by itself",
-  "It has your club’s story, coming meets, news and a way to ask about joining, and it changes when you change something in swiro.",
-  raw(f'<div class="wrap">{shot("club-page", "Public page for the made-up Redwood Aquatic Club with a Join the team button")}</div>', "sky"),
-  sec("It fills itself in", """Most club websites are out of date because updating one is a separate job that belongs to nobody. This page reads from the app. Publish a meet and it’s there. Mark an announcement or an event as public and that’s there too. When the meet is over it comes off.
+page("/features/club-page/", "Swim team website builder for clubs | swiro",
+  "Build your swim club’s website by clicking on the page. Groups, practice times, meets and news fill in from swiro, and it’s part of the $179 plan.",
+  "Edit your club’s website by clicking on it",
+  "swiro comes with a website editor. You click a headline to rewrite it, swap the photos and add pages, and your practice times, meets and news come from the club you already run in swiro.",
+  raw(f'<div class="wrap">{shot("club-page", "Home page of a website for the made-up club Marlin Cove Aquatics, with a pool photo, the headline Good strokes first, Fast ones follow, and a menu of pages")}</div>', "sky"),
+  sec("Type on the page, then publish", """The editor shows your website as visitors see it. Click the headline and type, or click a photo to choose another one. Drag a section by its handle to move it, and use the bar above it to copy, hide or remove it. You can check the page at the width of a laptop, a tablet or a phone without leaving the editor.
 
-You write the part about your club and the contact details once. Everything else is work you were doing anyway.""", tone="white"),
-  sec("You choose what shows", more=facts(
-   ("Always", "Your club’s name, what you’ve written about it, and how to reach you."),
-   ("When you publish them", "Coming meets with their dates and pools."),
-   ("If you mark them public", "News and club events. Each one has its own switch."),
-   ("If you turn it on", "Coaches’ names, and practice times by group."),
-   ("Never", "Swimmers, their times, families, or anything about money."),
-   ("Your own address", "The page lives at a web address with your club’s name in it."))),
-  sec("The join button", f"""New families press it, fill in a short form and wait for you to approve them. They’re asked for what you need to reply, and can’t see anything inside the club until you say so. Once they’re approved, {link("/features/registration/", "registration")} picks up from the details they’ve already typed.""", tone="sky"),
-  sec("It’s one page, and some clubs need more", f"""This isn’t a website builder. You can’t drag blocks around, add a sponsors page or design your own header. If your club has a site you like, keep it and link to your swiro page for meets and joining.
+Your work saves itself as a draft, and visitors keep seeing the old version until you press Publish. swiro keeps the last 20 versions you published, so you can bring one back if somebody deletes the coaches page in March.""", clip("site"), tone="white"),
+  sec("Start from a template in your own colors", """There are four, and each one is a whole site. Before you choose, you see it drawn with your club’s name, colors, groups and photos. Changing to another one later replaces your pages, but your logo, colors, groups, coaches and documents stay.
 
-If building a full site inside your team software matters most to you, look at Commit’s Premium plan, which includes one. We say more about that in {link("/compare/commit-swimming/", "our comparison")}."""),
-  faq=[("Can we turn the page off?", "Yes. It’s off until you turn it on."),
-   ("Will Google find it?", "Yes, once it’s on and other sites link to it. Put the address on your social pages and ask your LSC to list it."),
-   ("Can we use our own domain?", "Ask us. We can set one up for a club that owns it."),
-   ("Does it cost extra?", "No. It’s part of the $179.")],
-  related=["/features/registration/", "/features/events/", "/compare/commit-swimming/", "/safety/"], name="Public club page",
-  close=("Give new families somewhere to look", "Your meets, your news and how to join are on one page that updates from the app."))
+Then set your two team colors, pick one of six sets of typefaces and decide how round the corners are. swiro works out the lighter and darker shades, so words stay readable on a school’s bright yellow. Visitors can switch between light and dark unless you choose one for them.""", shot("site-templates", "Choosing a template in the website editor, with the same club’s home page drawn in four different designs")),
+  sec("Build each page out of sections", """A site can have up to 30 pages, and a page can sit under another one in the menu. Each page is a stack of sections. There are 23 kinds, and every one has two to four layouts.""", shot("site-sections", "The Add a section window in the website editor, with small drawings of openings, numbers, cards, packages, photos, sponsors, groups, coaches and news"), tone="sky", more=facts(
+   ("Words", "Openings with a large photo, numbers, steps, quotes, and questions with a search box once the list is long."),
+   ("Pictures", "Photo grids with captions, sponsors’ logos, and videos from YouTube or Vimeo."),
+   ("Filled in by swiro", "Groups, practices, meets and events, and news, along with the coaches and pools you list."),
+   ("Getting in touch", "A contact form, steps for joining, and a button to sign up."))),
+  sec("Practice times, meets and news fill themselves in", """Most club websites are out of date because updating one is a separate job that belongs to nobody. Here, the times beside each group come from your practice schedule. Publish a meet and it’s on the calendar page, and it comes off when it’s over. Mark an announcement or an event as public and it’s there too.
+
+You write the parts that only you know, like the monthly price, what’s included and who coaches the group. A parent can type their child’s age to see which groups fit.""", shot("site-groups", "Groups page of the sample website, listing each group’s ages, coach, price, practice days and pool"), tone="white"),
+  sec("Sections move as people scroll", """A photo can drift, a number can count up, and a quote can arrive one word at a time. Choose one movement for the whole site, give a section its own, or turn it all off. Somebody whose phone is set to reduce motion gets a page that stays still.
+
+This recording is the same home page on a phone. You don’t design a second version for small screens, because every layout already folds to fit one.""", clip("visit"), tone=""),
+  raw(f'''<div class="wrap trio"><div><div class="txt"><h2 class="h3">Thank your sponsors</h2><p>Put up their logos with links, and list your sponsor packages with a price and what each one includes.</p></div>{shot("phone-site-sponsors", "Sponsors page on a phone with Bronze, Silver and Gold packages and their prices")}</div>
+  <div><div class="txt"><h2 class="h3">Post the bylaws and policies</h2><p>Upload PDFs of up to 15 MB each, and group them under headings like Policies or The board.</p></div>{shot("phone-site-documents", "Documents page on a phone with a code of conduct, a travel policy and bylaws under two headings")}</div>
+  <div><div class="txt"><h2 class="h3">Hear from new families</h2><p>You choose what the form asks. Answers go to your club’s email address, and swiro doesn’t keep a copy.</p></div>{shot("phone-site-contact", "Contact page on a phone with boxes for a name, email, phone number and message")}</div></div>''', "sky"),
+  sec("Every page gets its own search listing", """swiro writes a title and description for each page from the words on it, and you can type your own. It shows you how the result will look, and lets you pick the picture that appears when someone shares the link. Search engines also get a list of your pages, your questions and answers, and the dates of your meets.
+
+The web address is made from your club’s name. If the club changes its name, the address changes with it and the old one still leads to your site.""", shot("phone-site-search", "Settings for the Groups page in the website editor on a phone, showing how the page will look in search results"), tone="white", flip=True),
+  sec("What the editor doesn’t do", more=facts(
+   ("Free placement", "Sections stack down the page, so you can’t drag a picture to any spot you like. That’s how a page stays tidy on every phone."),
+   ("Your own domain", "The website lives at a swiro address. If your club owns a domain, the company you bought it from can usually forward it there."),
+   ("A shop", "It can’t sell anything or take a sponsor’s payment. You can link to the store you use for suits and shirts."),
+   ("Copying your old site", "There’s no import from another website. You can paste the words in, and they keep their bold type, lists and links."))),
+  faq=[("Does it cost extra?", "No. It’s part of the $179."),
+   ("Does it show our swimmers?", "swiro never puts swimmers, their times or their families on the website. Anyone can see a name you type or a photo you upload, so ask the family first."),
+   ("Who can change it?", "Admins. Coaches can open the editor and look, but they can’t change anything."),
+   ("Can we take it down?", "Yes. Nothing is public until you publish it, and you can take it down later without losing your pages."),
+   ("What happens when someone presses Join the team?", f"They send a short request with their name and email, and can’t see anything inside the club until you approve it. Then {link('/features/registration/', 'registration')} picks up from what they’ve already typed."),
+   ("Will Google find it?", "Google can read every page you publish, unless you ask it to leave one out. Nobody can promise where you’ll come in the results. It helps to put the address on your social pages and ask your LSC to link to it."),
+   ("Can we keep the website we have?", "Yes. You don’t have to publish one in swiro, and your old site can link to swiro for joining and signing in.")],
+  related=["/features/registration/", "/features/events/", "/compare/commit-swimming/", "/safety/"], name="Club website",
+  close=("Give new families somewhere to look", "Your groups, prices, meets and coaches are on a site in your team’s colors, and swiro keeps the dates right."))
 
 page("/features/phones/", "Swim team software on your phone | swiro",
   "swiro runs in the browser on iPhone, Android, tablets and laptops. Add it to your home screen and it opens like an app. Store apps are on the way.",
@@ -628,7 +645,7 @@ def group(title, text, pages, tone):
 
 
 page("/features/", "Swim club software features, explained in full | swiro",
-  "Everything swiro does for a swim club: workouts, lanes, roll call, meet entries, relays, records, dues, autopay, forms, volunteers and a club page.",
+  "Everything swiro does for a swim club: workouts, lanes, roll call, meet entries, relays, records, dues, autopay, forms, volunteers and your website.",
   "Everything swiro does, by the job you’re doing",
   "Each page goes through one part of the app with real screens, how the odd cases work, and what it doesn’t do.",
   group("Practice", "For whoever is on deck. Write it, give it lanes, take roll, and look back at what the group really swam.", COACH, "white"),
@@ -637,6 +654,6 @@ page("/features/", "Swim club software features, explained in full | swiro",
   group("Club and families", "Who’s in the club, what they’ve signed, what they know about, and who’s timing lane 4.", CLUB, "white"),
   faq=[("Is any of this an add-on?", "No. Every part is in the one plan, at $179 a month for the club."),
    ("Do we have to use all of it?", "No. Plenty of it can sit there unused. Clubs usually start with the roster and roll call, then meets, then billing."),
-   ("What doesn’t swiro do?", f"It doesn’t send texts, build a full website or connect live to QuickBooks. It isn’t in the app stores yet and doesn’t send push notifications, though mobile apps with both are on the way. The {link('/compare/', 'comparison pages')} say who does.")],
+   ("What doesn’t swiro do?", f"It doesn’t send texts, run a fundraising page or connect live to QuickBooks. It isn’t in the app stores yet and doesn’t send push notifications, though mobile apps with both are on the way. The {link('/compare/', 'comparison pages')} say who does.")],
   after=f'<div class="wrap under">{clip("find")}</div>', related=["/pricing/", "/for/", "/compare/"], name="All features",
   close=("All of it comes in one plan", "$179 a month covers every feature here and a login for everyone in the club."))

@@ -28,9 +28,9 @@
 - [Calendar](https://swiro.app/features/calendar/): Practices, meets, deadlines and club events in one calendar, with a private link that keeps each family’s Google, Apple or Outlook up to date.
 - [Volunteer hours](https://swiro.app/features/volunteers/): Post timer and official shifts for a meet, let families sign up on a phone, track service hours by family and bill the buyout for missed ones.
 - [Club events](https://swiro.app/features/events/): Run banquets, clinics, photo day and parent meetings with RSVPs, a limit on places, a waiting list, and fees that go on the family’s bill.
-- [Public club page](https://swiro.app/features/club-page/): Every swiro club gets a public page with its story, meets, news, events and a way to join. It updates from the app and never lists swimmers.
+- [Club website](https://swiro.app/features/club-page/): Build your swim club’s website by clicking on the page. Groups, practice times, meets and news fill in from swiro, and it’s part of the $179 plan.
 - [Using swiro on a phone](https://swiro.app/features/phones/): swiro runs in the browser on iPhone, Android, tablets and laptops. Add it to your home screen and it opens like an app. Store apps are on the way.
-- [All features](https://swiro.app/features/): Everything swiro does for a swim club: workouts, lanes, roll call, meet entries, relays, records, dues, autopay, forms, volunteers and a club page.
+- [All features](https://swiro.app/features/): Everything swiro does for a swim club: workouts, lanes, roll call, meet entries, relays, records, dues, autopay, forms, volunteers and your website.
 - [Coaches](https://swiro.app/for/coaches/): Write practices in shorthand, book lanes, take roll on a phone, track yardage by group and see who’s close to a cut. Built for swim club coaches.
 - [Meet entry people](https://swiro.app/for/meet-entry/): For the volunteer who does meet entries: read the host’s file, chase the last few answers, check seed times and send .hy3 and .sd3 files on time.
 - [Treasurers](https://swiro.app/for/treasurers/): For swim club treasurers: bill every family in one run, see who’s late, take cards and checks, and hand the next treasurer a clean set of books.
