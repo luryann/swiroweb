@@ -5,7 +5,7 @@ import datetime, hashlib, html, importlib, json, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from kit import CLIPS, MAIL, OUT, PAGES, SITE, plain
 
-for part in ("core", "features", "people", "compare", "calculators", "guides", "blog"):
+for part in ("core", "features", "people", "compare", "calculators", "guides", "newsroom"):
     importlib.import_module(f"content.{part}")
 from content.menu import FOOT, MENU, MOVED
 
@@ -18,7 +18,7 @@ def named(x):
 for p in PAGES.values():
     p.update({k: named(p[k]) for k in ("lede", "body", "faq", "close", "after")})
 
-HUBS = {"features": "/features/", "for": "/for/", "compare": "/compare/", "tools": "/tools/", "guides": "/guides/", "blog": "/blog/"}
+HUBS = {"features": "/features/", "for": "/for/", "compare": "/compare/", "tools": "/tools/", "guides": "/guides/", "newsroom": "/newsroom/"}
 asset = lambda f: f"/assets/{f}?v=" + hashlib.sha256((OUT / "assets" / f).read_bytes()).hexdigest()[:10]
 name = lambda p: html.escape(PAGES[p]["name"], quote=False)
 
@@ -56,7 +56,7 @@ def schema(p):
                              "priceSpecification": {"@type": "UnitPriceSpecification", "price": "179.00", "priceCurrency": "USD", "unitCode": "MON"}}})
     if p["kind"] == "article":
         g.append({"@type": "Article", "headline": plain(p["h1"]), "description": p["desc"], "mainEntityOfPage": {"@id": url}, "dateModified": p["date"],
-                  "datePublished": p["first"], "image": SITE + p["og"], "author": {"@id": SITE + "/#org"}, "publisher": {"@id": SITE + "/#org"}})
+                  "datePublished": p["first"], "image": SITE + p["og"], "author": {"@type": "Person", "name": p["author"][0], "jobTitle": p["author"][1], "worksFor": {"@id": SITE + "/#org"}} if p["author"] else {"@id": SITE + "/#org"}, "publisher": {"@id": SITE + "/#org"}})
     if p["app"]:
         g.append({"@type": "WebApplication", "name": p["app"], "url": url, "description": p["desc"], "applicationCategory": "SportsApplication",
                   "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": True,
@@ -191,7 +191,7 @@ def check(written):
             if not re.search(r'alt="[^"]{3,}"', m): say(f"picture without words: {m[:80]}")
         json.loads(re.search(r'ld\+json">(.*?)</script>', doc).group(1))
     for k, v in into.items():
-        if len(v) < 2 and k not in ("/", "/404.html", "/privacy/") and not k.startswith("/blog/"): bad.append(f"{k}: only {len(v)} pages link to it from their text")
+        if len(v) < 2 and k not in ("/", "/404.html", "/privacy/") and not k.startswith("/newsroom/"): bad.append(f"{k}: only {len(v)} pages link to it from their text")
     return bad
 
 
@@ -219,7 +219,7 @@ def main():
     for path, doc in written.items():
         f = OUT / (path.strip("/") if path.endswith(".html") else path.strip("/") + "/index.html").lstrip("/")
         f.parent.mkdir(parents=True, exist_ok=True); f.write_text(relative(path, doc), encoding="utf-8")
-    for a in ("/walkthrough/",):  # GitHub Pages ignores _redirects, and this address has been public
+    for a in ("/walkthrough/", "/blog/"):  # GitHub Pages ignores _redirects, and this address has been public
         f = OUT / a.strip("/") / "index.html"; f.parent.mkdir(exist_ok=True)
         f.write_text(f'<!doctype html><html lang="en-US"><meta charset="utf-8"><title>Moved | swiro</title><link rel="canonical" href="{SITE}{MOVED[a]}"><meta http-equiv="refresh" content="0; url=..{MOVED[a]}"><p>This page is now at <a href="..{MOVED[a]}">{SITE}{MOVED[a]}</a>.</p></html>\n', encoding="utf-8")
     (OUT / "CNAME").write_text(SITE.split("//")[1] + "\n")  # tells GitHub Pages the domain

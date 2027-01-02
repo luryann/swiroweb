@@ -16,14 +16,14 @@ MENU = [
     ("Guides", "/guides/", [("", GUIDES)]),
     ("Compare", "/compare/", [("", COMPARE)]),
     ("Pricing", "/pricing/", []),
-    ("Blog", "/blog/", []),
+    ("Newsroom", "/newsroom/", []),
 ]
 FOOT = [("Practice", COACH), ("Meets and money", MEETS + MONEY), ("Club and families", CLUB), ("Who it’s for", FOR), ("Free tools", TOOLS), ("Guides", GUIDES),
-        ("Compare", COMPARE), ("swiro", ["/pricing/", "/switching/", "/safety/", "/blog/", "/privacy/", "/waitlist/"])]
+        ("Compare", COMPARE), ("swiro", ["/pricing/", "/switching/", "/safety/", "/newsroom/", "/privacy/", "/waitlist/"])]
 
 # Addresses the earlier site used.
 MOVED = {"/coaches.html": "/for/coaches/", "/meets.html": "/features/meet-entries/", "/billing.html": "/features/billing/", "/families.html": "/for/parents/",
          "/pricing.html": "/pricing/", "/switch.html": "/switching/", "/safety.html": "/safety/", "/registration.html": "/features/registration/",
          "/communication.html": "/features/communication/", "/volunteers.html": "/features/volunteers/", "/website.html": "/features/club-page/",
          "/performance.html": "/features/times/", "/season.html": "/features/season-plans/", "/people.html": "/for/", "/faq.html": "/pricing/",
-         "/waitlist.html": "/waitlist/", "/walkthrough/": "/waitlist/", "/index.html": "/", "/src/*": "/", "/README.md": "/"}
+         "/waitlist.html": "/waitlist/", "/walkthrough/": "/waitlist/", "/blog/": "/newsroom/", "/index.html": "/", "/src/*": "/", "/README.md": "/"}

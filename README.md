@@ -11,7 +11,7 @@ Plain HTML, CSS and JS, 59 pages.
 - **Demos:** `src/build-demo.sh` compiles the app's parsers to `assets/demo/swiro.wasm`. Run it, then `site.py`, after those parsers change.
 - **Pictures and recordings:** the real app with a made-up club. Wide pictures need a `-1200.webp` copy. Recordings are 60 frames a second; the `-s` files are closer cuts for phones. Phone pictures and recordings are both 780 by 1600 (a 390 by 800 screen), so phones side by side match. A new phone picture or recording whose top or bottom edge isn't white needs its two colours in `EDGES` (`src/kit.py`), so the frame matches.
 - **Hosting:** GitHub Pages, from the `main` branch of `luryann/swiroweb`. `CNAME` holds the domain. `.nojekyll` must stay. `SITE` in `src/kit.py` is the address search engines are given (swiro.app). `_headers` and `_redirects` only work on Cloudflare Pages.
-- **Blog:** posts go in `src/content/blog.py`, which has an example at the top. While it has none, the page is kept out of search.
+- **Newsroom:** posts go in `src/content/newsroom.py`, which has an example at the top. The old `/blog/` address forwards to it.
 - **Privacy:** `/privacy/` says the site sets no cookies, saves nothing and has no analytics. Change it before adding anything that does.
 - The waitlist form opens an email to waitlist@swiro.app, which the visitor has to send.
 

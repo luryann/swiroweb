@@ -15,6 +15,7 @@
 /faq.html /pricing/ 301
 /waitlist.html /waitlist/ 301
 /walkthrough/ /waitlist/ 301
+/blog/ /newsroom/ 301
 /index.html / 301
 /src/* / 301
 /README.md / 301

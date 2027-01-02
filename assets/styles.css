@@ -34,6 +34,7 @@ p{text-wrap:pretty;max-width:60ch}
 
 .wrap{max-width:1360px;margin-inline:auto;padding-inline:var(--pad)}
 .band{padding-block:clamp(72px,9vw,136px)}
+.band.news{padding-top:clamp(28px,3vw,44px)}
 .white{background:var(--white)}.sky{background:var(--sky)}.mint{background:var(--mint)}
 .dark{background:#03483d;color:#e9f7f2}
 

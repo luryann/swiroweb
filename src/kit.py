@@ -8,12 +8,12 @@ PAGES = {}   # address -> page
 
 
 def page(path, title, desc, h1, lede, *body, faq=(), faq_title="Questions", related=(), kind="", cta=True, close=None,
-         after="", app=None, name=None, hero_class="mint", see=None, hidden=False, published=None):
+         after="", app=None, name=None, hero_class="mint", see=None, hidden=False, published=None, author=None):
     """Adds a page. `name` is its short name in menus and breadcrumbs. `hidden` keeps it out of search."""
     shown = after + "".join(inner for _, inner in body)
     PAGES[path] = dict(path=path, title=title, desc=desc, h1=h1, lede=lede, body=list(body), faq=list(faq), faq_title=faq_title,
                        related=list(related), kind=kind, cta=cta, close=close, after=after, video=list(dict.fromkeys(re.findall(r'data-poster="/assets/video/([a-z]+)\.webp"', shown))), app=app,
-                       name=name or h1, hero_class=hero_class, see=see, hidden=hidden, published=published)
+                       name=name or h1, hero_class=hero_class, see=see, hidden=hidden, published=published, author=author)
 
 
 def plain(s):

@@ -61,3 +61,8 @@
 - [Volunteer hours policy](https://swiro.app/guides/volunteer-hours/): How many volunteer hours to ask of swim families, what to charge for missed ones, which meet jobs to count, and a sample policy you can copy.
 - [Switching software](https://swiro.app/guides/switching-software/): A four-week plan for changing swim club software without losing times, double billing families or upsetting parents, whichever product you choose.
 - [Guides](https://swiro.app/guides/): Plain guides to running a swim club: meet files and entries, age-up dates, writing workouts, training zones, lanes, dues and volunteer hours.
+- [Why I started building swiro](https://swiro.app/newsroom/why-i-started-building-swiro/): I swam for nine years, I run timing at meets for my old team, and I wanted to put my coding to use. This is how that turned into swim club software.
+- [Getting a new meet down to under a minute](https://swiro.app/newsroom/making-a-meet-in-under-a-minute/): What’s inside the file a meet host sends, why I stopped making people fill in a form, and two things I had wrong about it along the way.
+- [The messaging rule I got wrong](https://swiro.app/newsroom/coaches-messaging-swimmers/): When I swam, coaches told us things on deck and emailed our parents. Building messages meant learning the rules for writing to kids, and I missed two cases.
+- [What I’d want to know before trusting swiro](https://swiro.app/newsroom/things-id-want-to-know/): I’m asking clubs to put kids’ names and parents’ money into something I built. Here are the questions I’d ask, and my answers.
+- [Newsroom](https://swiro.app/newsroom/): News and articles from swiro, software for running a swim club, for the coaches, treasurers and parents who keep a club going.

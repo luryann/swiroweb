@@ -299,9 +299,29 @@
   "date": "2026-12-31",
   "first": "2026-12-31"
  },
- "/blog/": {
-  "mark": "114980f463556791",
-  "date": "2026-12-31",
-  "first": "2026-12-31"
+ "/newsroom/why-i-started-building-swiro/": {
+  "mark": "4b708a08ad2c4a93",
+  "date": "2027-01-01",
+  "first": "2027-01-01"
+ },
+ "/newsroom/making-a-meet-in-under-a-minute/": {
+  "mark": "2663eeb580555da4",
+  "date": "2027-01-01",
+  "first": "2027-01-01"
+ },
+ "/newsroom/coaches-messaging-swimmers/": {
+  "mark": "8febeaf709ffe04c",
+  "date": "2027-01-01",
+  "first": "2027-01-01"
+ },
+ "/newsroom/things-id-want-to-know/": {
+  "mark": "2a2f5a09ee143bda",
+  "date": "2027-01-01",
+  "first": "2027-01-01"
+ },
+ "/newsroom/": {
+  "mark": "02f9fbc46c111ee6",
+  "date": "2027-01-01",
+  "first": "2027-01-01"
  }
 }
